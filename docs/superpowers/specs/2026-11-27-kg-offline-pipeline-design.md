@@ -25,7 +25,7 @@
 | 指南证名 | 75 | 67 个 approved + 8 个 deferred |
 | 证型 | 99 | 脾胃 99 子图 |
 | 方剂 | 338 | 被 99 证型推荐的方剂 |
-| 药味 | 579 | 338 首方剂实际组成的药味 |
+| 药味 | 579 | 338 首方剂实际组成的中药药味（只收 `ingredient_type=herb`） |
 | 禁忌规则 | 141 | 24 条药对规则 + 117 条单药规则 |
 
 ### 2.2 不入图
@@ -119,7 +119,7 @@ build/kg/
 | `generated/formula/nodes_formula.csv` | 方剂节点，筛到 338 |
 | `generated/formula/nodes_herb.csv` | 药味节点，筛到 579 |
 | `generated/formula/edges_syndrome_formula.csv` | 370 条推荐边 |
-| `generated/formula/edges_formula_herb.csv` | 3269 条组成边 |
+| `generated/formula/edges_formula_herb.csv` | 3262 条中药药味组成边（过滤 `ingredient_type=herb`） |
 | `generated/contraindication/herb_contraindication.csv` | 141 条规则 |
 | `generated/contraindication/herb_alias.csv` | 药味别名 |
 | `official/guideline/guideline_sources.csv` | 只做指南 ID 与来源校验 |
@@ -150,7 +150,7 @@ build/kg/
 - `ContraindicationRule` 是查表实体，不建边；安全匹配由使用方按 `herb_a/herb_b` 加别名归并完成。
 - 派生冗余字段 `in_99_subgraph`、`in_main_37`、`sofda_scope` 不入图。
 
-### 5.2 关系（9 类，5258 条）
+### 5.2 关系（9 类，5251 条）
 
 | 类型 | 方向 | 文件 | 唯一键 | 字段 | 数量 |
 |---|---|---|---|---|---|
@@ -162,7 +162,7 @@ build/kg/
 | `APPROX_OF` | GuidelineSyndrome→Syndrome | `edges_approx_of.csv` | `from_id, to_id` | `from_id, to_id, mapping_layer, component_role, note` | 57 |
 | `TCM_NAME_OF` | Disease→Disease | `edges_tcm_name_of.csv` | `from_id, to_id, subtype` | `from_id, to_id, subtype` | 19 |
 | `RECOMMENDS` | Syndrome→Formula | `edges_recommends.csv` | `from_id, to_id` | `from_id, to_id, source, ambiguous_name` | 370 |
-| `CONTAINS` | Formula→Herb | `edges_contains.csv` | `from_id, to_id, position` | `from_id, to_id, position, ingredient_type` | 3269 |
+| `CONTAINS` | Formula→Herb | `edges_contains.csv` | `from_id, to_id, position` | `from_id, to_id, position, ingredient_type` | 3262 |
 
 ### 5.3 ID 与 CSV 约定
 
@@ -188,7 +188,7 @@ build/kg/
    - 指南证名：approved 67 + deferred 8；
    - 证型 99；
    - 方剂：只保留与 99 证型有推荐边的 338 首；
-   - 药味：只保留这 338 首实际组成的 579 味；
+   - 药味：只保留这 338 首实际组成的中药药味 579 味（`ingredient_type=herb`）；5 个化学辅料和 7 条组成边不入图，原表保留；
    - 规则 141。
 3. 构建关系：
    - `PROJECTS_TO`：78 条索引投影 + 3 条标注新增；
@@ -196,7 +196,7 @@ build/kg/
    - `HAS_MANIFESTATION`：57 行折叠为 43 条病名-A 边；
    - `HAS_SYNDROME`：67 条 approved + 8 条 deferred；
    - `SAME_AS` 17、`APPROX_OF` 57；
-   - `TCM_NAME_OF` 19、`RECOMMENDS` 370、`CONTAINS` 3269。
+   - `TCM_NAME_OF` 19、`RECOMMENDS` 370、`CONTAINS` 3262。
 4. 应用排除集：26 个伪原子、8 条 dropped、319 全量证型、旧 TCM-SD 数据。
 5. 校验。
 6. 写入 `build/kg.tmp/`，全部通过后再替换 `build/kg/`；替换前保留旧目录，失败时回退，半成品不进入 `build/kg/`。
@@ -234,7 +234,7 @@ build/kg/
 
 ### 7.2 警告不失败
 
-- 当前基线：2046 节点、5258 边、781 B、75 指南证名、338 方剂、579 药味、141 规则。
+- 当前基线：2046 节点、5251 边、781 B、75 指南证名、338 方剂、579 药味、141 规则。
 - 复检后计数变化时，`validation.json` 记录 delta 并打印警告，构建继续。
 
 ## 8. Neo4j 导入
@@ -271,7 +271,7 @@ build/kg/
 
 ### 9.1 测试
 
-- `tests/test_kg_build.py`：构建到临时目录，断言核心集合与 manifest 计数一致、排除集不出现、引用完整性通过、两次构建 CSV 字节一致。当前基线 2046 节点、5258 边作为回归值，复检导致计数变化时同步更新。
+- `tests/test_kg_build.py`：构建到临时目录，断言核心集合与 manifest 计数一致、排除集不出现、引用完整性通过、两次构建 CSV 字节一致。当前基线 2046 节点、5251 边作为回归值，复检导致计数变化时同步更新。
 - `tests/test_kg_import.py`：未设置 `NEO4J_PASSWORD` 时跳过；设置后清库导入，回读计数与 manifest 一致。
 - 运行：`uv run pytest tests/test_kg_build.py`、`uv run pytest tests/test_kg_import.py`。
 
@@ -280,7 +280,7 @@ build/kg/
 | 查询 | 期望 |
 |---|---|
 | `MATCH (n) RETURN count(n)` | 2046 |
-| `MATCH ()-[r]->() RETURN count(r)` | 5258 |
+| `MATCH ()-[r]->() RETURN count(r)` | 5251 |
 | 脾胃阳虚证 `HAS_SYMPTOM` 数 | 10 |
 | 脾胃阳虚证 `RECOMMENDS` 数 | 37 |
 | 功能性消化不良 `HAS_SYNDROME→SAME_AS/APPROX_OF` 路径数 | 6 |
