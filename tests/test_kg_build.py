@@ -1,4 +1,4 @@
-from kg_build import build_nodes, load_sources
+from kg_build import build_edges, build_nodes, load_sources
 
 
 def test_node_counts_and_ids():
@@ -35,3 +35,47 @@ def test_syndrome_is_core_is_int():
     by_id = {n["id"]: n for n in nodes["syndrome"]}
     assert by_id["Syndrome213"]["is_core"] == 1
     assert isinstance(by_id["Syndrome213"]["is_core"], int)
+
+
+def _all():
+    src = load_sources()
+    nodes = build_nodes(src)
+    return nodes, build_edges(src, nodes)
+
+
+def test_edge_counts():
+    _, edges = _all()
+    assert len(edges["projects_to"]) == 81
+    assert len(edges["has_symptom"]) == 1327
+    assert len(edges["has_manifestation"]) == 43
+    assert len(edges["has_syndrome"]) == 75
+    assert len(edges["same_as"]) == 17
+    assert len(edges["approx_of"]) == 57
+    assert len(edges["tcm_name_of"]) == 19
+    assert len(edges["recommends"]) == 369
+    assert len(edges["contains"]) == 3262
+
+
+def test_annotation_projection_and_syndrome_edges():
+    _, edges = _all()
+    assert any(
+        e["from_id"] == "B:脘腹胀" and e["to_id"] == "A:腹胀" and e["origin"] == "annotation"
+        for e in edges["projects_to"]
+    )
+    s213 = [e for e in edges["has_symptom"] if e["from_id"] == "Syndrome213"]
+    assert len(s213) == 10
+    assert {e["role"] for e in s213} <= {"主症", "次症", "舌脉"}
+
+
+def test_deferred_concepts_have_no_syndrome_mapping():
+    _, edges = _all()
+    deferred = "GS:GL-PM-2023#PM-D1"
+    assert any(e["to_id"] == deferred for e in edges["has_syndrome"])
+    assert not any(e["from_id"] == deferred for e in edges["same_as"] + edges["approx_of"])
+
+
+def test_contains_only_herbs_and_endpoints_exist():
+    nodes, edges = _all()
+    herb_ids = {n["id"] for n in nodes["herb"]}
+    assert all(e["to_id"] in herb_ids for e in edges["contains"])
+    assert all(e["ingredient_type"] == "herb" for e in edges["contains"])
