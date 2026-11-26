@@ -1,0 +1,156 @@
+{
+  "generated_at": "2026-11-26T16:34:54.288054+00:00",
+  "source_commit": "4809af6004e0b377a5394ef04d99d298bb1234ab",
+  "git_dirty": true,
+  "python_version": "3.13.14",
+  "counts": {
+    "nodes": 2046,
+    "edges": 5250,
+    "asymptom": 14,
+    "bsymptom": 781,
+    "disease": 19,
+    "guideline_syndrome": 75,
+    "syndrome": 99,
+    "formula": 338,
+    "herb": 579,
+    "contraindication_rule": 141,
+    "projects_to": 81,
+    "has_symptom": 1327,
+    "has_manifestation": 43,
+    "has_syndrome": 75,
+    "same_as": 17,
+    "approx_of": 57,
+    "tcm_name_of": 19,
+    "recommends": 369,
+    "contains": 3262
+  },
+  "baseline": {
+    "nodes": 2046,
+    "edges": 5250,
+    "asymptom": 14,
+    "bsymptom": 781,
+    "disease": 19,
+    "guideline_syndrome": 75,
+    "syndrome": 99,
+    "formula": 338,
+    "herb": 579,
+    "contraindication_rule": 141,
+    "projects_to": 81,
+    "has_symptom": 1327,
+    "has_manifestation": 43,
+    "has_syndrome": 75,
+    "same_as": 17,
+    "approx_of": 57,
+    "tcm_name_of": 19,
+    "recommends": 369,
+    "contains": 3262
+  },
+  "delta": {
+    "nodes": 0,
+    "edges": 0,
+    "asymptom": 0,
+    "bsymptom": 0,
+    "disease": 0,
+    "guideline_syndrome": 0,
+    "syndrome": 0,
+    "formula": 0,
+    "herb": 0,
+    "contraindication_rule": 0,
+    "projects_to": 0,
+    "has_symptom": 0,
+    "has_manifestation": 0,
+    "has_syndrome": 0,
+    "same_as": 0,
+    "approx_of": 0,
+    "tcm_name_of": 0,
+    "recommends": 0,
+    "contains": 0
+  },
+  "files": [
+    {
+      "path": "edges_approx_of.csv",
+      "rows": 57,
+      "sha256": "3c1bc7c4ba7ddd6a43a2fdfaba33886b52f04d5b5e909b7da52a95bfd8a3c96d"
+    },
+    {
+      "path": "edges_contains.csv",
+      "rows": 3262,
+      "sha256": "82cef44a52ed7048d11bb4b1f536d7e38eaf577fd8fea987561cf56cc4ba192b"
+    },
+    {
+      "path": "edges_has_manifestation.csv",
+      "rows": 43,
+      "sha256": "89d815a58e9583c6c760dec648439877ed6793f2e5bd2fde676dc61eb89bd42d"
+    },
+    {
+      "path": "edges_has_symptom.csv",
+      "rows": 1327,
+      "sha256": "773e6a7c95b5317c048335dd9409de0739f5129a3fce89fe6b74d6b54c6a9442"
+    },
+    {
+      "path": "edges_has_syndrome.csv",
+      "rows": 75,
+      "sha256": "239c6cb1a53d0527072f8d922c0ea462ad302b702cf20533aeda1a6e3ade880c"
+    },
+    {
+      "path": "edges_projects_to.csv",
+      "rows": 81,
+      "sha256": "8233a82f127559c7a23e757f3cc5d6567045b0b7e79393fa75a715bebdf5ac82"
+    },
+    {
+      "path": "edges_recommends.csv",
+      "rows": 369,
+      "sha256": "1e3d86b2048365424d77de49f677fdbc7cf109a9b0aabda9a18642fd23a0e086"
+    },
+    {
+      "path": "edges_same_as.csv",
+      "rows": 17,
+      "sha256": "a2be624f9d474518a43d13c06c7da1ec34902ce7dba4dc3d34359e54cfb5327e"
+    },
+    {
+      "path": "edges_tcm_name_of.csv",
+      "rows": 19,
+      "sha256": "f9590e553d72720f1c5548bab085085034998fc08ec5d6a3b5ce36db18a1a85a"
+    },
+    {
+      "path": "nodes_asymptom.csv",
+      "rows": 14,
+      "sha256": "cb2b269d7e281f56b89f66e6af33e6e56910f11734da3ab512b2d74e5c6c89d2"
+    },
+    {
+      "path": "nodes_bsymptom.csv",
+      "rows": 781,
+      "sha256": "7f747a9288ba8243280078313af6335ea63fc3a208893986073f13f563e06599"
+    },
+    {
+      "path": "nodes_contraindication_rule.csv",
+      "rows": 141,
+      "sha256": "7a5f65f61c5cb721f01ed2344b6f530e2394f08d2094e56b15d127cc1d154bd6"
+    },
+    {
+      "path": "nodes_disease.csv",
+      "rows": 19,
+      "sha256": "b1d8b971508e125e1367c05c2852af3bdcc653b3d9aed00e4f1512d7c2d8fce4"
+    },
+    {
+      "path": "nodes_formula.csv",
+      "rows": 338,
+      "sha256": "149ac35a128cbabddad7c192c36211e879c73fa6203679f8df2cca565869acc8"
+    },
+    {
+      "path": "nodes_guideline_syndrome.csv",
+      "rows": 75,
+      "sha256": "100e0439ec4bc0674d0b8e897939245100e4df473fe7dc78cfefa7188f7c04d9"
+    },
+    {
+      "path": "nodes_herb.csv",
+      "rows": 579,
+      "sha256": "78fb12e1b0d8bd8c99d908ed479ea41d22349b263c65995adbc05aed9ae29eef"
+    },
+    {
+      "path": "nodes_syndrome.csv",
+      "rows": 99,
+      "sha256": "52ab4fb75cd557be4e6980d7d03b6d6cb1a80268912c4c6fc7ac51b6a981df24"
+    }
+  ]
+}
