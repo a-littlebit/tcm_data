@@ -1,4 +1,10 @@
-from kg_build import build_edges, build_nodes, load_sources
+import copy
+import csv
+
+import pytest
+
+import kg_build
+from kg_build import build, build_edges, build_nodes, load_sources, validate
 
 
 def test_node_counts_and_ids():
@@ -79,3 +85,63 @@ def test_contains_only_herbs_and_endpoints_exist():
     herb_ids = {n["id"] for n in nodes["herb"]}
     assert all(e["to_id"] in herb_ids for e in edges["contains"])
     assert all(e["ingredient_type"] == "herb" for e in edges["contains"])
+
+
+def test_validate_passes_and_reports_counts():
+    nodes, edges = _all()
+    report = validate(nodes, edges)
+    assert report["ok"] is True
+    assert report["errors"] == []
+    assert report["counts"]["nodes"] == 2046
+    assert report["counts"]["edges"] == 5250
+
+
+def test_validate_rejects_missing_reference():
+    nodes, edges = _all()
+    broken_nodes = copy.deepcopy(nodes)
+    broken_nodes["herb"] = broken_nodes["herb"][1:]
+    with pytest.raises(kg_build.BuildError):
+        validate(broken_nodes, edges)
+
+
+def test_validate_rejects_duplicate_node_id():
+    nodes, edges = _all()
+    broken = copy.deepcopy(nodes)
+    broken["asymptom"].append(dict(broken["asymptom"][0]))
+    with pytest.raises(kg_build.BuildError):
+        validate(broken, edges)
+
+
+def test_validate_warns_on_count_drift(monkeypatch):
+    nodes, edges = _all()
+    monkeypatch.setitem(kg_build.BASELINE, "nodes", 1)
+    report = validate(nodes, edges)
+    assert report["ok"] is True
+    assert report["warnings"]
+
+
+def test_build_writes_files_and_is_deterministic(tmp_path):
+    first = build(tmp_path / "a")
+    second = build(tmp_path / "b")
+    names = sorted(f["path"] for f in first["files"])
+    assert len(names) == 17
+    for name in names:
+        assert (tmp_path / "a" / name).read_bytes() == (tmp_path / "b" / name).read_bytes()
+    assert (tmp_path / "a" / "manifest.json").exists()
+    assert (tmp_path / "a" / "validation.json").exists()
+    assert first["counts"]["nodes"] == 2046
+    assert first["counts"]["edges"] == 5250
+
+
+def test_no_review_status_in_headers(tmp_path):
+    build(tmp_path)
+    for path in tmp_path.glob("*.csv"):
+        assert "review_status" not in path.open(encoding="utf-8-sig").readline()
+
+
+def test_dropped_mappings_absent(tmp_path):
+    build(tmp_path)
+    with (tmp_path / "nodes_guideline_syndrome.csv").open(encoding="utf-8-sig", newline="") as f:
+        ids = {row["id"] for row in csv.DictReader(f)}
+    for suffix in ["CAG-S4", "GERD-S5", "UC-S2", "CONST-S5", "CNAG-S5", "PU-S5", "WT-S5", "FT-S2"]:
+        assert not any(gs_id.endswith("#" + suffix) for gs_id in ids)

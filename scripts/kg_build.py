@@ -1,8 +1,25 @@
 from __future__ import annotations
 
-from collections import defaultdict
+import argparse
+import json
+import platform
+import shutil
+import sys
+from collections import Counter, defaultdict
+from datetime import datetime, timezone
+from pathlib import Path
 
-from kg_common import BuildError, read_csv, split_list
+from kg_common import (
+    BUILD_DIR,
+    BuildError,
+    git_commit,
+    git_dirty,
+    read_csv,
+    replace_dir,
+    sha256_file,
+    split_list,
+    write_csv,
+)
 
 Row = dict[str, object]
 
@@ -38,6 +55,98 @@ SOURCE_PATHS = {
     "rules": "generated/contraindication/herb_contraindication.csv",
     "herb_alias": "generated/contraindication/herb_alias.csv",
 }
+
+NODE_FILES: dict[str, tuple[str, list[str]]] = {
+    "asymptom": ("nodes_asymptom.csv", ["id", "name", "category"]),
+    "bsymptom": ("nodes_bsymptom.csv", ["id", "name", "category", "source_layer"]),
+    "disease": ("nodes_disease.csv", ["id", "name", "type"]),
+    "guideline_syndrome": (
+        "nodes_guideline_syndrome.csv",
+        ["id", "name", "guideline_id", "source_url"],
+    ),
+    "syndrome": (
+        "nodes_syndrome.csv",
+        [
+            "id",
+            "name",
+            "aliases",
+            "location_pattern",
+            "nature_pattern",
+            "scope_class",
+            "is_core",
+        ],
+    ),
+    "formula": ("nodes_formula.csv", ["id", "name", "dosage_form", "formula_type"]),
+    "herb": ("nodes_herb.csv", ["id", "name", "ingredient_type", "aliases"]),
+    "contraindication_rule": (
+        "nodes_contraindication_rule.csv",
+        ["id", "type", "herb_a", "herb_b", "severity", "source", "note"],
+    ),
+}
+
+EDGE_FILES: dict[str, tuple[str, list[str]]] = {
+    "projects_to": ("edges_projects_to.csv", ["from_id", "to_id", "basis", "origin"]),
+    "has_symptom": (
+        "edges_has_symptom.csv",
+        ["from_id", "to_id", "role", "evidence_phrase"],
+    ),
+    "has_manifestation": (
+        "edges_has_manifestation.csv",
+        ["from_id", "to_id", "guideline_id", "evidence_phrases"],
+    ),
+    "has_syndrome": ("edges_has_syndrome.csv", ["from_id", "to_id"]),
+    "same_as": ("edges_same_as.csv", ["from_id", "to_id", "basis"]),
+    "approx_of": (
+        "edges_approx_of.csv",
+        ["from_id", "to_id", "mapping_layer", "component_role", "note"],
+    ),
+    "tcm_name_of": ("edges_tcm_name_of.csv", ["from_id", "to_id", "subtype"]),
+    "recommends": (
+        "edges_recommends.csv",
+        ["from_id", "to_id", "source", "ambiguous_name"],
+    ),
+    "contains": (
+        "edges_contains.csv",
+        ["from_id", "to_id", "position", "ingredient_type"],
+    ),
+}
+
+EDGE_ENDPOINTS: dict[str, tuple[str, str]] = {
+    "projects_to": ("bsymptom", "asymptom"),
+    "has_symptom": ("syndrome", "bsymptom"),
+    "has_manifestation": ("disease", "asymptom"),
+    "has_syndrome": ("disease", "guideline_syndrome"),
+    "same_as": ("guideline_syndrome", "syndrome"),
+    "approx_of": ("guideline_syndrome", "syndrome"),
+    "tcm_name_of": ("disease", "disease"),
+    "recommends": ("syndrome", "formula"),
+    "contains": ("formula", "herb"),
+}
+
+BASELINE: dict[str, int] = {
+    "nodes": 2046,
+    "edges": 5250,
+    "asymptom": 14,
+    "bsymptom": 781,
+    "disease": 19,
+    "guideline_syndrome": 75,
+    "syndrome": 99,
+    "formula": 338,
+    "herb": 579,
+    "contraindication_rule": 141,
+    "projects_to": 81,
+    "has_symptom": 1327,
+    "has_manifestation": 43,
+    "has_syndrome": 75,
+    "same_as": 17,
+    "approx_of": 57,
+    "tcm_name_of": 19,
+    "recommends": 369,
+    "contains": 3262,
+}
+
+ROLE_VALUES = {"主症", "次症", "舌脉"}
+RULE_TYPES = {"十八反", "十九畏", "妊娠禁用", "妊娠慎用", "有毒", "小毒"}
 
 
 def load_sources() -> dict[str, list[dict[str, str]]]:
@@ -429,3 +538,199 @@ def build_edges(
             key=lambda row: (row["from_id"], row["to_id"], int(row["position"])),
         ),
     }
+
+
+def _edge_key(edge_type: str, row: Row) -> tuple:
+    if edge_type == "projects_to":
+        return (row["from_id"],)
+    if edge_type == "tcm_name_of":
+        return (row["from_id"], row["to_id"], row["subtype"])
+    if edge_type == "contains":
+        return (row["from_id"], row["to_id"], int(row["position"]))
+    return (row["from_id"], row["to_id"])
+
+
+def _counts(
+    nodes: dict[str, list[Row]],
+    edges: dict[str, list[Row]],
+) -> dict[str, int]:
+    counts = {
+        "nodes": sum(len(rows) for rows in nodes.values()),
+        "edges": sum(len(rows) for rows in edges.values()),
+    }
+    counts.update({key: len(rows) for key, rows in nodes.items()})
+    counts.update({key: len(rows) for key, rows in edges.items()})
+    return counts
+
+
+def validate(
+    nodes: dict[str, list[Row]],
+    edges: dict[str, list[Row]],
+) -> dict[str, object]:
+    errors: list[str] = []
+    warnings: list[str] = []
+
+    node_ids = {key: {row["id"] for row in rows} for key, rows in nodes.items()}
+    for key, rows in nodes.items():
+        ids = [row["id"] for row in rows]
+        if len(ids) != len(set(ids)):
+            errors.append(f"节点 ID 重复: {key}")
+
+    for edge_type, rows in edges.items():
+        seen: set[tuple] = set()
+        for row in rows:
+            key = _edge_key(edge_type, row)
+            if key in seen:
+                errors.append(f"边唯一键重复: {edge_type} {key}")
+            seen.add(key)
+
+    for edge_type, (from_key, to_key) in EDGE_ENDPOINTS.items():
+        for row in edges[edge_type]:
+            if row["from_id"] not in node_ids[from_key]:
+                errors.append(f"{edge_type} 起点不存在: {row['from_id']}")
+            if row["to_id"] not in node_ids[to_key]:
+                errors.append(f"{edge_type} 终点不存在: {row['to_id']}")
+
+    has_symptom_from = {row["from_id"] for row in edges["has_symptom"]}
+    recommends_from = {row["from_id"] for row in edges["recommends"]}
+    for syndrome in nodes["syndrome"]:
+        if syndrome["id"] not in has_symptom_from:
+            errors.append(f"证型没有症状边: {syndrome['id']}")
+        if syndrome["id"] not in recommends_from:
+            errors.append(f"证型没有方剂边: {syndrome['id']}")
+
+    projection_counts = Counter(row["from_id"] for row in edges["projects_to"])
+    for atom_id, count in projection_counts.items():
+        if count > 1:
+            errors.append(f"B 原子有多个 A 投影: {atom_id}")
+
+    for row in edges["has_symptom"]:
+        if row["role"] not in ROLE_VALUES:
+            errors.append(f"HAS_SYMPTOM 角色非法: {row['from_id']} {row['role']}")
+        if not row["evidence_phrase"]:
+            errors.append(f"HAS_SYMPTOM 证据为空: {row['from_id']}")
+    for row in edges["has_manifestation"]:
+        if not row["evidence_phrases"]:
+            errors.append(f"HAS_MANIFESTATION 证据为空: {row['from_id']}")
+
+    contains_from = {row["from_id"] for row in edges["contains"]}
+    for formula in nodes["formula"]:
+        if formula["id"] not in contains_from:
+            errors.append(f"方剂没有组成: {formula['id']}")
+
+    for rule in nodes["contraindication_rule"]:
+        if rule["type"] not in RULE_TYPES:
+            errors.append(f"禁忌规则类型非法: {rule['id']} {rule['type']}")
+        if rule["type"] not in {"十八反", "十九畏"} and rule["herb_b"]:
+            errors.append(f"单药规则不应有 herb_b: {rule['id']}")
+
+    syndrome_ids = node_ids["syndrome"]
+    for row in edges["same_as"] + edges["approx_of"]:
+        if row["to_id"] not in syndrome_ids:
+            errors.append(f"指南证名映射目标不存在: {row['to_id']}")
+
+    if len(nodes["asymptom"]) != 14:
+        errors.append("A 层主症数量不是 14")
+    if len(nodes["syndrome"]) != 99:
+        errors.append("证型数量不是 99")
+    if len(nodes["disease"]) != 19:
+        errors.append("病名数量不是 19")
+
+    actual = _counts(nodes, edges)
+    for key, expected in BASELINE.items():
+        if actual.get(key) != expected:
+            warnings.append(f"{key}: 实际 {actual.get(key)}，基线 {expected}")
+
+    if errors:
+        raise BuildError("；".join(errors))
+
+    return {
+        "ok": True,
+        "errors": errors,
+        "warnings": warnings,
+        "counts": actual,
+        "baseline": dict(BASELINE),
+        "delta": {key: actual.get(key, 0) - expected for key, expected in BASELINE.items()},
+    }
+
+
+def write_build(
+    out_dir: Path,
+    nodes: dict[str, list[Row]],
+    edges: dict[str, list[Row]],
+    validation: dict[str, object],
+) -> dict[str, object]:
+    out_dir = Path(out_dir)
+    tmp_dir = out_dir.parent / (out_dir.name + ".tmp")
+    if tmp_dir.exists():
+        shutil.rmtree(tmp_dir)
+    tmp_dir.mkdir(parents=True)
+
+    files: list[dict[str, object]] = []
+    for key, (filename, fieldnames) in NODE_FILES.items():
+        path = tmp_dir / filename
+        write_csv(path, nodes[key], fieldnames)
+        files.append({"path": filename, "rows": len(nodes[key]), "sha256": sha256_file(path)})
+    for key, (filename, fieldnames) in EDGE_FILES.items():
+        path = tmp_dir / filename
+        write_csv(path, edges[key], fieldnames)
+        files.append({"path": filename, "rows": len(edges[key]), "sha256": sha256_file(path)})
+    files.sort(key=lambda item: item["path"])
+
+    manifest = {
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "source_commit": git_commit(),
+        "git_dirty": git_dirty(),
+        "python_version": platform.python_version(),
+        "counts": validation["counts"],
+        "baseline": validation["baseline"],
+        "delta": validation["delta"],
+        "files": files,
+    }
+    (tmp_dir / "manifest.json").write_text(
+        json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    (tmp_dir / "validation.json").write_text(
+        json.dumps(validation, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    replace_dir(tmp_dir, out_dir)
+    return manifest
+
+
+def build(out_dir: Path = BUILD_DIR) -> dict[str, object]:
+    src = load_sources()
+    nodes = build_nodes(src)
+    edges = build_edges(src, nodes)
+
+    dropped_ids = {
+        f"GS:{row['guideline_id']}#{row['syndrome_id']}" for row in src["dropped"]
+    }
+    graph_gs_ids = {row["id"] for row in nodes["guideline_syndrome"]}
+    if dropped_ids & graph_gs_ids:
+        raise BuildError(f"dropped 映射进入图谱: {sorted(dropped_ids & graph_gs_ids)}")
+
+    pseudo_ids = {f"B:{atom}" for atom in _unparsed_atoms(src["draft"])}
+    graph_b_ids = {row["id"] for row in nodes["bsymptom"]}
+    if pseudo_ids & graph_b_ids:
+        raise BuildError(f"伪原子进入图谱: {sorted(pseudo_ids & graph_b_ids)}")
+
+    validation = validate(nodes, edges)
+    manifest = write_build(Path(out_dir), nodes, edges, validation)
+    print(f"nodes: {validation['counts']['nodes']} edges: {validation['counts']['edges']}")
+    return manifest
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="构建脾胃知识图谱最小数据包")
+    parser.add_argument("--out", default=str(BUILD_DIR))
+    args = parser.parse_args(argv)
+    try:
+        build(Path(args.out))
+    except BuildError as exc:
+        print(f"build failed: {exc}", file=sys.stderr)
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
