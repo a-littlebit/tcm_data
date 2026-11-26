@@ -36,6 +36,27 @@ DISEASE_MAP = [
  {"western_id":"DIS-W-CAG","western_name":"慢性萎缩性胃炎","tcm_id":"DIS-T-WT","tcm_name":"胃脘痛病","subtype":"pain-predominant","note":"CAG 以上腹痛为主"},
 ]
 
+DISEASE_SYMPTOMS = [
+ # FD 表1：亚型 → 中医病名 → 核心中医症状
+ {"disease_id":"DIS-W-FD","western":"功能性消化不良","tcm":"胃痞病","subtype":"PDS","guideline_symptom":"胃脘痞满","a_layer":"胃脘痞满","source_id":"GL-FD-2025","source_text":"表1 核心中医症状","needs_review":1,"note":"PDS 以痞满为主"},
+ {"disease_id":"DIS-W-FD","western":"功能性消化不良","tcm":"胃痞病","subtype":"PDS","guideline_symptom":"胃脘痞闷","a_layer":"胃脘痞满","source_id":"GL-FD-2025","source_text":"表1 核心中医症状","needs_review":1,"note":""},
+ {"disease_id":"DIS-W-FD","western":"功能性消化不良","tcm":"胃痞病","subtype":"PDS","guideline_symptom":"胃脘胀满","a_layer":"胃脘痞满","source_id":"GL-FD-2025","source_text":"表1 核心中医症状","needs_review":1,"note":""},
+ {"disease_id":"DIS-W-FD","western":"功能性消化不良","tcm":"胃痞病","subtype":"PDS","guideline_symptom":"脘腹痞满","a_layer":"胃脘痞满","source_id":"GL-FD-2025","source_text":"表1 核心中医症状","needs_review":1,"note":""},
+ {"disease_id":"DIS-W-FD","western":"功能性消化不良","tcm":"胃脘痛病","subtype":"EPS","guideline_symptom":"胃脘疼痛","a_layer":"胃脘疼痛","source_id":"GL-FD-2025","source_text":"表1 核心中医症状","needs_review":1,"note":"EPS 以上腹痛为主"},
+ {"disease_id":"DIS-W-FD","western":"功能性消化不良","tcm":"胃脘痛病","subtype":"EPS","guideline_symptom":"脘腹疼痛","a_layer":"胃脘疼痛","source_id":"GL-FD-2025","source_text":"表1 核心中医症状","needs_review":1,"note":""},
+ {"disease_id":"DIS-W-FD","western":"功能性消化不良","tcm":"胃脘痛病","subtype":"EPS","guideline_symptom":"胃脘隐痛","a_layer":"胃脘疼痛","source_id":"GL-FD-2025","source_text":"表1 核心中医症状","needs_review":1,"note":""},
+ {"disease_id":"DIS-W-FD","western":"功能性消化不良","tcm":"胃脘痛病","subtype":"EPS","guideline_symptom":"胃脘灼痛","a_layer":"胃脘疼痛","source_id":"GL-FD-2025","source_text":"表1 核心中医症状","needs_review":1,"note":""},
+ {"disease_id":"DIS-W-FD","western":"功能性消化不良","tcm":"胃痞病","subtype":"PDS-EPS重叠","guideline_symptom":"胃脘胀痛","a_layer":"胃脘痞满","source_id":"GL-FD-2025","source_text":"表1 核心中医症状","needs_review":1,"note":"混合型，可触发胃痞"},
+ {"disease_id":"DIS-W-FD","western":"功能性消化不良","tcm":"胃脘痛病","subtype":"PDS-EPS重叠","guideline_symptom":"胃脘胀痛","a_layer":"胃脘疼痛","source_id":"GL-FD-2025","source_text":"表1 核心中医症状","needs_review":1,"note":"混合型，可触发胃痛"},
+ {"disease_id":"DIS-W-FD","western":"功能性消化不良","tcm":"胃痞病","subtype":"PDS-EPS重叠","guideline_symptom":"痞满伴隐痛","a_layer":"胃脘痞满","source_id":"GL-FD-2025","source_text":"表1 核心中医症状","needs_review":1,"note":""},
+ {"disease_id":"DIS-W-FD","western":"功能性消化不良","tcm":"胃脘痛病","subtype":"PDS-EPS重叠","guideline_symptom":"痞满伴隐痛","a_layer":"胃脘疼痛","source_id":"GL-FD-2025","source_text":"表1 核心中医症状","needs_review":1,"note":""},
+ # CAG 无明确病名，按主症归类
+ {"disease_id":"DIS-W-CAG","western":"慢性萎缩性胃炎","tcm":"胃痞病","subtype":"痞满为主","guideline_symptom":"胃脘痞胀","a_layer":"胃脘痞满","source_id":"GL-CAG-2025","source_text":"5.1 临床表现：上腹饱胀/痞满","needs_review":1,"note":"指南未明确中医病名，按主症归类"},
+ {"disease_id":"DIS-W-CAG","western":"慢性萎缩性胃炎","tcm":"胃痞病","subtype":"痞满为主","guideline_symptom":"胃脘胀满","a_layer":"胃脘痞满","source_id":"GL-CAG-2025","source_text":"5.1 临床表现：上腹饱胀/痞满","needs_review":1,"note":""},
+ {"disease_id":"DIS-W-CAG","western":"慢性萎缩性胃炎","tcm":"胃脘痛病","subtype":"疼痛为主","guideline_symptom":"胃脘疼痛","a_layer":"胃脘疼痛","source_id":"GL-CAG-2025","source_text":"5.1 临床表现：上腹痛","needs_review":1,"note":""},
+ {"disease_id":"DIS-W-CAG","western":"慢性萎缩性胃炎","tcm":"胃脘痛病","subtype":"疼痛为主","guideline_symptom":"胃脘灼痛","a_layer":"胃脘疼痛","source_id":"GL-CAG-2025","source_text":"5.1 临床表现：上腹痛/烧灼感","needs_review":1,"note":""},
+]
+
 SYNDROMES = [
  # FD
  {"sid":"FD-S1","gid":"GL-FD-2025","western":"功能性消化不良","tcm":"胃痞病/胃脘痛病","name":"寒热错杂证","layer":"L2_composite",
@@ -98,6 +119,7 @@ def write(fname, rows, fields):
 write("guideline_sources.csv", SOURCES, ["guideline_id","title","version","publisher","source_type","scope","url","accessed"])
 write("guideline_disease_nodes.csv", DISEASES, ["disease_id","name","type","source_id","note"])
 write("guideline_disease_map.csv", DISEASE_MAP, ["western_id","western_name","tcm_id","tcm_name","subtype","note"])
+write("guideline_disease_symptom.csv", DISEASE_SYMPTOMS, ["disease_id","western","tcm","subtype","guideline_symptom","a_layer","source_id","source_text","needs_review","note"])
 
 ds_rows=[]; prior_rows=[]; sym_rows=[]; formula_rows=[]; drop_rows=[]
 missing_targets=[]
@@ -154,6 +176,7 @@ write("guideline_mapping_dropped.csv", drop_rows, ["guideline_id","western_disea
 print("sources:",len(SOURCES))
 print("disease nodes:",len(DISEASES))
 print("disease map:",len(DISEASE_MAP))
+print("disease symptom edges:",len(DISEASE_SYMPTOMS))
 print("syndrome defs:",len(SYNDROMES))
 print("mapping edges:",len(ds_rows))
 print("dropped:",len(drop_rows))
