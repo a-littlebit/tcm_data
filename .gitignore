@@ -1,7 +1,9 @@
 # Python-generated files
 __pycache__/
 *.py[oc]
-build/
+build/*
+!build/kg/
+!build/kg/**
 dist/
 wheels/
 *.egg-info
