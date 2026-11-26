@@ -1,5 +1,5 @@
 ﻿guideline_id,western_disease,syndrome_id,syndrome_guideline,field,symptom_text,segment,atom_guess,match_status,note
-GL-FD-2025,功能性消化不良,FD-S1,寒热错杂证,主症,胃脘痞满或疼痛，遇冷加重,胃脘痞满,痞满,near,规则匹配初稿
+GL-FD-2025,功能性消化不良,FD-S1,寒热错杂证,主症,胃脘痞满或疼痛，遇冷加重,胃脘痞满,脘痞,near,规则匹配初稿
 GL-FD-2025,功能性消化不良,FD-S1,寒热错杂证,主症,胃脘痞满或疼痛，遇冷加重,疼痛,胃脘疼痛,exact,规则匹配初稿
 GL-FD-2025,功能性消化不良,FD-S1,寒热错杂证,主症,胃脘痞满或疼痛，遇冷加重,遇冷加重,遇冷加重,new,规则匹配初稿
 GL-FD-2025,功能性消化不良,FD-S1,寒热错杂证,主症,口干或口苦,口干,口干,exact,规则匹配初稿

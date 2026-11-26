@@ -145,7 +145,7 @@ for s in SYNDROMES:
             prior_rows.append({"disease_id":"DIS-W-FD" if "FD" in s["sid"] else "DIS-W-CAG",
                                "disease_name":s["western"],"guideline_id":s["gid"],"syndrome_id":s["sid"],
                                "syndrome_guideline":s["name"],"sofda_syndrome_id":r["Syndrome_ID"],
-                               "sofda_syndrome":tname,"mapping_layer":s["layer"],"weight":"","weight_status":"待定（分层已完成）"})
+                               "sofda_syndrome":tname,"mapping_layer":s["layer"]})
         layer_counter[s["layer"]]+=1
     for field,items in [("主症",s["primary"]),("次症",s["secondary"]),("舌脉",s["tongue"])]:
         for phrase in items:
@@ -167,7 +167,7 @@ for s in SYNDROMES:
                                  "note":"指南推荐方未在 SoFDA 方剂表中；以目标证候的 SoFDA 方剂为准"})
 
 write("guideline_disease_syndrome.csv", ds_rows, ["guideline_id","western_disease","tcm_disease","syndrome_id","syndrome_guideline","mapping_layer","component_role","sofda_syndrome","sofda_syndrome_id","sofda_scope","in_99_subgraph","in_main_37","note","source_url"])
-write("disease_syndrome_prior_guideline.csv", prior_rows, ["disease_id","disease_name","guideline_id","syndrome_id","syndrome_guideline","sofda_syndrome_id","sofda_syndrome","mapping_layer","weight","weight_status"])
+write("disease_syndrome_prior_guideline.csv", prior_rows, ["disease_id","disease_name","guideline_id","syndrome_id","syndrome_guideline","sofda_syndrome_id","sofda_syndrome","mapping_layer"])
 # 以下两张表仅用于映射审计/未来 L3，不进入主推理图
 write("audit/guideline_syndrome_symptom_audit.csv", sym_rows, ["guideline_id","western_disease","syndrome_id","syndrome_guideline","field","symptom_text","segment","atom_guess","match_status","note"])
 write("audit/guideline_syndrome_formula_audit.csv", formula_rows, ["guideline_id","western_disease","syndrome_id","syndrome_guideline","formula_guideline","formula_status","formula_id_sofda","target_syndrome","note"])
