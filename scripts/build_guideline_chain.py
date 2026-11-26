@@ -270,9 +270,7 @@ NEW_DISEASES = [
    ("胃络瘀阻证","DROP",[],"主干无血瘀对应，按规则丢弃")]},
  {"prefix":"PM","gid":"GL-PM-2023","western":"痞满","tcm":"胃痞病","syndromes":[
    ("肝胃不和证","L1_exact",[("肝胃不和证","single")],""),
-   ("胆胃郁热证","L2_composite",[("胃热证","热"),("肝胃不和证","胆胃")],"按热+肝胃拆分"),
    ("痰湿内阻证","L1_near",[("湿痰证","single")],"痰湿内阻→湿痰"),
-   ("脾胃虚弱（寒）证","L2_composite",[("脾气虚证","气虚"),("脾胃阳虚证","虚寒")],"按气虚+虚寒拆分"),
    ("胃阴不足证","L1_near",[("胃阴虚证","single")],"")]},
  {"prefix":"WT","gid":"GL-WT-2024","western":"胃痛","tcm":"胃脘痛病","syndromes":[
    ("肝气犯胃证","L1_near",[("肝胃不和证","single")],""),
@@ -281,21 +279,15 @@ NEW_DISEASES = [
    ("胃阴不足证","L1_near",[("胃阴虚证","single")],""),
    ("瘀血停胃证","DROP",[],"主干无血瘀对应，按规则丢弃")]},
  {"prefix":"XE","gid":"GL-XE-2023","western":"泄泻","tcm":"泄泻病","syndromes":[
-   ("寒湿内盛证","L1_near",[("脾虚湿困证","single")],""),
    ("湿热伤中证","L1_near",[("大肠湿热证","single")],""),
    ("食滞肠胃证","L1_near",[("食伤脾胃证","single")],"食滞肠胃→食伤脾胃"),
    ("肝气乘脾证","L1_near",[("肝脾不调证","single")],""),
    ("脾胃虚弱证","L1_near",[("脾气虚证","single")],""),
    ("肾阳虚衰证","L1_near",[("脾肾阳虚证","single")],"")]},
  {"prefix":"FT","gid":"GL-FT-2023","western":"腹痛","tcm":"腹痛病","syndromes":[
-   ("寒邪内阻证","L1_near",[("胃寒证","single")],"寒邪内阻→胃寒"),
-   ("湿热壅滞证","L1_near",[("脾胃湿热证","single")],""),
    ("饮食积滞证","L1_near",[("食伤脾胃证","single")],""),
-   ("肝郁气滞证","L1_near",[("肝脾不调证","single")],""),
-   ("瘀血内停证","DROP",[],"主干无血瘀对应，按规则丢弃"),
-   ("中虚脏寒证","L1_near",[("脾胃阳虚证","single")],"")]},
+   ("瘀血内停证","DROP",[],"主干无血瘀对应，按规则丢弃")]},
  {"prefix":"OT","gid":"GL-OT-2008","western":"呕吐","tcm":"呕吐病","syndromes":[
-   ("外邪犯胃证","L1_near",[("胃寒证","single")],"外邪犯胃→胃寒"),
    ("饮食停滞证","L1_near",[("食伤脾胃证","single")],""),
    ("痰饮内阻证","L1_near",[("湿痰证","single")],""),
    ("肝气犯胃证","L1_near",[("肝胃不和证","single")],""),
@@ -309,6 +301,39 @@ NEW_DISEASES = [
    ("肠道湿热证","L1_near",[("大肠湿热证","single")],""),
    ("脾胃虚寒证","L1_near",[("脾胃阳虚证","single")],""),
    ("气不摄血证","L1_near",[("脾不统血证","single")],"气不摄血→脾不统血")]},
+]
+DEFERRED = [
+ {"guideline_id":"GL-PM-2023","western_disease":"痞满","tcm_disease":"胃痞病","syndrome_id":"PM-D1","syndrome_guideline":"胆胃郁热证","mapping_layer":"L2_composite","reason":"composite_not_used","note":"按精确+低风险口径暂缓","source_url":"https://zxyxh.whuhzzs.com/article/id/663f0acb798df2658cca3d50"},
+ {"guideline_id":"GL-PM-2023","western_disease":"痞满","tcm_disease":"胃痞病","syndrome_id":"PM-D2","syndrome_guideline":"脾胃虚弱（寒）证","mapping_layer":"L2_composite","reason":"composite_not_used","note":"按精确+低风险口径暂缓","source_url":"https://zxyxh.whuhzzs.com/article/id/663f0acb798df2658cca3d50"},
+ {"guideline_id":"GL-XE-2023","western_disease":"泄泻","tcm_disease":"泄泻病","syndrome_id":"XE-D1","syndrome_guideline":"寒湿内盛证","mapping_layer":"L1_near","reason":"medium_or_high_risk_near","note":"寒湿→脾虚湿困，寒邪成分丢失","source_url":"https://en.whuhzzs.com/data/article/zxyxh/preview/pdf/zgzxyjhxhzz-33-4-435.pdf"},
+ {"guideline_id":"GL-FT-2023","western_disease":"腹痛","tcm_disease":"腹痛病","syndrome_id":"FT-D1","syndrome_guideline":"寒邪内阻证","mapping_layer":"L1_near","reason":"medium_or_high_risk_near","note":"寒邪内阻→胃寒，实寒/部位有偏差","source_url":"https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2024.09.02"},
+ {"guideline_id":"GL-FT-2023","western_disease":"腹痛","tcm_disease":"腹痛病","syndrome_id":"FT-D2","syndrome_guideline":"湿热壅滞证","mapping_layer":"L1_near","reason":"medium_or_high_risk_near","note":"湿热壅滞→脾胃湿热，壅滞成分弱化","source_url":"https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2024.09.02"},
+ {"guideline_id":"GL-FT-2023","western_disease":"腹痛","tcm_disease":"腹痛病","syndrome_id":"FT-D3","syndrome_guideline":"肝郁气滞证","mapping_layer":"L1_near","reason":"medium_or_high_risk_near","note":"肝郁气滞≠肝脾不调","source_url":"https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2024.09.02"},
+ {"guideline_id":"GL-FT-2023","western_disease":"腹痛","tcm_disease":"腹痛病","syndrome_id":"FT-D4","syndrome_guideline":"中虚脏寒证","mapping_layer":"L1_near","reason":"medium_or_high_risk_near","note":"中虚脏寒→脾胃阳虚，中虚/寒凝成分弱化","source_url":"https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2024.09.02"},
+ {"guideline_id":"GL-OT-2008","western_disease":"呕吐","tcm_disease":"呕吐病","syndrome_id":"OT-D1","syndrome_guideline":"外邪犯胃证","mapping_layer":"L1_near","reason":"medium_or_high_risk_near","note":"外邪犯胃→胃寒，外感表证成分丢失","source_url":"http://medi-guide.meditool.cn/guidepdf/F5FB9070-B063-AA0B-712A-D37A64CB5C9E.pdf"},
+]
+DISEASE_SYMPTOMS += [
+ {"disease_id":"DIS-W-CNAG","western":"慢性非萎缩性胃炎","tcm":"胃痞病/胃脘痛病","subtype":"all","guideline_symptom":"嗳气","a_layer":"嗳气","source_id":"GL-CNAG-2025","source_text":"临床表现：嗳气","needs_review":1,"note":"A层主症补充"},
+ {"disease_id":"DIS-W-CNAG","western":"慢性非萎缩性胃炎","tcm":"胃痞病/胃脘痛病","subtype":"all","guideline_symptom":"反酸","a_layer":"泛吐酸水","source_id":"GL-CNAG-2025","source_text":"临床表现：反酸","needs_review":1,"note":"A层主症补充"},
+ {"disease_id":"DIS-W-CNAG","western":"慢性非萎缩性胃炎","tcm":"胃痞病/胃脘痛病","subtype":"all","guideline_symptom":"恶心","a_layer":"恶心呕吐","source_id":"GL-CNAG-2025","source_text":"临床表现：恶心","needs_review":1,"note":"A层主症补充"},
+ {"disease_id":"DIS-W-PU","western":"消化性溃疡","tcm":"胃脘痛病/胃疡病","subtype":"all","guideline_symptom":"反酸","a_layer":"泛吐酸水","source_id":"GL-PU-2025","source_text":"主症：反酸","needs_review":1,"note":"A层主症补充"},
+ {"disease_id":"DIS-W-PU","western":"消化性溃疡","tcm":"胃脘痛病/胃疡病","subtype":"all","guideline_symptom":"嗳气","a_layer":"嗳气","source_id":"GL-PU-2025","source_text":"主症：嗳气","needs_review":1,"note":"A层主症补充"},
+ {"disease_id":"DIS-W-PU","western":"消化性溃疡","tcm":"胃脘痛病/胃疡病","subtype":"all","guideline_symptom":"恶心呕吐","a_layer":"恶心呕吐","source_id":"GL-PU-2025","source_text":"主症：恶心呕吐","needs_review":1,"note":"A层主症补充"},
+ {"disease_id":"DIS-T-WP","western":"痞满","tcm":"胃痞病","subtype":"all","guideline_symptom":"嗳气","a_layer":"嗳气","source_id":"GL-PM-2023","source_text":"痞满常见症：嗳气","needs_review":1,"note":"A层主症补充"},
+ {"disease_id":"DIS-T-WP","western":"痞满","tcm":"胃痞病","subtype":"all","guideline_symptom":"食欲不振","a_layer":"食欲不振","source_id":"GL-PM-2023","source_text":"痞满常见症：纳呆","needs_review":1,"note":"A层主症补充"},
+ {"disease_id":"DIS-T-WT","western":"胃痛","tcm":"胃脘痛病","subtype":"all","guideline_symptom":"嗳气","a_layer":"嗳气","source_id":"GL-WT-2024","source_text":"胃痛常见症：嗳气","needs_review":1,"note":"A层主症补充"},
+ {"disease_id":"DIS-T-WT","western":"胃痛","tcm":"胃脘痛病","subtype":"all","guideline_symptom":"反酸","a_layer":"泛吐酸水","source_id":"GL-WT-2024","source_text":"胃痛常见症：反酸","needs_review":1,"note":"A层主症补充"},
+ {"disease_id":"DIS-T-WT","western":"胃痛","tcm":"胃脘痛病","subtype":"all","guideline_symptom":"腹胀","a_layer":"腹胀","source_id":"GL-WT-2024","source_text":"胃痛常见症：腹胀","needs_review":1,"note":"A层主症补充"},
+ {"disease_id":"DIS-T-XE","western":"泄泻","tcm":"泄泻病","subtype":"all","guideline_symptom":"腹痛","a_layer":"腹痛","source_id":"GL-XE-2023","source_text":"泄泻常见症：腹痛","needs_review":1,"note":"A层主症补充"},
+ {"disease_id":"DIS-T-XE","western":"泄泻","tcm":"泄泻病","subtype":"all","guideline_symptom":"完谷不化","a_layer":"完谷不化","source_id":"GL-XE-2023","source_text":"泄泻定义：完谷不化","needs_review":1,"note":"A层主症补充"},
+ {"disease_id":"DIS-T-FT","western":"腹痛","tcm":"腹痛病","subtype":"all","guideline_symptom":"腹胀","a_layer":"腹胀","source_id":"GL-FT-2023","source_text":"腹痛常见症：腹胀","needs_review":1,"note":"A层主症补充"},
+ {"disease_id":"DIS-T-FT","western":"腹痛","tcm":"腹痛病","subtype":"all","guideline_symptom":"嗳气","a_layer":"嗳气","source_id":"GL-FT-2023","source_text":"腹痛常见症：嗳气","needs_review":1,"note":"A层主症补充"},
+ {"disease_id":"DIS-T-FT","western":"腹痛","tcm":"腹痛病","subtype":"all","guideline_symptom":"恶心呕吐","a_layer":"恶心呕吐","source_id":"GL-FT-2023","source_text":"腹痛常见症：恶心呕吐","needs_review":1,"note":"A层主症补充"},
+ {"disease_id":"DIS-T-OT","western":"呕吐","tcm":"呕吐病","subtype":"all","guideline_symptom":"嗳气","a_layer":"嗳气","source_id":"GL-OT-2008","source_text":"呕吐常见症：嗳气","needs_review":1,"note":"A层主症补充"},
+ {"disease_id":"DIS-T-OT","western":"呕吐","tcm":"呕吐病","subtype":"all","guideline_symptom":"食欲不振","a_layer":"食欲不振","source_id":"GL-OT-2008","source_text":"呕吐常见症：纳呆","needs_review":1,"note":"A层主症补充"},
+ {"disease_id":"DIS-T-WX","western":"胃下垂","tcm":"胃缓病","subtype":"all","guideline_symptom":"腹胀","a_layer":"腹胀","source_id":"GL-WX-2015","source_text":"胃缓常见症：食后腹胀","needs_review":1,"note":"A层主症补充"},
+ {"disease_id":"DIS-T-WX","western":"胃下垂","tcm":"胃缓病","subtype":"all","guideline_symptom":"嗳气","a_layer":"嗳气","source_id":"GL-WX-2015","source_text":"胃缓常见症：嗳气","needs_review":1,"note":"A层主症补充"},
+ {"disease_id":"DIS-T-BX","western":"便血","tcm":"便血病","subtype":"all","guideline_symptom":"腹痛","a_layer":"腹痛","source_id":"GL-BX-2021","source_text":"便血常见症：腹痛","needs_review":1,"note":"A层主症补充"},
 ]
 for d in NEW_DISEASES:
     for i,(name,layer,targets,note) in enumerate(d["syndromes"],1):
@@ -401,6 +426,7 @@ write("disease_syndrome_prior_guideline.csv", prior_rows, ["disease_id","disease
 write("audit/guideline_syndrome_symptom_audit.csv", sym_rows, ["guideline_id","western_disease","syndrome_id","syndrome_guideline","field","symptom_text","segment","atom_guess","match_status","note"])
 write("audit/guideline_syndrome_formula_audit.csv", formula_rows, ["guideline_id","western_disease","syndrome_id","syndrome_guideline","formula_guideline","formula_status","formula_id_sofda","target_syndrome","note"])
 write("guideline_mapping_dropped.csv", drop_rows, ["guideline_id","western_disease","tcm_disease","syndrome_id","syndrome_guideline","reason","note","source_url"])
+write("guideline_mapping_deferred.csv", DEFERRED, ["guideline_id","western_disease","tcm_disease","syndrome_id","syndrome_guideline","mapping_layer","reason","note","source_url"])
 
 print("sources:",len(SOURCES))
 print("disease nodes:",len(DISEASES))
