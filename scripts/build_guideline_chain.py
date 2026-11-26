@@ -146,8 +146,9 @@ for s in SYNDROMES:
 
 write("guideline_disease_syndrome.csv", ds_rows, ["guideline_id","western_disease","tcm_disease","syndrome_id","syndrome_guideline","mapping_layer","component_role","sofda_syndrome","sofda_syndrome_id","sofda_scope","in_99_subgraph","in_main_37","note","source_url"])
 write("disease_syndrome_prior_guideline.csv", prior_rows, ["disease_id","disease_name","guideline_id","syndrome_id","syndrome_guideline","sofda_syndrome_id","sofda_syndrome","mapping_layer","weight","weight_status"])
-write("guideline_syndrome_symptom.csv", sym_rows, ["guideline_id","western_disease","syndrome_id","syndrome_guideline","field","symptom_text","segment","atom_guess","match_status","note"])
-write("guideline_syndrome_formula.csv", formula_rows, ["guideline_id","western_disease","syndrome_id","syndrome_guideline","formula_guideline","formula_status","formula_id_sofda","target_syndrome","note"])
+# 以下两张表仅用于映射审计/未来 L3，不进入主推理图
+write("audit/guideline_syndrome_symptom_audit.csv", sym_rows, ["guideline_id","western_disease","syndrome_id","syndrome_guideline","field","symptom_text","segment","atom_guess","match_status","note"])
+write("audit/guideline_syndrome_formula_audit.csv", formula_rows, ["guideline_id","western_disease","syndrome_id","syndrome_guideline","formula_guideline","formula_status","formula_id_sofda","target_syndrome","note"])
 write("guideline_mapping_dropped.csv", drop_rows, ["guideline_id","western_disease","tcm_disease","syndrome_id","syndrome_guideline","reason","note","source_url"])
 
 print("sources:",len(SOURCES))
