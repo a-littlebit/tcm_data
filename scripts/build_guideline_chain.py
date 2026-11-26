@@ -411,7 +411,23 @@ for s in SYNDROMES:
                                  "formula_id_sofda":"","target_syndrome":";".join(t for t,_ in s["targets"]),
                                  "note":"指南推荐方未在 SoFDA 方剂表中；以目标证候的 SoFDA 方剂为准"})
 
+RUNTIME_PREFIX = {"FD":"DIS-W-FD","CAG":"DIS-W-CAG","GERD":"DIS-W-GERD",
+                  "IBSD":"DIS-W-IBS","IBSC":"DIS-W-IBS","UC":"DIS-W-UC","CONST":"DIS-W-CONST",
+                  "CNAG":"DIS-W-CNAG","PU":"DIS-W-PU","PM":"DIS-T-WP","WT":"DIS-T-WT",
+                  "XE":"DIS-T-XE","FT":"DIS-T-FT","OT":"DIS-T-OT","WX":"DIS-T-WX","BX":"DIS-T-BX"}
+runtime_rows = []
+for r in ds_rows:
+    if r["review_status"] != "approved": continue
+    prefix = r["syndrome_id"].split("-")[0]
+    runtime_rows.append({"disease_id":RUNTIME_PREFIX[prefix],"disease_name":r["western_disease"],
+                         "guideline_id":r["guideline_id"],"syndrome_id":r["syndrome_id"],
+                         "syndrome_guideline":r["syndrome_guideline"],
+                         "sofda_syndrome_id":r["sofda_syndrome_id"],"sofda_syndrome":r["sofda_syndrome"],
+                         "mapping_layer":r["mapping_layer"],"component_role":r["component_role"],
+                         "review_status":r["review_status"]})
+
 write("guideline_disease_syndrome.csv", ds_rows, ["guideline_id","western_disease","tcm_disease","syndrome_id","syndrome_guideline","mapping_layer","component_role","sofda_syndrome","sofda_syndrome_id","sofda_scope","in_99_subgraph","in_main_37","review_status","note","source_url"])
+write("disease_syndrome_runtime.csv", runtime_rows, ["disease_id","disease_name","guideline_id","syndrome_id","syndrome_guideline","sofda_syndrome_id","sofda_syndrome","mapping_layer","component_role","review_status"])
 # 以下两张表仅用于映射审计/未来 L3，不进入主推理图
 write("audit/guideline_syndrome_symptom_audit.csv", sym_rows, ["guideline_id","western_disease","syndrome_id","syndrome_guideline","field","symptom_text","segment","atom_guess","match_status","note"])
 write("audit/guideline_syndrome_formula_audit.csv", formula_rows, ["guideline_id","western_disease","syndrome_id","syndrome_guideline","formula_guideline","formula_status","formula_id_sofda","target_syndrome","note"])
