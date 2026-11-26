@@ -1,9 +1,0 @@
-﻿guideline_id,western_disease,tcm_disease,syndrome_id,syndrome_guideline,mapping_layer,reason,note,source_url
-GL-PM-2023,痞满,胃痞病,PM-D1,胆胃郁热证,L2_composite,composite_not_used,按精确+低风险口径暂缓,https://zxyxh.whuhzzs.com/article/id/663f0acb798df2658cca3d50
-GL-PM-2023,痞满,胃痞病,PM-D2,脾胃虚弱（寒）证,L2_composite,composite_not_used,按精确+低风险口径暂缓,https://zxyxh.whuhzzs.com/article/id/663f0acb798df2658cca3d50
-GL-XE-2023,泄泻,泄泻病,XE-D1,寒湿内盛证,L1_near,medium_or_high_risk_near,寒湿→脾虚湿困，寒邪成分丢失,https://en.whuhzzs.com/data/article/zxyxh/preview/pdf/zgzxyjhxhzz-33-4-435.pdf
-GL-FT-2023,腹痛,腹痛病,FT-D1,寒邪内阻证,L1_near,medium_or_high_risk_near,寒邪内阻→胃寒，实寒/部位有偏差,https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2024.09.02
-GL-FT-2023,腹痛,腹痛病,FT-D2,湿热壅滞证,L1_near,medium_or_high_risk_near,湿热壅滞→脾胃湿热，壅滞成分弱化,https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2024.09.02
-GL-FT-2023,腹痛,腹痛病,FT-D3,肝郁气滞证,L1_near,medium_or_high_risk_near,肝郁气滞≠肝脾不调,https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2024.09.02
-GL-FT-2023,腹痛,腹痛病,FT-D4,中虚脏寒证,L1_near,medium_or_high_risk_near,中虚脏寒→脾胃阳虚，中虚/寒凝成分弱化,https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2024.09.02
-GL-OT-2008,呕吐,呕吐病,OT-D1,外邪犯胃证,L1_near,medium_or_high_risk_near,外邪犯胃→胃寒，外感表证成分丢失,http://medi-guide.meditool.cn/guidepdf/F5FB9070-B063-AA0B-712A-D37A64CB5C9E.pdf
