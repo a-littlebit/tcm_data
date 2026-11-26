@@ -15,3 +15,7 @@ GL-CAG-2025,慢性萎缩性胃炎,CAG-S5,脾胃虚弱证（脾胃虚寒证）,�
 GL-CAG-2025,慢性萎缩性胃炎,CAG-S5,脾胃虚弱证（脾胃虚寒证）,黄芪建中汤,in_sofda,Formula188,脾气虚证;脾胃阳虚证,指南推荐方在 SoFDA 方剂表中命中
 GL-CAG-2025,慢性萎缩性胃炎,CAG-S6,胃阴不足证,益胃汤,missing,,胃阴虚证,指南推荐方未在 SoFDA 方剂表中；以目标证候的 SoFDA 方剂为准
 GL-CAG-2025,慢性萎缩性胃炎,CAG-S6,胃阴不足证,沙参麦冬汤,in_sofda,Formula58,胃阴虚证,指南推荐方在 SoFDA 方剂表中命中
+GL-UC-2023,溃疡性结肠炎,UC-S1,大肠湿热证,芍药汤,in_sofda,Formula266,大肠湿热证,指南推荐方在 SoFDA 方剂表中命中
+GL-UC-2023,溃疡性结肠炎,UC-S2,热毒炽盛证,白头翁汤,in_sofda,Formula49,,指南推荐方在 SoFDA 方剂表中命中
+GL-UC-2023,溃疡性结肠炎,UC-S4,寒热错杂证,乌梅丸,in_sofda,Formula301,胃热证;脾胃阳虚证,指南推荐方在 SoFDA 方剂表中命中
+GL-UC-2023,溃疡性结肠炎,UC-S5,肝郁脾虚证,痛泻要方合四逆散,missing,,肝脾不调证,指南推荐方未在 SoFDA 方剂表中；以目标证候的 SoFDA 方剂为准

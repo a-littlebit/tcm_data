@@ -1,0 +1,16 @@
+﻿western_id,western_name,tcm_id,tcm_name,subtype,note
+DIS-W-FD,功能性消化不良,DIS-T-WP,胃痞病,PDS,餐后不适综合征 → 胃痞
+DIS-W-FD,功能性消化不良,DIS-T-WT,胃脘痛病,EPS,上腹痛综合征 → 胃痛
+DIS-W-FD,功能性消化不良,DIS-T-WP,胃痞病,PDS-EPS重叠,混合型以胃痞为主，兼胃痛
+DIS-W-CAG,慢性萎缩性胃炎,DIS-T-WP,胃痞病,primary,CAG 以上腹饱胀/痞满为主
+DIS-W-CAG,慢性萎缩性胃炎,DIS-T-WT,胃脘痛病,pain-predominant,CAG 以上腹痛为主
+DIS-W-GERD,胃食管反流病,DIS-T-TS,吐酸病,all,反酸/烧心为主
+DIS-W-IBS,肠易激综合征,DIS-T-XE,泄泻病,IBS-D,腹泻型
+DIS-W-IBS,肠易激综合征,DIS-T-BM,便秘病,IBS-C,便秘型
+DIS-W-IBS,肠易激综合征,DIS-T-XE,泄泻病,IBS-M,混合型，泄泻
+DIS-W-IBS,肠易激综合征,DIS-T-BM,便秘病,IBS-M,混合型，便秘
+DIS-W-IBS,肠易激综合征,DIS-T-FT,腹痛病,all,腹痛为主
+DIS-W-UC,溃疡性结肠炎,DIS-T-LJ,痢疾病,all,里急后重/脓血便
+DIS-W-UC,溃疡性结肠炎,DIS-T-BX,便血病,all,便血
+DIS-W-UC,溃疡性结肠炎,DIS-T-FT,腹痛病,all,腹痛
+DIS-W-CONST,便秘,DIS-T-BM,便秘病,all,排便困难

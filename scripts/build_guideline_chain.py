@@ -20,6 +20,10 @@ SOURCES = [
  {"guideline_id":"GL-FD-2025","title":"国际中医临床实践指南 功能性消化不良","version":"SCM 92-2025","publisher":"世界中联（WFCMS）","source_type":"国际组织标准","scope":"功能性消化不良","url":"https://www.wfcms.org/public/filespath/files/f91840910aa41d03eae8d32224b7dfb9.pdf","accessed":"2026-11-26"},
  {"guideline_id":"GL-CAG-2025","title":"慢性萎缩性胃炎中西医结合诊疗专家共识（2025年）","version":"2025","publisher":"中国中西医结合学会消化系统疾病专业委员会","source_type":"专家共识","scope":"慢性萎缩性胃炎","url":"https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2025.03.04","accessed":"2026-11-26"},
  {"guideline_id":"STD-GBT15657-2021","title":"中医病证分类与代码","version":"GB/T 15657-2021","publisher":"国家市场监督管理总局/国家标准化管理委员会","source_type":"国家标准","scope":"病名/证候代码","url":"https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/56a493cd-be7f-4b69-b21e-25ccd61a9ebd.pdf","accessed":"2026-11-26"},
+ {"guideline_id":"GL-GERD-2025","title":"胃食管反流病中西医结合诊疗专家共识（2025年）","version":"2025","publisher":"中国中西医结合学会消化系统疾病专业委员会","source_type":"专家共识","scope":"胃食管反流病","url":"https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2025.03.03","accessed":"2026-11-26"},
+ {"guideline_id":"GL-IBS-2025","title":"肠易激综合征中西医结合诊疗专家共识（2025年）","version":"2025","publisher":"中国中西医结合学会消化系统疾病专业委员会","source_type":"专家共识","scope":"肠易激综合征","url":"https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2025.03.01","accessed":"2026-11-26"},
+ {"guideline_id":"GL-UC-2023","title":"溃疡性结肠炎中医诊疗专家共识（2023）","version":"2023","publisher":"中华中医药学会脾胃病分会","source_type":"专家共识","scope":"溃疡性结肠炎","url":"http://www.zhzyyzz.com/CN/PDF/1413","accessed":"2026-11-26"},
+ {"guideline_id":"GL-CONST-2024","title":"便秘中医诊疗专家共识（2024）","version":"2024","publisher":"中华中医药学会脾胃病分会","source_type":"专家共识","scope":"便秘","url":"http://io.ctdm.org.cn/upload/ueditor/file/20260228/1772260939064014096.pdf","accessed":"2026-11-26"},
 ]
 
 DISEASES = [
@@ -27,6 +31,16 @@ DISEASES = [
  {"disease_id":"DIS-W-CAG","name":"慢性萎缩性胃炎","type":"western","source_id":"GL-CAG-2025","note":""},
  {"disease_id":"DIS-T-WP","name":"胃痞病","type":"tcm","source_id":"GB/T 15657-2021","note":"对应 FD-PDS；CAG 常见"},
  {"disease_id":"DIS-T-WT","name":"胃脘痛病","type":"tcm","source_id":"GB/T 15657-2021","note":"对应 FD-EPS；CAG 疼痛为主"},
+ {"disease_id":"DIS-W-GERD","name":"胃食管反流病","type":"western","source_id":"GL-GERD-2025","note":""},
+ {"disease_id":"DIS-W-IBS","name":"肠易激综合征","type":"western","source_id":"GL-IBS-2025","note":"IBS-D/IBS-C/IBS-M"},
+ {"disease_id":"DIS-W-UC","name":"溃疡性结肠炎","type":"western","source_id":"GL-UC-2023","note":""},
+ {"disease_id":"DIS-W-CONST","name":"便秘","type":"western","source_id":"GL-CONST-2024","note":"慢性便秘"},
+ {"disease_id":"DIS-T-TS","name":"吐酸病","type":"tcm","source_id":"GB/T 15657-2021","note":"GERD 反酸为主"},
+ {"disease_id":"DIS-T-XE","name":"泄泻病","type":"tcm","source_id":"GB/T 15657-2021","note":"IBS-D"},
+ {"disease_id":"DIS-T-BM","name":"便秘病","type":"tcm","source_id":"GB/T 15657-2021","note":"IBS-C、便秘"},
+ {"disease_id":"DIS-T-FT","name":"腹痛病","type":"tcm","source_id":"GB/T 15657-2021","note":"IBS/UC 腹痛"},
+ {"disease_id":"DIS-T-LJ","name":"痢疾病","type":"tcm","source_id":"GB/T 15657-2021","note":"UC 里急后重/脓血便"},
+ {"disease_id":"DIS-T-BX","name":"便血病","type":"tcm","source_id":"GB/T 15657-2021","note":"UC 便血"},
 ]
 DISEASE_MAP = [
  {"western_id":"DIS-W-FD","western_name":"功能性消化不良","tcm_id":"DIS-T-WP","tcm_name":"胃痞病","subtype":"PDS","note":"餐后不适综合征 → 胃痞"},
@@ -34,6 +48,16 @@ DISEASE_MAP = [
  {"western_id":"DIS-W-FD","western_name":"功能性消化不良","tcm_id":"DIS-T-WP","tcm_name":"胃痞病","subtype":"PDS-EPS重叠","note":"混合型以胃痞为主，兼胃痛"},
  {"western_id":"DIS-W-CAG","western_name":"慢性萎缩性胃炎","tcm_id":"DIS-T-WP","tcm_name":"胃痞病","subtype":"primary","note":"CAG 以上腹饱胀/痞满为主"},
  {"western_id":"DIS-W-CAG","western_name":"慢性萎缩性胃炎","tcm_id":"DIS-T-WT","tcm_name":"胃脘痛病","subtype":"pain-predominant","note":"CAG 以上腹痛为主"},
+ {"western_id":"DIS-W-GERD","western_name":"胃食管反流病","tcm_id":"DIS-T-TS","tcm_name":"吐酸病","subtype":"all","note":"反酸/烧心为主"},
+ {"western_id":"DIS-W-IBS","western_name":"肠易激综合征","tcm_id":"DIS-T-XE","tcm_name":"泄泻病","subtype":"IBS-D","note":"腹泻型"},
+ {"western_id":"DIS-W-IBS","western_name":"肠易激综合征","tcm_id":"DIS-T-BM","tcm_name":"便秘病","subtype":"IBS-C","note":"便秘型"},
+ {"western_id":"DIS-W-IBS","western_name":"肠易激综合征","tcm_id":"DIS-T-XE","tcm_name":"泄泻病","subtype":"IBS-M","note":"混合型，泄泻"},
+ {"western_id":"DIS-W-IBS","western_name":"肠易激综合征","tcm_id":"DIS-T-BM","tcm_name":"便秘病","subtype":"IBS-M","note":"混合型，便秘"},
+ {"western_id":"DIS-W-IBS","western_name":"肠易激综合征","tcm_id":"DIS-T-FT","tcm_name":"腹痛病","subtype":"all","note":"腹痛为主"},
+ {"western_id":"DIS-W-UC","western_name":"溃疡性结肠炎","tcm_id":"DIS-T-LJ","tcm_name":"痢疾病","subtype":"all","note":"里急后重/脓血便"},
+ {"western_id":"DIS-W-UC","western_name":"溃疡性结肠炎","tcm_id":"DIS-T-BX","tcm_name":"便血病","subtype":"all","note":"便血"},
+ {"western_id":"DIS-W-UC","western_name":"溃疡性结肠炎","tcm_id":"DIS-T-FT","tcm_name":"腹痛病","subtype":"all","note":"腹痛"},
+ {"western_id":"DIS-W-CONST","western_name":"便秘","tcm_id":"DIS-T-BM","tcm_name":"便秘病","subtype":"all","note":"排便困难"},
 ]
 
 DISEASE_SYMPTOMS = [
@@ -55,6 +79,16 @@ DISEASE_SYMPTOMS = [
  {"disease_id":"DIS-W-CAG","western":"慢性萎缩性胃炎","tcm":"胃痞病","subtype":"痞满为主","guideline_symptom":"胃脘胀满","a_layer":"胃脘痞满","source_id":"GL-CAG-2025","source_text":"5.1 临床表现：上腹饱胀/痞满","needs_review":1,"note":""},
  {"disease_id":"DIS-W-CAG","western":"慢性萎缩性胃炎","tcm":"胃脘痛病","subtype":"疼痛为主","guideline_symptom":"胃脘疼痛","a_layer":"胃脘疼痛","source_id":"GL-CAG-2025","source_text":"5.1 临床表现：上腹痛","needs_review":1,"note":""},
  {"disease_id":"DIS-W-CAG","western":"慢性萎缩性胃炎","tcm":"胃脘痛病","subtype":"疼痛为主","guideline_symptom":"胃脘灼痛","a_layer":"胃脘疼痛","source_id":"GL-CAG-2025","source_text":"5.1 临床表现：上腹痛/烧灼感","needs_review":1,"note":""},
+ {"disease_id":"DIS-W-GERD","western":"胃食管反流病","tcm":"吐酸病","subtype":"all","guideline_symptom":"反酸","a_layer":"泛吐酸水","source_id":"GL-GERD-2025","source_text":"4.1 肝胃不和：主症反酸","needs_review":1,"note":"GERD 核心主症"},
+ {"disease_id":"DIS-W-GERD","western":"胃食管反流病","tcm":"吐酸病","subtype":"all","guideline_symptom":"烧心","a_layer":"泛吐酸水","source_id":"GL-GERD-2025","source_text":"4.4 气郁痰阻：烧心反酸","needs_review":1,"note":"按反酸类主症处理，待复核"},
+ {"disease_id":"DIS-W-IBS","western":"肠易激综合征","tcm":"泄泻病","subtype":"IBS-D","guideline_symptom":"大便溏泻","a_layer":"大便稀溏","source_id":"GL-IBS-2025","source_text":"4.2.1 脾虚湿盛：餐后大便溏泻","needs_review":1,"note":""},
+ {"disease_id":"DIS-W-IBS","western":"肠易激综合征","tcm":"便秘病","subtype":"IBS-C","guideline_symptom":"排便困难","a_layer":"排便困难","source_id":"GL-IBS-2025","source_text":"4.2.2 肺脾气虚：排便困难","needs_review":1,"note":""},
+ {"disease_id":"DIS-W-IBS","western":"肠易激综合征","tcm":"腹痛病","subtype":"all","guideline_symptom":"腹痛","a_layer":"腹痛","source_id":"GL-IBS-2025","source_text":"4.2.1 肝郁脾虚：腹痛即泻","needs_review":1,"note":""},
+ {"disease_id":"DIS-W-UC","western":"溃疡性结肠炎","tcm":"痢疾病","subtype":"all","guideline_symptom":"里急后重","a_layer":"里急后重","source_id":"GL-UC-2023","source_text":"辨证分型 大肠湿热：里急后重","needs_review":1,"note":""},
+ {"disease_id":"DIS-W-UC","western":"溃疡性结肠炎","tcm":"便血病","subtype":"all","guideline_symptom":"便下黏液脓血","a_layer":"便血","source_id":"GL-UC-2023","source_text":"辨证分型 大肠湿热：便下黏液脓血","needs_review":1,"note":""},
+ {"disease_id":"DIS-W-UC","western":"溃疡性结肠炎","tcm":"腹痛病","subtype":"all","guideline_symptom":"腹痛","a_layer":"腹痛","source_id":"GL-UC-2023","source_text":"辨证分型 大肠湿热：腹痛","needs_review":1,"note":""},
+ {"disease_id":"DIS-W-CONST","western":"便秘","tcm":"便秘病","subtype":"all","guideline_symptom":"排便困难","a_layer":"排便困难","source_id":"GL-CONST-2024","source_text":"3.4 肺脾气虚：排便困难","needs_review":1,"note":""},
+ {"disease_id":"DIS-W-CONST","western":"便秘","tcm":"便秘病","subtype":"all","guideline_symptom":"大便干结","a_layer":"排便困难","source_id":"GL-CONST-2024","source_text":"3.1 大肠热结：大便干结","needs_review":1,"note":""},
 ]
 
 SYNDROMES = [
@@ -93,6 +127,95 @@ SYNDROMES = [
  {"sid":"CAG-S6","gid":"GL-CAG-2025","western":"慢性萎缩性胃炎","tcm":"胃痞病/胃脘痛病","name":"胃阴不足证","layer":"L1_near",
   "primary":["胃脘痞闷不适或灼痛"],"secondary":["饥不欲食或嘈杂","口干","大便干燥","形瘦食少"],"tongue":["舌红少津","苔少","脉细"],
   "targets":[("胃阴虚证","single")],"formula":["益胃汤","沙参麦冬汤"],"note":"胃阴不足→胃阴虚（近义）"},
+ # GERD
+ {"sid":"GERD-S1","gid":"GL-GERD-2025","western":"胃食管反流病","tcm":"吐酸病","name":"肝胃不和证","layer":"L1_exact",
+  "primary":["反酸","胸胁胀满","嗳气","腹胀"],"secondary":["纳差","情绪不畅则加重","恶心欲吐","胸闷善太息"],"tongue":["舌质淡红","舌苔白或薄白","脉弦"],
+  "targets":[("肝胃不和证","single")],"formula":[],"note":""},
+ {"sid":"GERD-S2","gid":"GL-GERD-2025","western":"胃食管反流病","tcm":"吐酸病","name":"肝胃郁热证","layer":"L2_composite",
+  "primary":["反酸","胸骨后灼痛","嘈杂"],"secondary":["心烦易怒","两胁胀满","口干口苦","大便秘结"],"tongue":["舌质红","舌苔黄","脉弦滑"],
+  "targets":[("胃热证","热"),("肝胃不和证","肝胃")],"formula":[],"note":"按热+肝胃拆分"},
+ {"sid":"GERD-S3","gid":"GL-GERD-2025","western":"胃食管反流病","tcm":"吐酸病","name":"中虚气逆证","layer":"L1_near",
+  "primary":["反酸","泛吐清涎","嗳气","胃脘隐痛"],"secondary":["食少纳差","胃脘痞满","神疲乏力","大便稀溏"],"tongue":["舌质淡红","苔薄白或白腻","脉沉细或细弱"],
+  "targets":[("胃气虚证","single")],"formula":[],"note":"中虚气逆→胃气虚（近义）"},
+ {"sid":"GERD-S4","gid":"GL-GERD-2025","western":"胃食管反流病","tcm":"吐酸病","name":"气郁痰阻证","layer":"L1_near",
+  "primary":["咽喉不适如有痰梗，情志不畅则加重","胸膺不适","烧心反酸"],"secondary":["嗳气或反流","声音嘶哑","胃脘胀满","精神抑郁"],"tongue":["舌质淡红","舌苔腻或白厚","脉弦滑"],
+  "targets":[("湿痰证","single")],"formula":[],"note":"气郁为兼症，主干取湿痰"},
+ {"sid":"GERD-S5","gid":"GL-GERD-2025","western":"胃食管反流病","tcm":"吐酸病","name":"气滞血瘀证","layer":"DROP",
+  "primary":["反酸日久","胸骨后刺痛或疼痛部位固定","吞咽困难"],"secondary":["嗳气","胸胁胀满","呕血便血","情绪不畅则加重"],"tongue":["舌质暗或有瘀斑","舌苔白","脉弦细或弦涩"],
+  "targets":[],"formula":[],"note":"主干无血瘀对应，按规则丢弃"},
+ {"sid":"GERD-S6","gid":"GL-GERD-2025","western":"胃食管反流病","tcm":"吐酸病","name":"寒热错杂证","layer":"L2_composite",
+  "primary":["胸骨后或胃脘部烧灼不适","反酸或泛吐清水","胃脘隐痛，喜温喜按"],"secondary":["食欲不振","神疲乏力","肠鸣便溏","手足不温","口干口苦"],"tongue":["舌质红","苔白","脉虚弱"],
+  "targets":[("胃热证","热"),("脾胃阳虚证","寒")],"formula":[],"note":"按寒热两端拆分"},
+ # IBS-D
+ {"sid":"IBSD-S1","gid":"GL-IBS-2025","western":"肠易激综合征","tcm":"泄泻病/腹痛病","name":"肝郁脾虚证","layer":"L1_near",
+  "primary":["腹痛即泻，泻后痛减","发作与情绪变化有关"],"secondary":["胸胁胀闷","嗳气食少","身倦乏力"],"tongue":["舌淡胖或伴有齿痕","苔薄白","脉弦"],
+  "targets":[("肝脾不调证","single")],"formula":[],"note":"肝郁脾虚→肝脾不调"},
+ {"sid":"IBSD-S2","gid":"GL-IBS-2025","western":"肠易激综合征","tcm":"泄泻病/腹痛病","name":"脾虚湿盛证","layer":"L1_near",
+  "primary":["餐后大便溏泻","腹痛肠鸣"],"secondary":["劳累或受凉后发作或加重","神疲倦怠","纳差"],"tongue":["舌淡","边有齿痕","苔白腻","脉虚弱"],
+  "targets":[("脾虚湿困证","single")],"formula":[],"note":"脾虚湿盛→脾虚湿困"},
+ {"sid":"IBSD-S3","gid":"GL-IBS-2025","western":"肠易激综合征","tcm":"泄泻病/腹痛病","name":"脾肾阳虚证","layer":"L1_exact",
+  "primary":["黎明前脐腹作痛，肠鸣即泻","腹部冷痛，得温痛减"],"secondary":["腰膝酸软","大便或有不消化食物","形寒肢冷"],"tongue":["舌淡胖","苔白滑","脉沉弱"],
+  "targets":[("脾肾阳虚证","single")],"formula":[],"note":""},
+ {"sid":"IBSD-S4","gid":"GL-IBS-2025","western":"肠易激综合征","tcm":"泄泻病/腹痛病","name":"大肠湿热证","layer":"L1_exact",
+  "primary":["腹痛即泻，泻下急迫或泻而不爽","大便气味臭秽，肛门灼热"],"secondary":["脘腹不舒","烦热口渴或渴不欲饮","口干口黏"],"tongue":["舌红","苔黄腻","脉濡数或滑数"],
+  "targets":[("大肠湿热证","single")],"formula":[],"note":""},
+ # IBS-C
+ {"sid":"IBSC-S1","gid":"GL-IBS-2025","western":"肠易激综合征","tcm":"便秘病/腹痛病","name":"肝郁气滞证","layer":"L1_near",
+  "primary":["大便干结，或不甚干结，欲便而不得出","胸胁痞满胀痛"],"secondary":["肠鸣矢气","嗳气频作","情绪不畅时症状明显"],"tongue":["舌质淡","苔薄白","脉弦"],
+  "targets":[("肝脾不调证","single")],"formula":[],"note":"气滞为主，主干取肝脾不调"},
+ {"sid":"IBSC-S2","gid":"GL-IBS-2025","western":"肠易激综合征","tcm":"便秘病/腹痛病","name":"大肠燥热证","layer":"L1_near",
+  "primary":["大便干结，数日一行","腹胀腹痛，按之明显"],"secondary":["口干口臭","面红心烦","小便短赤"],"tongue":["舌质红","苔黄少津","脉滑数"],
+  "targets":[("大肠结热证","single")],"formula":[],"note":"大肠燥热→大肠结热"},
+ {"sid":"IBSC-S3","gid":"GL-IBS-2025","western":"肠易激综合征","tcm":"便秘病/腹痛病","name":"阴虚肠燥证","layer":"L1_near",
+  "primary":["大便硬结难下，如羊屎状","少腹疼痛或按之胀痛"],"secondary":["口干","形体消瘦","潮热盗汗"],"tongue":["舌红少苔","脉细数"],
+  "targets":[("大肠津亏证","single")],"formula":[],"note":"阴虚肠燥→大肠津亏"},
+ {"sid":"IBSC-S4","gid":"GL-IBS-2025","western":"肠易激综合征","tcm":"便秘病/腹痛病","name":"脾肾阳虚证","layer":"L1_exact",
+  "primary":["大便干或不干，排出困难","腹中冷痛，得热则减"],"secondary":["小便清长或不利","四肢不温","面色白"],"tongue":["舌淡苔白","脉沉迟"],
+  "targets":[("脾肾阳虚证","single")],"formula":[],"note":""},
+ {"sid":"IBSC-S5","gid":"GL-IBS-2025","western":"肠易激综合征","tcm":"便秘病/腹痛病","name":"肺脾气虚证","layer":"L1_exact",
+  "primary":["大便干或不干，虽有便意，但排便困难","用力努挣则汗出短气"],"secondary":["面白神疲","肢倦懒言","便后乏力"],"tongue":["舌淡苔白","脉弱"],
+  "targets":[("肺脾气虚证","single")],"formula":[],"note":""},
+ # UC
+ {"sid":"UC-S1","gid":"GL-UC-2023","western":"溃疡性结肠炎","tcm":"痢疾病/便血病","name":"大肠湿热证","layer":"L1_exact",
+  "primary":["腹泻，便下黏液脓血","腹痛","里急后重"],"secondary":["肛门灼热","腹胀","小便短赤","口干","口苦"],"tongue":["舌质红","苔黄腻","脉滑"],
+  "targets":[("大肠湿热证","single")],"formula":["芍药汤"],"note":""},
+ {"sid":"UC-S2","gid":"GL-UC-2023","western":"溃疡性结肠炎","tcm":"痢疾病/便血病","name":"热毒炽盛证","layer":"DROP",
+  "primary":["便下脓血或血便，量多次频","腹痛明显","发热"],"secondary":["里急后重","腹胀","口渴","烦躁不安"],"tongue":["舌质红","苔黄燥","脉滑数"],
+  "targets":[],"formula":["白头翁汤"],"note":"主干无热毒对应，按规则丢弃"},
+ {"sid":"UC-S3","gid":"GL-UC-2023","western":"溃疡性结肠炎","tcm":"痢疾病/便血病","name":"脾虚湿蕴证","layer":"L1_near",
+  "primary":["黏液脓血便，白多赤少，或为白冻","腹泻便溏，夹有不消化食物","脘腹胀满"],"secondary":["腹部隐痛","肢体困倦","食少纳差","神疲懒言"],"tongue":["舌质淡红","边有齿痕","苔薄白腻","脉细弱或细滑"],
+  "targets":[("脾虚湿困证","single")],"formula":[],"note":"脾虚湿蕴→脾虚湿困"},
+ {"sid":"UC-S4","gid":"GL-UC-2023","western":"溃疡性结肠炎","tcm":"痢疾病/便血病","name":"寒热错杂证","layer":"L2_composite",
+  "primary":["下痢黏液脓血，反复发作","畏寒怕冷","腹痛绵绵"],"secondary":["肛门灼热","口渴不欲饮","饥不欲食"],"tongue":["舌质红或淡红","苔薄黄","脉弦或细弦"],
+  "targets":[("胃热证","热"),("脾胃阳虚证","寒")],"formula":["乌梅丸"],"note":"按寒热两端拆分"},
+ {"sid":"UC-S5","gid":"GL-UC-2023","western":"溃疡性结肠炎","tcm":"痢疾病/便血病","name":"肝郁脾虚证","layer":"L1_near",
+  "primary":["情绪抑郁或焦虑不安，常因情志因素诱发大便次数增多","大便稀烂或黏液便","腹痛即泻，泻后痛减"],"secondary":["排便不爽","饮食减少","腹胀","肠鸣"],"tongue":["舌质淡红","苔薄白","脉弦或弦细"],
+  "targets":[("肝脾不调证","single")],"formula":["痛泻要方合四逆散"],"note":"肝郁脾虚→肝脾不调"},
+ # 便秘
+ {"sid":"CONST-S1","gid":"GL-CONST-2024","western":"便秘","tcm":"便秘病","name":"大肠热结证","layer":"L1_near",
+  "primary":["大便干结","腹胀或腹痛"],"secondary":["口干口臭","面红身热","心烦不安","小便短赤"],"tongue":["舌红","苔黄燥或焦黄起芒刺","脉滑数"],
+  "targets":[("大肠结热证","single")],"formula":[],"note":"大肠热结→大肠结热"},
+ {"sid":"CONST-S2","gid":"GL-CONST-2024","western":"便秘","tcm":"便秘病","name":"大肠寒结证","layer":"L1_near",
+  "primary":["大便艰涩","腹中冷痛，胀满拒按"],"secondary":["手足不温","口淡不渴"],"tongue":["舌淡暗","苔白腻","脉弦紧"],
+  "targets":[("大肠虚寒证","single")],"formula":[],"note":"实寒 vs 虚寒，主干取大肠虚寒"},
+ {"sid":"CONST-S3","gid":"GL-CONST-2024","western":"便秘","tcm":"便秘病","name":"胃肠气滞证","layer":"L1_near",
+  "primary":["大便干结，欲便不出","腹胀"],"secondary":["胸胁满闷","嗳气呃逆","食欲不振","肠鸣矢气"],"tongue":["舌苔薄白或薄黄或薄腻","脉弦"],
+  "targets":[("肝脾不调证","single")],"formula":[],"note":"气滞为主，主干取肝脾不调"},
+ {"sid":"CONST-S4","gid":"GL-CONST-2024","western":"便秘","tcm":"便秘病","name":"肺脾气虚证","layer":"L1_exact",
+  "primary":["大便并不干硬，虽有便意但排出困难","汗出气短"],"secondary":["便后乏力","面白神疲","肢倦懒言"],"tongue":["舌淡胖或边有齿痕","苔薄白","脉弱"],
+  "targets":[("肺脾气虚证","single")],"formula":[],"note":""},
+ {"sid":"CONST-S5","gid":"GL-CONST-2024","western":"便秘","tcm":"便秘病","name":"血虚津亏证","layer":"DROP",
+  "primary":["大便干结","面色无华"],"secondary":["皮肤干燥","头晕目眩","心悸气短","口唇色淡"],"tongue":["舌淡","苔白","脉细"],
+  "targets":[],"formula":[],"note":"主干无血虚对应，按规则丢弃"},
+ {"sid":"CONST-S6","gid":"GL-CONST-2024","western":"便秘","tcm":"便秘病","name":"肠热阴虚证","layer":"L1_near",
+  "primary":["大便干结，便如羊粪","口干少津"],"secondary":["形体消瘦","头晕耳鸣","手足心热","两颧红赤","潮热盗汗","心烦少眠"],"tongue":["舌红","少苔","脉细数"],
+  "targets":[("大肠津亏证","single")],"formula":[],"note":"肠热阴虚→大肠津亏"},
+ {"sid":"CONST-S7","gid":"GL-CONST-2024","western":"便秘","tcm":"便秘病","name":"脾肾阳虚证","layer":"L1_exact",
+  "primary":["大便干或不干，排出困难","四肢不温"],"secondary":["面色晄白","腹中冷痛或腰膝酸冷","小便清长"],"tongue":["舌淡","苔白","脉沉迟或沉弦"],
+  "targets":[("脾肾阳虚证","single")],"formula":[],"note":""},
+ {"sid":"CONST-S8","gid":"GL-CONST-2024","western":"便秘","tcm":"便秘病","name":"寒热错杂证","layer":"L2_composite",
+  "primary":["大便干结，排出困难","胃脘/少腹恶寒不适或冷痛"],"secondary":["口干不欲饮","胸胁胀满","小便短赤"],"tongue":["舌边尖红","苔薄黄","脉弦细"],
+  "targets":[("胃热证","热"),("脾胃阳虚证","寒")],"formula":[],"note":"按寒热两端拆分"},
 ]
 
 def split_phrase(s):
@@ -112,8 +235,11 @@ def match_atom(text):
     if bestv: return variants[bestv], "near"
     return t, "new"
 
+OUT = "archive/pending_review"
 def write(fname, rows, fields):
-    with open(P("data","processed",fname),"w",encoding="utf-8-sig",newline="") as f:
+    path = P("data","processed",OUT,fname)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path,"w",encoding="utf-8-sig",newline="") as f:
         w=csv.DictWriter(f,fieldnames=fields); w.writeheader(); w.writerows(rows)
 
 write("guideline_sources.csv", SOURCES, ["guideline_id","title","version","publisher","source_type","scope","url","accessed"])
@@ -142,7 +268,10 @@ for s in SYNDROMES:
                             "syndrome_id":s["sid"],"syndrome_guideline":s["name"],"mapping_layer":s["layer"],
                             "component_role":role,"sofda_syndrome":tname,"sofda_syndrome_id":r["Syndrome_ID"],
                             "sofda_scope":sc,"in_99_subgraph":in99,"in_main_37":in37,"note":s["note"],"source_url":src_url})
-            prior_rows.append({"disease_id":"DIS-W-FD" if "FD" in s["sid"] else "DIS-W-CAG",
+            prefix = s["sid"].split("-")[0]
+            did = {"FD":"DIS-W-FD","CAG":"DIS-W-CAG","GERD":"DIS-W-GERD",
+                   "IBSD":"DIS-W-IBS","IBSC":"DIS-W-IBS","UC":"DIS-W-UC","CONST":"DIS-W-CONST"}[prefix]
+            prior_rows.append({"disease_id":did,
                                "disease_name":s["western"],"guideline_id":s["gid"],"syndrome_id":s["sid"],
                                "syndrome_guideline":s["name"],"sofda_syndrome_id":r["Syndrome_ID"],
                                "sofda_syndrome":tname,"mapping_layer":s["layer"]})

@@ -1,6 +1,0 @@
-﻿western_id,western_name,tcm_id,tcm_name,subtype,note
-DIS-W-FD,功能性消化不良,DIS-T-WP,胃痞病,PDS,餐后不适综合征 → 胃痞
-DIS-W-FD,功能性消化不良,DIS-T-WT,胃脘痛病,EPS,上腹痛综合征 → 胃痛
-DIS-W-FD,功能性消化不良,DIS-T-WP,胃痞病,PDS-EPS重叠,混合型以胃痞为主，兼胃痛
-DIS-W-CAG,慢性萎缩性胃炎,DIS-T-WP,胃痞病,primary,CAG 以上腹饱胀/痞满为主
-DIS-W-CAG,慢性萎缩性胃炎,DIS-T-WT,胃脘痛病,pain-predominant,CAG 以上腹痛为主

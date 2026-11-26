@@ -1,0 +1,15 @@
+﻿disease_id,name,type,source_id,note
+DIS-W-FD,功能性消化不良,western,GL-FD-2025,PDS/EPS/混合型
+DIS-W-CAG,慢性萎缩性胃炎,western,GL-CAG-2025,
+DIS-T-WP,胃痞病,tcm,GB/T 15657-2021,对应 FD-PDS；CAG 常见
+DIS-T-WT,胃脘痛病,tcm,GB/T 15657-2021,对应 FD-EPS；CAG 疼痛为主
+DIS-W-GERD,胃食管反流病,western,GL-GERD-2025,
+DIS-W-IBS,肠易激综合征,western,GL-IBS-2025,IBS-D/IBS-C/IBS-M
+DIS-W-UC,溃疡性结肠炎,western,GL-UC-2023,
+DIS-W-CONST,便秘,western,GL-CONST-2024,慢性便秘
+DIS-T-TS,吐酸病,tcm,GB/T 15657-2021,GERD 反酸为主
+DIS-T-XE,泄泻病,tcm,GB/T 15657-2021,IBS-D
+DIS-T-BM,便秘病,tcm,GB/T 15657-2021,IBS-C、便秘
+DIS-T-FT,腹痛病,tcm,GB/T 15657-2021,IBS/UC 腹痛
+DIS-T-LJ,痢疾病,tcm,GB/T 15657-2021,UC 里急后重/脓血便
+DIS-T-BX,便血病,tcm,GB/T 15657-2021,UC 便血

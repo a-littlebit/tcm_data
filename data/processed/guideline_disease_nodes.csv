@@ -1,5 +1,0 @@
-﻿disease_id,name,type,source_id,note
-DIS-W-FD,功能性消化不良,western,GL-FD-2025,PDS/EPS/混合型
-DIS-W-CAG,慢性萎缩性胃炎,western,GL-CAG-2025,
-DIS-T-WP,胃痞病,tcm,GB/T 15657-2021,对应 FD-PDS；CAG 常见
-DIS-T-WT,胃脘痛病,tcm,GB/T 15657-2021,对应 FD-EPS；CAG 疼痛为主
