@@ -15,9 +15,9 @@
 - Python `>=3.13`，统一用 `uv run` 执行。
 - 构建只读 `data/`，不写 `data/`；产物只写 `build/kg/`。
 - 图谱不存 `review_status`；任何 CSV 表头不得出现该字段。
-- 当前基线：2046 节点、5251 边。
+- 当前基线：2046 节点、5250 边。
 - 节点基线：A 14、B 781、Disease 19、GuidelineSyndrome 75、Syndrome 99、Formula 338、Herb 579、ContraindicationRule 141。
-- 边基线：`PROJECTS_TO` 81、`HAS_SYMPTOM` 1327、`HAS_MANIFESTATION` 43、`HAS_SYNDROME` 75、`SAME_AS` 17、`APPROX_OF` 57、`TCM_NAME_OF` 19、`RECOMMENDS` 370、`CONTAINS` 3262。
+- 边基线：`PROJECTS_TO` 81、`HAS_SYMPTOM` 1327、`HAS_MANIFESTATION` 43、`HAS_SYNDROME` 75、`SAME_AS` 17、`APPROX_OF` 57、`TCM_NAME_OF` 19、`RECOMMENDS` 369、`CONTAINS` 3262。
 - 方剂组成只收 `ingredient_type=herb`；5 个化学辅料和 7 条组成边不入图。
 - CSV 统一 UTF-8 BOM、逗号分隔、空字符串表示空值、列表用 `；` 分隔、行按主键排序。
 - Neo4j 连接：`localhost:7687`，`NEO4J_PASSWORD` 必填；只有显式 `--wipe` 才清库；密码不打印。
@@ -339,7 +339,7 @@ def test_edge_counts():
     assert len(edges["same_as"]) == 17
     assert len(edges["approx_of"]) == 57
     assert len(edges["tcm_name_of"]) == 19
-    assert len(edges["recommends"]) == 370
+    assert len(edges["recommends"]) == 369
     assert len(edges["contains"]) == 3262
 
 
@@ -384,7 +384,7 @@ Expected: FAIL，`AttributeError: module 'kg_build' has no attribute 'build_edge
 - `same_as`：`syndrome_guideline == sofda_syndrome` 的 17 条。
 - `approx_of`：名称不等的 57 条，带 `mapping_layer/component_role/note`。
 - `tcm_name_of`：`disease_map` 19 条。
-- `recommends`：99 证型的 370 条。
+- `recommends`：99 证型的 369 条。
 - `contains`：上述方剂的 `ingredient_type=="herb"` 3262 条。
 - 所有边按唯一键排序。
 
@@ -439,7 +439,7 @@ git commit -m "feat: build KG edges" -- scripts/kg_build.py tests/test_kg_build.
   "source_commit": "sha",
   "git_dirty": true,
   "python_version": "3.13.x",
-  "counts": {"nodes": 2046, "edges": 5251, "by_label": {}, "by_type": {}},
+  "counts": {"nodes": 2046, "edges": 5250, "by_label": {}, "by_type": {}},
   "baseline": {},
   "delta": {},
   "files": [{"path": "nodes_asymptom.csv", "rows": 14, "sha256": "..."}]
@@ -470,7 +470,7 @@ def test_validate_passes_and_reports_counts():
     assert report["ok"] is True
     assert report["errors"] == []
     assert report["counts"]["nodes"] == 2046
-    assert report["counts"]["edges"] == 5251
+    assert report["counts"]["edges"] == 5250
 
 
 def test_validate_rejects_missing_reference():
@@ -507,7 +507,7 @@ def test_build_writes_files_and_is_deterministic(tmp_path):
     assert (tmp_path / "a" / "manifest.json").exists()
     assert (tmp_path / "a" / "validation.json").exists()
     assert first["counts"]["nodes"] == 2046
-    assert first["counts"]["edges"] == 5251
+    assert first["counts"]["edges"] == 5250
 
 
 def test_no_review_status_in_headers(tmp_path):
@@ -586,7 +586,7 @@ def test_load_build_matches_manifest(tmp_path):
     manifest, nodes, edges = load_build(tmp_path)
     assert manifest["counts"]["nodes"] == 2046
     assert sum(len(v) for v in nodes.values()) == 2046
-    assert sum(len(v) for v in edges.values()) == 5251
+    assert sum(len(v) for v in edges.values()) == 5250
 
 
 def test_main_dry_run_needs_no_password(tmp_path, monkeypatch, capsys):
@@ -667,7 +667,7 @@ git commit -m "feat: import KG into Neo4j" -- scripts/kg_import_neo4j.py tests/t
 - [ ] **Step 1: 生成构建产物**
 
 Run: `uv run python scripts/kg_build.py`
-Expected: 输出 `nodes: 2046 edges: 5251`，`build/kg/` 下 17 个 CSV、`manifest.json`、`validation.json`
+Expected: 输出 `nodes: 2046 edges: 5250`，`build/kg/` 下 17 个 CSV、`manifest.json`、`validation.json`
 
 - [ ] **Step 2: 检查 `validation.json` 与 `manifest.json`**
 
@@ -677,7 +677,7 @@ Run:
 uv run python -c "import json; v=json.load(open('build/kg/validation.json',encoding='utf-8')); m=json.load(open('build/kg/manifest.json',encoding='utf-8')); print(v['ok'], len(v['errors']), len(v['warnings']), m['counts']['nodes'], m['counts']['edges'])"
 ```
 
-Expected: `True 0 0 2046 5251`（warning 数允许大于 0，但当前基线应为 0）
+Expected: `True 0 0 2046 5250`（warning 数允许大于 0，但当前基线应为 0）
 
 - [ ] **Step 3: 导入 Neo4j**
 
@@ -686,7 +686,7 @@ $env:NEO4J_PASSWORD="<本机密码>"
 uv run python scripts/kg_import_neo4j.py --wipe
 ```
 
-Expected: 退出码 0，回读计数 2046 节点、5251 边
+Expected: 退出码 0，回读计数 2046 节点、5250 边
 
 - [ ] **Step 4: 跑验收查询**
 
@@ -701,7 +701,7 @@ MATCH (d:Disease {id:'DIS-W-FD'})-[:HAS_SYNDROME]->(g:GuidelineSyndrome)-[:SAME_
 MATCH (f:Formula {name:'安中片'})-[:CONTAINS]->(h:Herb) RETURN count(h);
 ```
 
-Expected: `2046, 5251, 10, 37, 6, 7`
+Expected: `2046, 5250, 10, 37, 6, 7`
 
 - [ ] **Step 5: 提交构建产物**
 
