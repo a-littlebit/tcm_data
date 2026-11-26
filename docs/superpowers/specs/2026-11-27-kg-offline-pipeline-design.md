@@ -95,7 +95,7 @@ build/kg/
 | `scripts/kg_import_neo4j.py` | 清库、约束、批量导入、回读校验 |
 
 - 构建只依赖 Python 标准库。
-- 导入依赖 `neo4j` 驱动：`uv add neo4j`。
+- 导入依赖 `neo4j` 驱动：`uv add "neo4j>=4.4,<5"`。本机 Neo4j 4.2.1 与 6.x 驱动的 bookmark 格式不兼容，因此固定在 4.4.x。
 - 测试依赖 `pytest`：`uv add --dev pytest`。
 - `.gitignore` 由忽略整个 `build/` 改为忽略 `build/*` 并保留 `build/kg/**`，让三项产物可提交。
 
@@ -246,7 +246,7 @@ build/kg/
 - `NEO4J_URI` 默认 `bolt://localhost:7687`
 - `NEO4J_USER` 默认 `neo4j`
 - `NEO4J_PASSWORD` 必填，缺失直接退出
-- `NEO4J_DATABASE` 默认 `neo4j`
+- `NEO4J_DATABASE` 可选；未设置时不指定 database，兼容 Neo4j 4.2 / Bolt 3.0（该版本不支持 database 选择）。
 - 密码不打印、不写日志
 
 ### 8.2 执行顺序

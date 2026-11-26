@@ -153,7 +153,7 @@ Expected: PASS，4 passed
 - [ ] **Step 5: 增加依赖并调整 `.gitignore`**
 
 ```powershell
-uv add neo4j
+uv add "neo4j>=4.4,<5"
 uv add --dev pytest
 ```
 
