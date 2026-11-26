@@ -1,0 +1,1360 @@
+﻿Formula_ID,Formula_name,Formula_name_en,dosage_form,formula_type,herb_count,syndrome_count,name_missing,name_duplicate,source
+Formula01,补中益气汤,BU ZHONG YI QI TANG,汤剂,传统剂型,8,5,0,0,SoFDA
+Formula02,大承气汤,DA CHENG QI TANG,汤剂,传统剂型,4,6,0,0,SoFDA
+Formula03,真武汤,ZHEN WU TANG,汤剂,传统剂型,5,5,0,0,SoFDA
+Formula04,抵当汤,DI DANG TANG,汤剂,传统剂型,4,4,0,0,SoFDA
+Formula05,理中汤,LI ZHONG TANG,汤剂,传统剂型,4,3,0,0,SoFDA
+Formula06,理中丸,LI ZHONG WAN,丸剂,传统剂型,4,1,0,0,SoFDA
+Formula07,银翘散,YIN QIAO SAN,散剂,传统剂型,9,4,0,0,SoFDA
+Formula08,生脉散,SHENG MAI SAN,散剂,传统剂型,3,4,0,0,SoFDA
+Formula09,桑菊饮,SANG JU YIN,unknown,未标注,8,4,0,0,SoFDA
+Formula10,四逆汤,SI NI TANG,汤剂,传统剂型,3,3,0,0,SoFDA
+Formula100,苍莎导痰丸,CANG SHA DAO TAN WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula1000,养血调经膏,YANG XUE TIAO JING GAO,膏剂,传统剂型,19,1,0,0,SoFDA
+Formula1001,养血饮口服液,YANG XUE YIN KOU FU YE,口服液,现代剂型,5,1,0,0,SoFDA
+Formula1002,养阴降糖片,YANG YIN JIANG TANG PIAN,片剂,现代剂型,12,1,0,0,SoFDA
+Formula1003,养阴降压胶囊,YANG YIN JIANG YA JIAO NANG,胶囊剂,现代剂型,16,2,0,0,SoFDA
+Formula1004,养阴镇静片,YANG YIN ZHEN JING PIAN,片剂,现代剂型,14,1,0,0,SoFDA
+Formula1005,腰肾膏,YAO SHEN GAO,膏剂,传统剂型,27,1,0,0,SoFDA
+Formula1006,噎膈丸,YE GE WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula1007,夜尿宁丸,YE NIAO NING WAN,丸剂,传统剂型,4,2,0,0,SoFDA
+Formula1008,夜宁冲剂,YE NING CHONG JI,颗粒剂,现代剂型,7,1,0,0,SoFDA
+Formula1009,夜宁糖浆,YE NING TANG JIANG,糖浆剂,现代剂型,7,1,0,0,SoFDA
+Formula101,柴胡参术汤,CHAI HU SHEN ZHU TANG,汤剂,传统剂型,9,1,0,0,SoFDA
+Formula1010,液状琼玉膏,YE ZHUANG QIONG YU GAO,膏剂,传统剂型,3,1,0,0,SoFDA
+Formula1011,一柱天酒,YI ZHU TIAN JIU,酒剂,传统剂型,17,1,0,0,SoFDA
+Formula1012,伊痛舒注射液,YI TONG SHU ZHU SHE YE,注射剂,现代剂型,7,1,0,0,SoFDA
+Formula1013,颐和春胶囊,YI HE CHUN JIAO NANG,胶囊剂,现代剂型,15,1,0,0,SoFDA
+Formula1014,乙肝灵丸,YI GAN LING WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula1015,益坤宁酊,YI KUN NING DING,unknown,未标注,10,1,0,0,SoFDA
+Formula1016,益坤丸,YI KUN WAN,丸剂,传统剂型,41,2,0,0,SoFDA
+Formula1017,益脑胶囊,YI NAO JIAO NANG,胶囊剂,现代剂型,10,1,0,0,SoFDA
+Formula1018,益脾消食片,YI PI XIAO SHI PIAN,片剂,现代剂型,18,1,0,0,SoFDA
+Formula1019,益气强身颗粒,YI QI QIANG SHEN KE LI,颗粒剂,现代剂型,10,1,0,0,SoFDA
+Formula102,柴胡桂枝干姜汤,CHAI HU GUI ZHI GAN JIANG TANG,汤剂,传统剂型,7,1,0,0,SoFDA
+Formula1020,益气养血口服液,YI QI YANG XUE KOU FU YE,口服液,现代剂型,13,1,0,0,SoFDA
+Formula1021,益气养元冲剂,YI QI YANG YUAN CHONG JI,颗粒剂,现代剂型,11,1,0,0,SoFDA
+Formula1022,益身灵丸,YI SHEN LING WAN,丸剂,传统剂型,17,1,0,0,SoFDA
+Formula1023,益肾灵冲剂,YI SHEN LING CHONG JI,颗粒剂,现代剂型,13,1,0,0,SoFDA
+Formula1024,益肾强身丸,YI SHEN QIANG SHEN WAN,丸剂,传统剂型,20,1,0,0,SoFDA
+Formula1025,益肾糖浆,YI SHEN TANG JIANG,糖浆剂,现代剂型,5,1,0,0,SoFDA
+Formula1026,益肾兴阳胶囊,YI SHEN XING YANG JIAO NANG,胶囊剂,现代剂型,9,1,0,0,SoFDA
+Formula1027,益寿大补酒,YI SHOU DA BU JIU,酒剂,传统剂型,17,1,0,0,SoFDA
+Formula1028,益寿强身膏,YI SHOU QIANG SHEN GAO,膏剂,传统剂型,22,1,0,0,SoFDA
+Formula1029,益心复脉颗粒,YI XIN FU MAI KE LI,颗粒剂,现代剂型,6,1,0,0,SoFDA
+Formula103,柴胡桂枝汤,CHAI HU GUI ZHI TANG,汤剂,传统剂型,9,1,0,0,SoFDA
+Formula1030,益心宁神片,YI XIN NING SHEN PIAN,片剂,现代剂型,4,1,0,0,SoFDA
+Formula1031,益心舒胶囊,YI XIN SHU JIAO NANG,胶囊剂,现代剂型,7,3,0,0,SoFDA
+Formula1032,益虚宁片,YI XU NING PIAN,片剂,现代剂型,12,1,0,0,SoFDA
+Formula1033,益血膏,YI XUE GAO,膏剂,传统剂型,11,1,0,0,SoFDA
+Formula1034,阴虚胃痛颗粒,YIN XU WEI TONG KE LI,颗粒剂,现代剂型,7,1,0,0,SoFDA
+Formula1035,永盛合阿胶,YONG SHENG HE E JIAO,unknown,未标注,15,1,0,0,SoFDA
+Formula1036,右归丸,YOU GUI WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula1037,幼泻宁冲剂,YOU XIE NING CHONG JI,颗粒剂,现代剂型,3,1,0,0,SoFDA
+Formula1038,瘀血痹胶囊,YU XUE BI JIAO NANG,胶囊剂,现代剂型,11,2,0,0,SoFDA
+Formula1039,瘀血痹颗粒,YU XUE BI KE LI,颗粒剂,现代剂型,11,1,0,0,SoFDA
+Formula104,柴胡加龙骨牡蛎汤,CHAI HU JIA LONG GU MU LI TANG,汤剂,传统剂型,12,1,0,0,SoFDA
+Formula1040,鱼鳔补肾丸,YU BIAO BU SHEN WAN,丸剂,传统剂型,15,1,0,0,SoFDA
+Formula1041,鱼鳞病片,YU LIN BING PIAN,片剂,现代剂型,15,2,0,0,SoFDA
+Formula1042,玉金方胶囊,YU JIN FANG JIAO NANG,胶囊剂,现代剂型,13,1,0,0,SoFDA
+Formula1043,玉金方片,YU JIN FANG PIAN,片剂,现代剂型,13,1,0,0,SoFDA
+Formula1044,玉泉片,YU QUAN PIAN,片剂,现代剂型,10,1,0,0,SoFDA
+Formula1045,玉泉丸,YU QUAN WAN,丸剂,传统剂型,6,1,0,0,SoFDA
+Formula1046,玉液金丸,YU YE JIN WAN,丸剂,传统剂型,56,1,0,0,SoFDA
+Formula1047,玉液丸,YU YE WAN,丸剂,传统剂型,36,1,0,0,SoFDA
+Formula1048,玉液消渴冲剂,YU YE XIAO KE CHONG JI,颗粒剂,现代剂型,8,1,0,0,SoFDA
+Formula1049,玉竹高龄酒,YU ZHU GAO LING JIU,酒剂,传统剂型,10,1,0,0,SoFDA
+Formula105,柴胡加芒硝汤,CHAI HU JIA MANG XIAO TANG,汤剂,传统剂型,8,1,0,0,SoFDA
+Formula1050,愈带丸,YU DAI WAN,丸剂,传统剂型,17,1,0,0,SoFDA
+Formula1051,晕可平冲剂,YUN KE PING CHONG JI,颗粒剂,现代剂型,4,1,0,0,SoFDA
+Formula1052,晕可平糖浆,YUN KE PING TANG JIANG,糖浆剂,现代剂型,4,1,0,0,SoFDA
+Formula1053,云南白药,YUN NAN BAI YAO,unknown,未标注,10,1,0,0,SoFDA
+Formula1054,赞化鹿茸丸,ZAN HUA LU RONG WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula1055,枣仁安神液,ZAO REN AN SHEN YE,unknown,未标注,3,1,0,0,SoFDA
+Formula1056,增抗宁片,ZENG KANG NING PIAN,片剂,现代剂型,4,1,0,0,SoFDA
+Formula1057,增力再生丸,ZENG LI ZAI SHENG WAN,丸剂,传统剂型,23,1,0,0,SoFDA
+Formula1058,增液颗粒,ZENG YE KE LI,颗粒剂,现代剂型,3,1,0,0,SoFDA
+Formula1059,长白复尔春胶囊,CHANG BAI FU ER CHUN JIAO NANG,胶囊剂,现代剂型,9,1,0,0,SoFDA
+Formula106,柴胡疏肝汤,CHAI HU SHU GAN TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula1060,长春宝口服液,CHANG CHUN BAO KOU FU YE,口服液,现代剂型,25,1,0,0,SoFDA
+Formula1061,长春宝丸,CHANG CHUN BAO WAN,丸剂,传统剂型,25,2,0,0,SoFDA
+Formula1062,长春益寿膏,CHANG CHUN YI SHOU GAO,膏剂,传统剂型,23,3,0,0,SoFDA
+Formula1063,贞芪扶正胶囊,ZHEN QI FU ZHENG JIAO NANG,胶囊剂,现代剂型,2,1,0,0,SoFDA
+Formula1064,贞芪扶正颗粒,ZHEN QI FU ZHENG KE LI,颗粒剂,现代剂型,2,1,0,0,SoFDA
+Formula1065,珍合灵片,ZHEN HE LING PIAN,片剂,现代剂型,3,1,0,0,SoFDA
+Formula1066,震灵丸,ZHEN LING WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula1067,镇心安神丸,ZHEN XIN AN SHEN WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula1068,正天丸,ZHENG TIAN WAN,丸剂,传统剂型,15,2,0,0,SoFDA
+Formula1069,郑氏女金丹,ZHENG SHI NV JIN DAN,丹剂,传统剂型,38,1,0,0,SoFDA
+Formula107,蟾酥拼,CHAN SU PIN,unknown,未标注,13,1,0,0,SoFDA
+Formula1070,止带片,ZHI DAI PIAN,片剂,现代剂型,10,1,0,0,SoFDA
+Formula1071,止泻保童冲剂,ZHI XIE BAO TONG CHONG JI,颗粒剂,现代剂型,22,1,0,0,SoFDA
+Formula1072,至宝灵芝酒,ZHI BAO LING ZHI JIU,酒剂,传统剂型,13,1,0,0,SoFDA
+Formula1073,制金柑丸,ZHI JIN GAN WAN,丸剂,传统剂型,25,1,0,0,SoFDA
+Formula1074,炙甘草合剂,ZHI GAN CAO HE JI,合剂,现代剂型,9,1,0,0,SoFDA
+Formula1075,治疝茴香丸,ZHI SHAN HUI XIANG WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula1076,种子三达丸,ZHONG ZI SAN DA WAN,丸剂,传统剂型,23,1,0,0,SoFDA
+Formula1077,仲景胃灵片,ZHONG JING WEI LING PIAN,片剂,现代剂型,8,1,0,0,SoFDA
+Formula1078,仲景胃灵丸,ZHONG JING WEI LING WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula1079,周公百岁酒,ZHOU GONG BAI SUI JIU,酒剂,传统剂型,18,1,0,0,SoFDA
+Formula108,菖蒲郁金汤,CHANG PU YU JIN TANG,汤剂,传统剂型,10,1,0,0,SoFDA
+Formula1080,朱珀安神丹,ZHU PO AN SHEN DAN,丹剂,传统剂型,17,1,0,0,SoFDA
+Formula1081,壮骨丸,ZHUANG GU WAN,丸剂,传统剂型,34,1,0,0,SoFDA
+Formula1082,壮血片,ZHUANG XUE PIAN,片剂,现代剂型,8,1,0,0,SoFDA
+Formula1083,壮血药酒,ZHUANG XUE YAO JIU,酒剂,传统剂型,8,1,0,0,SoFDA
+Formula1084,壮阳春胶囊,ZHUANG YANG CHUN JIAO NANG,胶囊剂,现代剂型,7,1,0,0,SoFDA
+Formula1085,壮阳春口服液,ZHUANG YANG CHUN KOU FU YE,口服液,现代剂型,5,1,0,0,SoFDA
+Formula1086,壮阳健威丸,ZHUANG YANG JIAN WEI WAN,丸剂,传统剂型,16,1,0,0,SoFDA
+Formula1087,壮腰补肾丸,ZHUANG YAO BU SHEN WAN,丸剂,传统剂型,20,1,0,0,SoFDA
+Formula1088,壮腰健肾丸,ZHUANG YAO JIAN SHEN WAN,丸剂,传统剂型,9,1,0,0,SoFDA
+Formula1089,壮腰消痛液,ZHUANG YAO XIAO TONG YE,unknown,未标注,16,1,0,0,SoFDA
+Formula109,沉香散,CHEN XIANG SAN,散剂,传统剂型,9,1,0,0,SoFDA
+Formula1090,状元红药酒,ZHUANG YUAN HONG YAO JIU,酒剂,传统剂型,29,2,0,0,SoFDA
+Formula1091,滋补参茸丸,ZI BU SHEN RONG WAN,丸剂,传统剂型,24,1,0,0,SoFDA
+Formula1092,滋补肝肾丸,ZI BU GAN SHEN WAN,丸剂,传统剂型,11,1,0,0,SoFDA
+Formula1093,滋补健身丸,ZI BU JIAN SHEN WAN,丸剂,传统剂型,9,1,0,0,SoFDA
+Formula1094,滋补水鸭合剂,ZI BU SHUI YA HE JI,合剂,现代剂型,9,1,0,0,SoFDA
+Formula1095,滋肾丸,ZI SHEN WAN,丸剂,传统剂型,3,1,0,0,SoFDA
+Formula1096,滋阴补肾丸,ZI YIN BU SHEN WAN,丸剂,传统剂型,15,1,0,0,SoFDA
+Formula1097,滋阴虎潜丸,ZI YIN HU QIAN WAN,丸剂,传统剂型,9,1,0,0,SoFDA
+Formula1098,安宫牛黄片,AN GONG NIU HUANG PIAN,片剂,现代剂型,11,1,0,0,SoFDA
+Formula1099,安坤颗粒,AN KUN KE LI,颗粒剂,现代剂型,9,1,0,0,SoFDA
+Formula11,实脾饮,SHI PI YIN,unknown,未标注,10,3,0,0,SoFDA
+Formula110,陈自明治阴冷方（五加皮浸酒方）,CHEN ZI MING ZHI YIN LENG FANG （ WU JIA PI JIN JIU FANG ）,unknown,未标注,9,1,0,0,SoFDA
+Formula1100,安脑片,AN NAO PIAN,片剂,现代剂型,15,1,0,0,SoFDA
+Formula1101,澳泰乐颗粒,AO TAI LE KE LI,颗粒剂,现代剂型,5,1,0,0,SoFDA
+Formula1102,八宝治红丸,BA BAO ZHI HONG WAN,丸剂,传统剂型,18,1,0,0,SoFDA
+Formula1103,百补增力丸,BAI BU ZENG LI WAN,丸剂,传统剂型,37,1,0,0,SoFDA
+Formula1104,百花定喘片,BAI HUA DING CHUAN PIAN,片剂,现代剂型,17,1,0,0,SoFDA
+Formula1105,保胎灵,BAO TAI LING,unknown,未标注,14,1,0,0,SoFDA
+Formula1106,保心宁胶囊,BAO XIN NING JIAO NANG,胶囊剂,现代剂型,4,1,0,0,SoFDA
+Formula1107,保心片,BAO XIN PIAN,片剂,现代剂型,6,1,0,0,SoFDA
+Formula1108,保婴镇惊丸,BAO YING ZHEN JING WAN,丸剂,传统剂型,3,1,0,0,SoFDA
+Formula1109,北芪片,BEI QI PIAN,片剂,现代剂型,1,1,0,0,SoFDA
+Formula111,达原饮,DA YUAN YIN,unknown,未标注,7,1,0,0,SoFDA
+Formula1110,补气益气片,BU QI YI QI PIAN,片剂,现代剂型,10,1,0,0,SoFDA
+Formula1111,补益蒺藜丸,BU YI JI LI WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula1112,补中益气丸,BU ZHONG YI QI WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula1113,参茸黑锡丸,SHEN RONG HEI XI WAN,丸剂,传统剂型,20,1,0,0,SoFDA
+Formula1114,草香胃康胶囊,CAO XIANG WEI KANG JIAO NANG,胶囊剂,现代剂型,6,1,0,0,SoFDA
+Formula1115,柴胡舒肝丸,CHAI HU SHU GAN WAN,丸剂,传统剂型,25,1,0,0,SoFDA
+Formula1116,柴枳四逆散,CHAI ZHI SI NI SAN,散剂,传统剂型,4,1,0,0,SoFDA
+Formula1117,蟾麝救心丸,CHAN SHE JIU XIN WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula1118,沉香利气丸,CHEN XIANG LI QI WAN,丸剂,传统剂型,22,1,0,0,SoFDA
+Formula1119,出血热预防片,CHU XUE RE YU FANG PIAN,片剂,现代剂型,7,1,0,0,SoFDA
+Formula112,大柴胡汤,DA CHAI HU TANG,汤剂,传统剂型,7,1,0,0,SoFDA
+Formula1120,川贝罗汉止咳冲剂,CHUAN BEI LUO HAN ZHI KE CHONG JI,颗粒剂,现代剂型,5,1,0,0,SoFDA
+Formula1121,川贝枇杷露,CHUAN BEI PI PA LU,露剂,传统剂型,7,1,0,0,SoFDA
+Formula1122,川贝清肺糖浆,CHUAN BEI QING FEI TANG JIANG,糖浆剂,现代剂型,8,1,0,0,SoFDA
+Formula1123,唇齿清胃丸,CHUN CHI QING WEI WAN,丸剂,传统剂型,14,1,0,0,SoFDA
+Formula1124,萃仙丸,CUI XIAN WAN,丸剂,传统剂型,19,1,0,0,SoFDA
+Formula1125,大蓟止血片,DA JI ZHI XUE PIAN,片剂,现代剂型,2,1,0,0,SoFDA
+Formula1126,丹参舒心胶囊,DAN SHEN SHU XIN JIAO NANG,胶囊剂,现代剂型,1,1,0,0,SoFDA
+Formula1127,定搐化风丸,DING CHU HUA FENG WAN,丸剂,传统剂型,15,1,0,0,SoFDA
+Formula1128,风热感冒冲剂,FENG RE GAN MAO CHONG JI,颗粒剂,现代剂型,11,1,0,0,SoFDA
+Formula1129,风热咳嗽丸,FENG RE KE SOU WAN,丸剂,传统剂型,11,1,0,0,SoFDA
+Formula113,大黄黄连泻心汤,DA HUANG HUANG LIAN XIE XIN TANG,汤剂,传统剂型,2,1,0,0,SoFDA
+Formula1130,茯菟丸,FU TU WAN,丸剂,传统剂型,5,1,0,0,SoFDA
+Formula1131,妇科金丹,FU KE JIN DAN,丹剂,传统剂型,41,1,0,0,SoFDA
+Formula1132,妇科止血灵,FU KE ZHI XUE LING,unknown,未标注,11,1,0,0,SoFDA
+Formula1133,复方白带丸,FU FANG BAI DAI WAN,丸剂,传统剂型,15,2,0,0,SoFDA
+Formula1134,复方党参片,FU FANG DANG SHEN PIAN,片剂,现代剂型,5,1,0,0,SoFDA
+Formula1135,复方瓜子金颗粒,FU FANG GUA ZI JIN KE LI,颗粒剂,现代剂型,6,1,0,0,SoFDA
+Formula1136,复方鹿茸酒,FU FANG LU RONG JIU,酒剂,传统剂型,4,1,0,0,SoFDA
+Formula1137,复方罗汉果止咳冲剂,FU FANG LUO HAN GUO ZHI KE CHONG JI,颗粒剂,现代剂型,6,1,0,0,SoFDA
+Formula1138,复方牛黄清胃丸,FU FANG NIU HUANG QING WEI WAN,丸剂,传统剂型,24,1,0,0,SoFDA
+Formula1139,复方枇杷叶膏,FU FANG PI PA YE GAO,膏剂,传统剂型,8,1,0,0,SoFDA
+Formula114,大青龙汤,DA QING LONG TANG,汤剂,传统剂型,7,1,0,0,SoFDA
+Formula1140,复方蒲公英注射液,FU FANG PU GONG YING ZHU SHE YE,注射剂,现代剂型,3,1,0,0,SoFDA
+Formula1141,复方拳参片,FU FANG QUAN SHEN PIAN,片剂,现代剂型,5,1,0,0,SoFDA
+Formula1142,复方蛇胆川贝散,FU FANG SHE DAN CHUAN BEI SAN,散剂,传统剂型,6,1,0,0,SoFDA
+Formula1143,复方铁苋止血粉,FU FANG TIE XIAN ZHI XUE FEN,unknown,未标注,7,1,0,0,SoFDA
+Formula1144,复方乌鸡酒,FU FANG WU JI JIU,酒剂,传统剂型,6,1,0,0,SoFDA
+Formula1145,复方西羚解毒丸,FU FANG XI LING JIE DU WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula1146,复方野菊感冒颗粒,FU FANG YE JU GAN MAO KE LI,颗粒剂,现代剂型,8,1,0,0,SoFDA
+Formula1147,复方鱼腥草片,FU FANG YU XING CAO PIAN,片剂,现代剂型,5,1,0,0,SoFDA
+Formula1148,肝郁调经膏,GAN YU TIAO JING GAO,膏剂,传统剂型,12,1,0,0,SoFDA
+Formula1149,感特灵胶囊,GAN TE LING JIAO NANG,胶囊剂,现代剂型,10,1,0,0,SoFDA
+Formula115,大陷胸汤,DA XIAN XIONG TANG,汤剂,传统剂型,3,1,0,0,SoFDA
+Formula1150,高力清心丸,GAO LI QING XIN WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula1151,高丽清心丸,GAO LI QING XIN WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula1152,更年安胶囊,GENG NIAN AN JIAO NANG,胶囊剂,现代剂型,15,1,0,0,SoFDA
+Formula1153,更年宁,GENG NIAN NING,unknown,未标注,22,1,0,0,SoFDA
+Formula1154,宫血停颗粒,GONG XUE TING KE LI,颗粒剂,现代剂型,11,1,0,0,SoFDA
+Formula1155,固肾定喘丸,GU SHEN DING CHUAN WAN,丸剂,传统剂型,13,1,0,0,SoFDA
+Formula1156,瓜霜退热灵胶囊,GUA SHUANG TUI RE LING JIAO NANG,胶囊剂,现代剂型,15,1,0,0,SoFDA
+Formula1157,冠脉康片,GUAN MAI KANG PIAN,片剂,现代剂型,5,1,0,0,SoFDA
+Formula1158,冠脉通片,GUAN MAI TONG PIAN,片剂,现代剂型,8,1,0,0,SoFDA
+Formula1159,冠心丹参片,GUAN XIN DAN SHEN PIAN,片剂,现代剂型,3,1,0,0,SoFDA
+Formula116,当归地黄饮,DANG GUI DI HUANG YIN,unknown,未标注,7,1,0,0,SoFDA
+Formula1160,冠心宁注射液,GUAN XIN NING ZHU SHE YE,注射剂,现代剂型,2,1,0,0,SoFDA
+Formula1161,冠心苏合滴丸,GUAN XIN SU HE DI WAN,丸剂,传统剂型,5,1,0,0,SoFDA
+Formula1162,归参补血片,GUI SHEN BU XUE PIAN,片剂,现代剂型,12,1,0,0,SoFDA
+Formula1163,桂芍镇痫片,GUI SHAO ZHEN XIAN PIAN,片剂,现代剂型,9,1,0,0,SoFDA
+Formula1164,蛤蚧在补丸,GE JIE ZAI BU WAN,丸剂,传统剂型,18,1,0,0,SoFDA
+Formula1165,还少胶囊,HUAN SHAO JIAO NANG,胶囊剂,现代剂型,15,1,0,0,SoFDA
+Formula1166,红花注射液,HONG HUA ZHU SHE YE,注射剂,现代剂型,1,1,0,0,SoFDA
+Formula1167,喉药散,HOU YAO SAN,散剂,传统剂型,14,1,0,0,SoFDA
+Formula1168,胡氏六神丸,HU SHI LIU SHEN WAN,丸剂,传统剂型,11,1,0,0,SoFDA
+Formula1169,护肝片,HU GAN PIAN,片剂,现代剂型,5,1,0,0,SoFDA
+Formula117,当归生姜羊肉汤,DANG GUI SHENG JIANG YANG ROU TANG,汤剂,传统剂型,3,1,0,0,SoFDA
+Formula1170,护心胶囊,HU XIN JIAO NANG,胶囊剂,现代剂型,8,1,0,0,SoFDA
+Formula1171,环心丹,HUAN XIN DAN,丹剂,传统剂型,17,1,0,0,SoFDA
+Formula1172,黄疸肝炎丸,HUANG DAN GAN YAN WAN,丸剂,传统剂型,13,1,0,0,SoFDA
+Formula1173,黄连清胃丸,HUANG LIAN QING WEI WAN,丸剂,传统剂型,20,1,0,0,SoFDA
+Formula1174,活心丸,HUO XIN WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula1175,加味灵芝菌片,JIA WEI LING ZHI JUN PIAN,片剂,现代剂型,3,1,0,0,SoFDA
+Formula1176,健康补肾酒,JIAN KANG BU SHEN JIU,酒剂,传统剂型,14,1,0,0,SoFDA
+Formula1177,健脾益肾冲剂,JIAN PI YI SHEN CHONG JI,颗粒剂,现代剂型,6,1,0,0,SoFDA
+Formula1178,健神片,JIAN SHEN PIAN,片剂,现代剂型,14,1,0,0,SoFDA
+Formula1179,健心片,JIAN XIN PIAN,片剂,现代剂型,7,1,0,0,SoFDA
+Formula118,当归四逆加吴茱萸生姜汤,DANG GUI SI NI JIA WU ZHU YU SHENG JIANG TANG,汤剂,传统剂型,9,1,0,0,SoFDA
+Formula1180,解心痛片,JIE XIN TONG PIAN,片剂,现代剂型,3,1,0,0,SoFDA
+Formula1181,解郁安神冲剂,JIE YU AN SHEN CHONG JI,颗粒剂,现代剂型,16,1,0,0,SoFDA
+Formula1182,解郁和肝丸,JIE YU HE GAN WAN,丸剂,传统剂型,19,1,0,0,SoFDA
+Formula1183,金鸡虎补丸,JIN JI HU BU WAN,丸剂,传统剂型,9,1,0,0,SoFDA
+Formula1184,金衣万应丸,JIN YI WAN YING WAN,丸剂,传统剂型,8,2,0,0,SoFDA
+Formula1185,金樱子冲剂,JIN YING ZI CHONG JI,颗粒剂,现代剂型,1,1,0,0,SoFDA
+Formula1186,金樱子膏,JIN YING ZI GAO,膏剂,传统剂型,1,1,0,0,SoFDA
+Formula1187,金樱子糖浆,JIN YING ZI TANG JIANG,糖浆剂,现代剂型,1,1,0,0,SoFDA
+Formula1188,精制冠心片,JING ZHI GUAN XIN PIAN,片剂,现代剂型,5,1,0,0,SoFDA
+Formula1189,救欠心胶囊,JIU QIAN XIN JIAO NANG,胶囊剂,现代剂型,6,1,0,0,SoFDA
+Formula119,导赤散,DAO CHI SAN,散剂,传统剂型,3,1,0,0,SoFDA
+Formula1190,救心丸,JIU XIN WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula1191,局方至宝丸,JU FANG ZHI BAO WAN,丸剂,传统剂型,9,1,0,0,SoFDA
+Formula1192,开郁舒肝丸,KAI YU SHU GAN WAN,丸剂,传统剂型,17,1,0,0,SoFDA
+Formula1193,开郁顺气丸,KAI YU SHUN QI WAN,丸剂,传统剂型,23,1,0,0,SoFDA
+Formula1194,抗感冒颗粒,KANG GAN MAO KE LI,颗粒剂,现代剂型,9,1,0,0,SoFDA
+Formula1195,苦甘冲剂,KU GAN CHONG JI,颗粒剂,现代剂型,9,1,0,0,SoFDA
+Formula1196,力加寿片,LI JIA SHOU PIAN,片剂,现代剂型,7,1,0,0,SoFDA
+Formula1197,良园枇杷叶膏,LIANG YUAN PI PA YE GAO,膏剂,传统剂型,8,1,0,0,SoFDA
+Formula1198,灵芝颗粒,LING ZHI KE LI,颗粒剂,现代剂型,1,1,0,0,SoFDA
+Formula1199,羚黄宝儿丸,LING HUANG BAO ER WAN,丸剂,传统剂型,9,1,0,0,SoFDA
+Formula12,清燥救肺汤,QING ZAO JIU FEI TANG,汤剂,传统剂型,9,4,0,0,SoFDA
+Formula120,抵当丸,DI DANG WAN,丸剂,传统剂型,4,1,0,0,SoFDA
+Formula1200,羚翘解毒颗粒,LING QIAO JIE DU KE LI,颗粒剂,现代剂型,10,1,0,0,SoFDA
+Formula1201,羚羊感冒胶囊,LING YANG GAN MAO JIAO NANG,胶囊剂,现代剂型,10,1,0,0,SoFDA
+Formula1202,羚羊感冒片,LING YANG GAN MAO PIAN,片剂,现代剂型,10,1,0,0,SoFDA
+Formula1203,羚羊清肺散,LING YANG QING FEI SAN,散剂,传统剂型,18,1,0,0,SoFDA
+Formula1204,六郁丸,LIU YU WAN,丸剂,传统剂型,17,1,0,0,SoFDA
+Formula1205,龙牡壮骨颗粒,LONG MU ZHUANG GU KE LI,颗粒剂,现代剂型,9,1,0,0,SoFDA
+Formula1206,龙脑安神丸,LONG NAO AN SHEN WAN,丸剂,传统剂型,16,1,0,0,SoFDA
+Formula1207,龙虱补肾酒,LONG SHI BU SHEN JIU,酒剂,传统剂型,21,1,0,0,SoFDA
+Formula1208,罗汉果止咳糖浆,LUO HAN GUO ZHI KE TANG JIANG,糖浆剂,现代剂型,7,1,0,0,SoFDA
+Formula1209,绿雪,LV XUE,unknown,未标注,15,1,0,0,SoFDA
+Formula121,抵圣汤,DI SHENG TANG,汤剂,传统剂型,6,1,0,0,SoFDA
+Formula1210,绿雪胶囊,LV XUE JIAO NANG,胶囊剂,现代剂型,15,1,0,0,SoFDA
+Formula1211,麻黄止嗽丸,MA HUANG ZHI SOU WAN,丸剂,传统剂型,7,1,0,0,SoFDA
+Formula1212,麻杏止咳糖丸,MA XING ZHI KE TANG WAN,丸剂,传统剂型,4,1,0,0,SoFDA
+Formula1213,脉管复康片,MAI GUAN FU KANG PIAN,片剂,现代剂型,5,1,0,0,SoFDA
+Formula1214,梅核气丸,MEI HE QI WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula1215,梅翁退热颗粒,MEI WENG TUI RE KE LI,颗粒剂,现代剂型,10,1,0,0,SoFDA
+Formula1216,梅翁退热片,MEI WENG TUI RE PIAN,片剂,现代剂型,10,1,0,0,SoFDA
+Formula1217,秘制舒肝丸,MI ZHI SHU GAN WAN,丸剂,传统剂型,13,1,0,0,SoFDA
+Formula1218,摩罗丹,MO LUO DAN,丹剂,传统剂型,18,1,0,0,SoFDA
+Formula1219,宁神灵冲剂,NING SHEN LING CHONG JI,颗粒剂,现代剂型,8,1,0,0,SoFDA
+Formula122,丁香散,DING XIANG SAN,散剂,传统剂型,6,1,0,0,SoFDA
+Formula1220,牛黄安心丸,NIU HUANG AN XIN WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula1221,牛黄净脑片,NIU HUANG JING NAO PIAN,片剂,现代剂型,25,1,0,0,SoFDA
+Formula1222,牛黄宁宫片,NIU HUANG NING GONG PIAN,片剂,现代剂型,27,1,0,0,SoFDA
+Formula1223,牛黄清宫丸,NIU HUANG QING GONG WAN,丸剂,传统剂型,18,1,0,0,SoFDA
+Formula1224,牛黄清脑丸,NIU HUANG QING NAO WAN,丸剂,传统剂型,17,1,0,0,SoFDA
+Formula1225,牛黄清热散,NIU HUANG QING RE SAN,散剂,传统剂型,11,1,0,0,SoFDA
+Formula1226,牛黄西羚丸,NIU HUANG XI LING WAN,丸剂,传统剂型,24,1,0,0,SoFDA
+Formula1227,牛黄醒脑丸,NIU HUANG XING NAO WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula1228,皮肤病血毒丸,PI FU BING XUE DU WAN,丸剂,传统剂型,39,1,0,0,SoFDA
+Formula1229,枇杷止咳颗粒,PI PA ZHI KE KE LI,颗粒剂,现代剂型,7,1,0,0,SoFDA
+Formula123,丁香柿蒂汤,DING XIANG SHI DI TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula1230,脾肾两助丸,PI SHEN LIANG ZHU WAN,丸剂,传统剂型,30,1,0,0,SoFDA
+Formula1231,辟瘟片,BI WEN PIAN,片剂,现代剂型,22,1,0,0,SoFDA
+Formula1232,平肝舒络丸,PING GAN SHU LUO WAN,丸剂,传统剂型,42,1,0,0,SoFDA
+Formula1233,芪力得康片,QI LI DE KANG PIAN,片剂,现代剂型,14,1,0,0,SoFDA
+Formula1234,前列舒乐颗粒,QIAN LIE SHU LE KE LI,颗粒剂,现代剂型,5,1,0,0,SoFDA
+Formula1235,清感穿心莲片,QING GAN CHUAN XIN LIAN PIAN,片剂,现代剂型,2,1,0,0,SoFDA
+Formula1236,清脑降压片,QING NAO JIANG YA PIAN,片剂,现代剂型,13,1,0,0,SoFDA
+Formula1237,清热安宫丸,QING RE AN GONG WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula1238,清热丸,QING RE WAN,丸剂,传统剂型,7,1,0,0,SoFDA
+Formula1239,清热醒脑灵丸,QING RE XING NAO LING WAN,丸剂,传统剂型,13,1,0,0,SoFDA
+Formula124,定喘保肺汤,DING CHUAN BAO FEI TANG,汤剂,传统剂型,11,1,0,0,SoFDA
+Formula1240,清热镇惊散,QING RE ZHEN JING SAN,散剂,传统剂型,16,1,0,0,SoFDA
+Formula1241,清热镇咳糖浆,QING RE ZHEN KE TANG JIANG,糖浆剂,现代剂型,8,1,0,0,SoFDA
+Formula1242,清胃黄连片,QING WEI HUANG LIAN PIAN,片剂,现代剂型,14,1,0,0,SoFDA
+Formula1243,清胃丸,QING WEI WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula1244,乳核散结片,RU HE SAN JIE PIAN,片剂,现代剂型,10,1,0,0,SoFDA
+Formula1245,乳疾灵颗粒,RU JI LING KE LI,颗粒剂,现代剂型,12,1,0,0,SoFDA
+Formula1246,乳康片,RU KANG PIAN,片剂,现代剂型,15,1,0,0,SoFDA
+Formula1247,赛胃安胶囊,SAI WEI AN JIAO NANG,胶囊剂,现代剂型,2,1,0,0,SoFDA
+Formula1248,三才封髓丸,SAN CAI FENG SUI WAN,丸剂,传统剂型,7,1,0,0,SoFDA
+Formula1249,三七丹参颗粒,SAN QI DAN SHEN KE LI,颗粒剂,现代剂型,2,1,0,0,SoFDA
+Formula125,定喘汤,DING CHUAN TANG,汤剂,传统剂型,9,1,0,0,SoFDA
+Formula1250,三七冠心宁胶囊,SAN QI GUAN XIN NING JIAO NANG,胶囊剂,现代剂型,1,1,0,0,SoFDA
+Formula1251,三七冠心宁片,SAN QI GUAN XIN NING PIAN,片剂,现代剂型,1,1,0,0,SoFDA
+Formula1252,桑姜感冒注射液,SANG JIANG GAN MAO ZHU SHE YE,注射剂,现代剂型,6,1,0,0,SoFDA
+Formula1253,桑菊感冒丸,SANG JU GAN MAO WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula1254,山花晶,SHAN HUA JING,unknown,未标注,3,1,0,0,SoFDA
+Formula1255,蛇胆贝母片,SHE DAN BEI MU PIAN,片剂,现代剂型,5,1,0,0,SoFDA
+Formula1256,蛇胆贝母散,SHE DAN BEI MU SAN,散剂,传统剂型,5,1,0,0,SoFDA
+Formula1257,蛇胆川贝枇杷膏,SHE DAN CHUAN BEI PI PA GAO,膏剂,传统剂型,6,1,0,0,SoFDA
+Formula1258,蛇胆川贝液,SHE DAN CHUAN BEI YE,unknown,未标注,2,1,0,0,SoFDA
+Formula1259,蛇连川贝散,SHE LIAN CHUAN BEI SAN,散剂,传统剂型,5,1,0,0,SoFDA
+Formula126,东垣清暑益气汤,DONG YUAN QING SHU YI QI TANG,汤剂,传统剂型,15,1,0,0,SoFDA
+Formula1260,麝香丸,SHE XIANG WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula1261,麝香心脑乐片,SHE XIANG XIN NAO LE PIAN,片剂,现代剂型,9,1,0,0,SoFDA
+Formula1262,伸筋丹胶囊,SHEN JIN DAN JIAO NANG,胶囊剂,现代剂型,8,1,0,0,SoFDA
+Formula1263,解毒清心丸,JIE DU QING XIN WAN,丸剂,传统剂型,11,1,0,0,SoFDA
+Formula1264,十灰丸,SHI HUI WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula1265,石膏散,SHI GAO SAN,散剂,传统剂型,2,1,0,0,SoFDA
+Formula1266,舒肝健胃冲剂,SHU GAN JIAN WEI CHONG JI,颗粒剂,现代剂型,15,1,0,0,SoFDA
+Formula1267,舒肝理气丸,SHU GAN LI QI WAN,丸剂,传统剂型,11,1,0,0,SoFDA
+Formula1268,舒肝片,SHU GAN PIAN,片剂,现代剂型,12,1,0,0,SoFDA
+Formula1269,舒肝平胃丸,SHU GAN PING WEI WAN,丸剂,传统剂型,7,1,0,0,SoFDA
+Formula127,独参汤,DU SHEN TANG,汤剂,传统剂型,1,1,0,0,SoFDA
+Formula1270,舒肝止痛丸,SHU GAN ZHI TONG WAN,丸剂,传统剂型,18,1,0,0,SoFDA
+Formula1271,舒神灵胶囊,SHU SHEN LING JIAO NANG,胶囊剂,现代剂型,11,1,0,0,SoFDA
+Formula1272,舒心降脂片,SHU XIN JIANG ZHI PIAN,片剂,现代剂型,11,1,0,0,SoFDA
+Formula1273,双丹膏,SHUANG DAN GAO,膏剂,传统剂型,2,1,0,0,SoFDA
+Formula1274,水陆二味片,SHUI LU ER WEI PIAN,片剂,现代剂型,2,1,0,0,SoFDA
+Formula1275,水陆二味丸,SHUI LU ER WEI WAN,丸剂,传统剂型,2,1,0,0,SoFDA
+Formula1276,四红丹,SI HONG DAN,丹剂,传统剂型,6,1,0,0,SoFDA
+Formula1277,苏冰滴丸,SU BING DI WAN,丸剂,传统剂型,2,1,0,0,SoFDA
+Formula1278,速效心痛气雾剂,SU XIAO XIN TONG QI WU JI,unknown,未标注,3,1,0,0,SoFDA
+Formula1279,锁精丸,SUO JING WAN,丸剂,传统剂型,15,1,0,0,SoFDA
+Formula128,独活寄生汤,DU HUO JI SHENG TANG,汤剂,传统剂型,15,1,0,0,SoFDA
+Formula1280,通脉冲剂,TONG MAI CHONG JI,颗粒剂,现代剂型,3,1,0,0,SoFDA
+Formula1281,通脉口服液,TONG MAI KOU FU YE,口服液,现代剂型,3,1,0,0,SoFDA
+Formula1282,通脉养心丸,TONG MAI YANG XIN WAN,丸剂,传统剂型,11,1,0,0,SoFDA
+Formula1283,外感风痧片,WAI GAN FENG SHA PIAN,片剂,现代剂型,6,1,0,0,SoFDA
+Formula1284,万氏牛黄清心片,WAN SHI NIU HUANG QING XIN PIAN,片剂,现代剂型,6,1,0,0,SoFDA
+Formula1285,万氏牛黄清心丸,WAN SHI NIU HUANG QING XIN WAN,丸剂,传统剂型,6,1,0,0,SoFDA
+Formula1286,维血宁冲剂,WEI XUE NING CHONG JI,颗粒剂,现代剂型,8,1,0,0,SoFDA
+Formula1287,卫生散,WEI SHENG SAN,散剂,传统剂型,15,1,0,0,SoFDA
+Formula1288,胃可宁片,WEI KE NING PIAN,片剂,现代剂型,2,1,0,0,SoFDA
+Formula1289,无比山药丸,WU BI SHAN YAO WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula129,夺命散,DUO MING SAN,散剂,传统剂型,2,1,0,0,SoFDA
+Formula1290,五子衍宗片,WU ZI YAN ZONG PIAN,片剂,现代剂型,5,1,0,0,SoFDA
+Formula1291,西羚丸,XI LING WAN,丸剂,传统剂型,14,1,0,0,SoFDA
+Formula1292,下消丸,XIA XIAO WAN,丸剂,传统剂型,14,1,0,0,SoFDA
+Formula1293,香丹注射液,XIANG DAN ZHU SHE YE,注射剂,现代剂型,2,1,0,0,SoFDA
+Formula1294,逍遥合剂,XIAO YAO HE JI,合剂,现代剂型,7,1,0,0,SoFDA
+Formula1295,小儿百效片,XIAO ER BAI XIAO PIAN,片剂,现代剂型,27,1,0,0,SoFDA
+Formula1296,小儿肺热咳喘颗粒,XIAO ER FEI RE KE CHUAN KE LI,颗粒剂,现代剂型,11,1,0,0,SoFDA
+Formula1297,小儿咳嗽宁糖浆,XIAO ER KE SOU NING TANG JIANG,糖浆剂,现代剂型,15,1,0,0,SoFDA
+Formula1298,小儿牛黄颗粒,XIAO ER NIU HUANG KE LI,颗粒剂,现代剂型,16,1,0,0,SoFDA
+Formula1299,小儿清肺丸,XIAO ER QING FEI WAN,丸剂,传统剂型,15,1,0,0,SoFDA
+Formula13,白虎汤,BAI HU TANG,汤剂,传统剂型,4,4,0,0,SoFDA
+Formula130,二冬汤,ER DONG TANG,汤剂,传统剂型,8,1,0,0,SoFDA
+Formula1300,小儿清肺止咳片,XIAO ER QING FEI ZHI KE PIAN,片剂,现代剂型,16,1,0,0,SoFDA
+Formula1301,小儿清热灵,XIAO ER QING RE LING,unknown,未标注,16,1,0,0,SoFDA
+Formula1302,小儿清热片,XIAO ER QING RE PIAN,片剂,现代剂型,11,1,0,0,SoFDA
+Formula1303,小儿清咽冲剂,XIAO ER QING YAN CHONG JI,颗粒剂,现代剂型,9,1,0,0,SoFDA
+Formula1304,小儿消炎栓,XIAO ER XIAO YAN SHUAN,栓剂,现代剂型,3,1,0,0,SoFDA
+Formula1305,小儿止嗽金丹,XIAO ER ZHI SOU JIN DAN,丹剂,传统剂型,15,1,0,0,SoFDA
+Formula1306,泻痢固肠片,XIE LI GU CHANG PIAN,片剂,现代剂型,9,1,0,0,SoFDA
+Formula1307,泻痢固肠丸,XIE LI GU CHANG WAN,丸剂,传统剂型,9,1,0,0,SoFDA
+Formula1308,心安宁片,XIN AN NING PIAN,片剂,现代剂型,4,1,0,0,SoFDA
+Formula1309,心可宁胶囊,XIN KE NING JIAO NANG,胶囊剂,现代剂型,8,1,0,0,SoFDA
+Formula131,二加减正气散,ER JIA JIAN ZHENG QI SAN,散剂,传统剂型,8,1,0,0,SoFDA
+Formula1310,心可舒胶囊,XIN KE SHU JIAO NANG,胶囊剂,现代剂型,5,1,0,0,SoFDA
+Formula1311,心力丸,XIN LI WAN,丸剂,传统剂型,9,1,0,0,SoFDA
+Formula1312,心灵片,XIN LING PIAN,片剂,现代剂型,9,1,0,0,SoFDA
+Formula1313,心脉通片,XIN MAI TONG PIAN,片剂,现代剂型,10,1,0,0,SoFDA
+Formula1314,心脑康胶囊,XIN NAO KANG JIAO NANG,胶囊剂,现代剂型,16,1,0,0,SoFDA
+Formula1315,心舒宝片,XIN SHU BAO PIAN,片剂,现代剂型,5,1,0,0,SoFDA
+Formula1316,心舒静吸入剂,XIN SHU JING XI RU JI,unknown,未标注,9,1,0,0,SoFDA
+Formula1317,心舒宁片,XIN SHU NING PIAN,片剂,现代剂型,6,1,0,0,SoFDA
+Formula1318,心舒丸,XIN SHU WAN,丸剂,传统剂型,6,1,0,0,SoFDA
+Formula1319,心痛宁滴丸,XIN TONG NING DI WAN,丸剂,传统剂型,3,1,0,0,SoFDA
+Formula132,二味参苏饮,ER WEI SHEN SU YIN,unknown,未标注,2,1,0,0,SoFDA
+Formula1320,醒脑安神胶囊,XING NAO AN SHEN JIAO NANG,胶囊剂,现代剂型,25,1,0,0,SoFDA
+Formula1321,醒脾开胃冲剂,XING PI KAI WEI CHONG JI,颗粒剂,现代剂型,9,1,0,0,SoFDA
+Formula1322,熊胆救心丹,XIONG DAN JIU XIN DAN,丹剂,传统剂型,9,1,0,0,SoFDA
+Formula1323,血府逐瘀丸,XUE FU ZHU YU WAN,丸剂,传统剂型,11,1,0,0,SoFDA
+Formula1324,炎热清胶囊,YAN RE QING JIAO NANG,胶囊剂,现代剂型,8,1,0,0,SoFDA
+Formula1325,遗尿散,YI NIAO SAN,散剂,传统剂型,3,1,0,0,SoFDA
+Formula1326,益脑宁片,YI NAO NING PIAN,片剂,现代剂型,15,2,0,0,SoFDA
+Formula1327,益气聪明丸,YI QI CONG MING WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula1328,益心丸,YI XIN WAN,丸剂,传统剂型,11,1,0,0,SoFDA
+Formula1329,益血生胶囊,YI XUE SHENG JIAO NANG,胶囊剂,现代剂型,22,1,0,0,SoFDA
+Formula133,茯苓甘草汤,FU LING GAN CAO TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula1330,阴虚胃痛片,YIN XU WEI TONG PIAN,片剂,现代剂型,7,1,0,0,SoFDA
+Formula1331,银菊清解片,YIN JU QING JIE PIAN,片剂,现代剂型,8,1,0,0,SoFDA
+Formula1332,婴儿安片,YING ER AN PIAN,片剂,现代剂型,9,1,0,0,SoFDA
+Formula1333,枣仁安神颗粒,ZAO REN AN SHEN KE LI,颗粒剂,现代剂型,3,1,0,0,SoFDA
+Formula1334,珍黄安宫片,ZHEN HUANG AN GONG PIAN,片剂,现代剂型,15,1,0,0,SoFDA
+Formula1335,珍珠消积丸,ZHEN ZHU XIAO JI WAN,丸剂,传统剂型,19,1,0,0,SoFDA
+Formula1336,脂降宁片,ZHI JIANG NING PIAN,片剂,现代剂型,8,1,0,0,SoFDA
+Formula1337,止咳平喘糖浆,ZHI KE PING CHUAN TANG JIANG,糖浆剂,现代剂型,11,1,0,0,SoFDA
+Formula1338,止嗽青果片,ZHI SOU QING GUO PIAN,片剂,现代剂型,13,1,0,0,SoFDA
+Formula1339,治红丸,ZHI HONG WAN,丸剂,传统剂型,18,1,0,0,SoFDA
+Formula134,茯苓桂枝白术甘草汤,FU LING GUI ZHI BAI ZHU GAN CAO TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula1340,治咳枇杷露,ZHI KE PI PA LU,露剂,传统剂型,6,1,0,0,SoFDA
+Formula1341,滋肾育胎丸,ZI SHEN YU TAI WAN,丸剂,传统剂型,15,1,0,0,SoFDA
+Formula1342,寒湿疫方,HAN SHI YI FANG,unknown,未标注,18,1,0,0,SoFDA
+Formula1343,Formula1343,Formula1343,unknown,未标注,12,1,1,0,SoFDA
+Formula1344,宣肺败毒方,XUAN FEI BAI DU FANG,unknown,未标注,13,1,0,0,SoFDA
+Formula1345,Formula1345,Formula1345,unknown,未标注,9,1,1,0,SoFDA
+Formula1346,化湿败毒方,HUA SHI BAI DU FANG,unknown,未标注,14,1,0,0,SoFDA
+Formula1347,Formula1347,Formula1347,unknown,未标注,12,1,1,0,SoFDA
+Formula1348,Formula1348,Formula1348,unknown,未标注,18,1,1,0,SoFDA
+Formula1349,Formula1349,Formula1349,unknown,未标注,15,1,1,0,SoFDA
+Formula135,茯苓桂枝甘草大枣汤,FU LING GUI ZHI GAN CAO DA ZAO TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula1350,Formula1350,Formula1350,unknown,未标注,9,1,1,0,SoFDA
+Formula1351,Formula1351,Formula1351,unknown,未标注,11,1,1,0,SoFDA
+Formula1352,痰热清注射液,TAN RE QING ZHU SHE YE,注射剂,现代剂型,5,1,0,0,SoFDA
+Formula1353,血必净注射液,XUE BI JING ZHU SHE YE,注射剂,现代剂型,5,1,0,0,SoFDA
+Formula1354,热毒宁注射液,RE DU NING ZHU SHE YE,注射剂,现代剂型,3,1,0,0,SoFDA
+Formula1355,参附注射液,SHEN FU ZHU SHE YE,注射剂,现代剂型,2,1,0,1,SoFDA
+Formula1356,生脉注射液,SHENG MAI ZHU SHE YE,注射剂,现代剂型,3,1,0,1,SoFDA
+Formula1357,参麦注射液,SHEN MAI ZHU SHE YE,注射剂,现代剂型,2,1,0,1,SoFDA
+Formula1358,醒脑静注射液,XING NAO JING ZHU SHE YE,注射剂,现代剂型,4,1,0,0,SoFDA
+Formula1359,清肺排毒汤,QING FEI PAI DU TANG,汤剂,传统剂型,21,0,0,0,SoFDA
+Formula136,茯苓四逆汤,FU LING SI NI TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula137,附子汤,FU ZI TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula138,附子泻心汤,FU ZI XIE XIN TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula139,复明汤,FU MING TANG,汤剂,传统剂型,10,1,0,0,SoFDA
+Formula14,安宫牛黄丸,AN GONG NIU HUANG WAN,丸剂,传统剂型,12,3,0,0,SoFDA
+Formula140,甘草附子汤,GAN CAO FU ZI TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula141,甘草干姜汤,GAN CAO GAN JIANG TANG,汤剂,传统剂型,2,1,0,0,SoFDA
+Formula142,甘草汤,GAN CAO TANG,汤剂,传统剂型,1,3,0,0,SoFDA
+Formula143,甘草泻心汤,GAN CAO XIE XIN TANG,汤剂,传统剂型,6,1,0,0,SoFDA
+Formula144,桔梗汤,JIE GENG TANG,汤剂,传统剂型,2,1,0,0,SoFDA
+Formula145,干姜黄芩黄连人参汤,GAN JIANG HUANG QIN HUANG LIAN REN SHEN TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula146,葛根黄芩黄连汤,GE GEN HUANG QIN HUANG LIAN TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula147,葛根加半夏汤,GE GEN JIA BAN XIA TANG,汤剂,传统剂型,8,1,0,0,SoFDA
+Formula148,葛花解毒饮,GE HUA JIE DU YIN,unknown,未标注,12,1,0,0,SoFDA
+Formula149,巩堤丸,GONG DI WAN,丸剂,传统剂型,9,1,0,0,SoFDA
+Formula15,当归四逆汤,DANG GUI SI NI TANG,汤剂,传统剂型,7,3,0,0,SoFDA
+Formula150,固胎煎,GU TAI JIAN,unknown,未标注,7,1,0,0,SoFDA
+Formula151,顾步汤,GU BU TANG,汤剂,传统剂型,10,1,0,0,SoFDA
+Formula152,瓜蒂散,GUA DI SAN,散剂,传统剂型,2,1,0,0,SoFDA
+Formula153,瓜蒌薤白白酒汤,GUA LOU XIE BAI BAI JIU TANG,汤剂,传统剂型,3,1,0,0,SoFDA
+Formula154,桂技汤,GUI ZHI TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula155,桂枝二越婢一汤,GUI ZHI ER YUE BI YI TANG,汤剂,传统剂型,7,1,0,0,SoFDA
+Formula156,桂枝附子去桂加白术汤,GUI ZHI FU ZI QU GUI JIA BAI ZHU TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula157,桂枝附子汤,GUI ZHI FU ZI TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula158,桂枝甘草龙骨牡蛎汤,GUI ZHI GAN CAO LONG GU MU LI TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula159,桂枝甘草汤,GUI ZHI GAN CAO TANG,汤剂,传统剂型,2,1,0,0,SoFDA
+Formula16,二陈汤,ER CHEN TANG,汤剂,传统剂型,4,3,0,0,SoFDA
+Formula160,桂枝加大黄汤,GUI ZHI JIA DA HUANG TANG,汤剂,传统剂型,6,1,0,0,SoFDA
+Formula161,桂枝加当归汤,GUI ZHI JIA DANG GUI TANG,汤剂,传统剂型,6,1,0,0,SoFDA
+Formula162,桂枝加附子汤,GUI ZHI JIA FU ZI TANG,汤剂,传统剂型,6,1,0,0,SoFDA
+Formula163,桂枝加葛根汤,GUI ZHI JIA GE GEN TANG,汤剂,传统剂型,7,1,0,0,SoFDA
+Formula164,桂枝加桂汤,GUI ZHI JIA GUI TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula165,桂枝加厚朴杏子汤,GUI ZHI JIA HOU PO XING ZI TANG,汤剂,传统剂型,7,1,0,0,SoFDA
+Formula166,桂枝加芍药生姜各一两人参三两新加汤,GUI ZHI JIA SHAO YAO SHENG JIANG GE YI LIANG REN SHEN SAN LIANG XIN JIA TANG,汤剂,传统剂型,6,1,0,0,SoFDA
+Formula167,桂枝加芍药汤,GUI ZHI JIA SHAO YAO TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula168,桂枝麻黄各半汤,GUI ZHI MA HUANG GE BAN TANG,汤剂,传统剂型,7,1,0,0,SoFDA
+Formula169,桂枝去芍药加附子汤,GUI ZHI QU SHAO YAO JIA FU ZI TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula17,茯苓甘草五味干姜细辛汤,FU LING GAN CAO WU WEI GAN JIANG XI XIN TANG,汤剂,传统剂型,5,3,0,0,SoFDA
+Formula170,桂枝去芍药加蜀漆牡蛎龙骨救逆汤,GUI ZHI QU SHAO YAO JIA SHU QI MU LI LONG GU JIU NI TANG,汤剂,传统剂型,7,1,0,0,SoFDA
+Formula171,桂枝去芍药汤,GUI ZHI QU SHAO YAO TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula172,桂枝人参汤,GUI ZHI REN SHEN TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula173,桂枝四物汤,GUI ZHI SI WU TANG,汤剂,传统剂型,8,1,0,0,SoFDA
+Formula174,过期饮,GUO QI YIN,unknown,未标注,11,1,0,0,SoFDA
+Formula175,海带丸,HAI DAI WAN,丸剂,传统剂型,4,1,0,0,SoFDA
+Formula176,海藻玉壶汤,HAI ZAO YU HU TANG,汤剂,传统剂型,12,1,0,0,SoFDA
+Formula177,蒿芩清胆汤,HAO QIN QING DAN TANG,汤剂,传统剂型,8,1,0,0,SoFDA
+Formula178,河车八味丸,HE CHE BA WEI WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula179,河车大造丸,HE CHE DA ZAO WAN,丸剂,传统剂型,11,1,0,0,SoFDA
+Formula18,甘露消毒丹,GAN LU XIAO DU DAN,丹剂,传统剂型,11,3,0,0,SoFDA
+Formula180,黑神散,HEI SHEN SAN,散剂,传统剂型,8,1,0,0,SoFDA
+Formula181,厚朴生姜半夏甘草人参汤,HOU PO SHENG JIANG BAN XIA GAN CAO REN SHEN TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula182,厚朴温中汤,HOU PO WEN ZHONG TANG,汤剂,传统剂型,7,1,0,0,SoFDA
+Formula183,华盖散,HUA GAI SAN,散剂,传统剂型,7,1,0,0,SoFDA
+Formula184,黄连解毒汤,HUANG LIAN JIE DU TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula185,黄连汤,HUANG LIAN TANG,汤剂,传统剂型,7,1,0,0,SoFDA
+Formula186,黄连香薷饮,HUANG LIAN XIANG RU YIN,unknown,未标注,4,1,0,0,SoFDA
+Formula187,黄芪桂枝五物汤,HUANG QI GUI ZHI WU WU TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula188,黄芪建中汤,HUANG QI JIAN ZHONG TANG,汤剂,传统剂型,7,1,0,0,SoFDA
+Formula189,黄芪内消汤,HUANG QI NEI XIAO TANG,汤剂,传统剂型,10,1,0,0,SoFDA
+Formula19,龙胆泻肝汤,LONG DAN XIE GAN TANG,汤剂,传统剂型,7,3,0,0,SoFDA
+Formula190,黄芩加半夏生姜汤,HUANG QIN JIA BAN XIA SHENG JIANG TANG,汤剂,传统剂型,6,1,0,0,SoFDA
+Formula191,黄土汤,HUANG TU TANG,汤剂,传统剂型,7,1,0,0,SoFDA
+Formula192,回阳玉龙膏,HUI YANG YU LONG GAO,膏剂,传统剂型,6,1,0,0,SoFDA
+Formula193,藿香正气散,HUO XIANG ZHENG QI SAN,散剂,传统剂型,11,1,0,0,SoFDA
+Formula194,加减复脉汤,JIA JIAN FU MAI TANG,汤剂,传统剂型,6,1,0,0,SoFDA
+Formula195,加减木防己汤,JIA JIAN MU FANG JI TANG,汤剂,传统剂型,7,1,0,0,SoFDA
+Formula196,加减五拗汤,JIA JIAN WU AO TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula197,加减消毒散,JIA JIAN XIAO DU SAN,散剂,传统剂型,11,1,0,0,SoFDA
+Formula198,加味六味地黄丸,JIA WEI LIU WEI DI HUANG WAN,丸剂,传统剂型,9,1,0,0,SoFDA
+Formula199,健脾丸,JIAN PI WAN,丸剂,传统剂型,13,1,0,0,SoFDA
+Formula20,麻黄汤,MA HUANG TANG,汤剂,传统剂型,4,3,0,0,SoFDA
+Formula200,金锁固精丸,JIN SUO GU JING WAN,丸剂,传统剂型,5,2,0,0,SoFDA
+Formula201,荆防汤,JING FANG TANG,汤剂,传统剂型,12,1,0,0,SoFDA
+Formula202,救逆汤,JIU NI TANG,汤剂,传统剂型,7,1,0,0,SoFDA
+Formula203,举元煎,JU YUAN JIAN,unknown,未标注,5,1,0,0,SoFDA
+Formula204,蠲痹汤,JUAN BI TANG,汤剂,传统剂型,11,1,0,0,SoFDA
+Formula205,控涎丹,KONG XIAN DAN,丹剂,传统剂型,3,1,0,0,SoFDA
+Formula206,苦酒汤,KU JIU TANG,汤剂,传统剂型,2,1,0,0,SoFDA
+Formula207,雷氏清凉涤暑法,LEI SHI QING LIANG DI SHU FA,unknown,未标注,8,1,0,0,SoFDA
+Formula208,雷氏清热保津法,LEI SHI QING RE BAO JIN FA,unknown,未标注,6,1,0,0,SoFDA
+Formula209,理阴煎,LI YIN JIAN,unknown,未标注,5,1,0,0,SoFDA
+Formula21,小柴胡汤,XIAO CHAI HU TANG,汤剂,传统剂型,7,3,0,0,SoFDA
+Formula210,连柏益阴丸,LIAN BAI YI YIN WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula211,连梅汤,LIAN MEI TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula212,良附丸,LIANG FU WAN,丸剂,传统剂型,2,1,0,0,SoFDA
+Formula213,凉膈清脾饮,LIANG GE QING PI YIN,unknown,未标注,10,1,0,0,SoFDA
+Formula214,凉膈散,LIANG GE SAN,散剂,传统剂型,7,1,0,0,SoFDA
+Formula215,凉胎饮,LIANG TAI YIN,unknown,未标注,8,1,0,0,SoFDA
+Formula216,羚羊钩藤汤,LING YANG GOU TENG TANG,汤剂,传统剂型,10,1,0,0,SoFDA
+Formula217,羚羊角饮子,LING YANG JIAO YIN ZI,unknown,未标注,8,1,0,0,SoFDA
+Formula218,六磨汤,LIU MO TANG,汤剂,传统剂型,6,1,0,0,SoFDA
+Formula219,麻黄加术汤,MA HUANG JIA ZHU TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula22,旋复代赭汤,XUAN FU DAI ZHE TANG,汤剂,传统剂型,7,3,0,0,SoFDA
+Formula220,麻黄连轺赤小豆汤,MA HUANG LIAN YAO CHI XIAO DOU TANG,汤剂,传统剂型,8,1,0,0,SoFDA
+Formula221,麻黄升麻汤,MA HUANG SHENG MA TANG,汤剂,传统剂型,14,1,0,0,SoFDA
+Formula222,麻黄细辛附子汤,MA HUANG XI XIN FU ZI TANG,汤剂,传统剂型,3,1,0,0,SoFDA
+Formula223,麻黄杏仁甘草石膏汤,MA HUANG XING REN GAN CAO SHI GAO TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula224,麻杏薏甘汤,MA XING YI GAN TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula225,明目地黄汤,MING MU DI HUANG TANG,汤剂,传统剂型,10,1,0,0,SoFDA
+Formula226,牡蛎泽泻散,MU LI ZE XIE SAN,散剂,传统剂型,7,1,0,0,SoFDA
+Formula227,内疏黄连汤,NEI SHU HUANG LIAN TANG,汤剂,传统剂型,16,1,0,0,SoFDA
+Formula228,内消瘰疬丸,NEI XIAO LUO LI WAN,丸剂,传统剂型,17,1,0,0,SoFDA
+Formula229,牛蒡解肌汤,NIU BANG JIE JI TANG,汤剂,传统剂型,9,1,0,0,SoFDA
+Formula23,逍遥散,XIAO YAO SAN,散剂,传统剂型,6,3,0,0,SoFDA
+Formula230,牛黄承气汤,NIU HUANG CHENG QI TANG,汤剂,传统剂型,13,1,0,0,SoFDA
+Formula231,平补镇心丹,PING BU ZHEN XIN DAN,丹剂,传统剂型,13,1,0,0,SoFDA
+Formula232,平胃散,PING WEI SAN,散剂,传统剂型,6,1,0,0,SoFDA
+Formula233,蒲黄黑荆芥散,PU HUANG HEI JING JIE SAN,散剂,传统剂型,11,1,0,0,SoFDA
+Formula234,七宝美髯丹,QI BAO MEI RAN DAN,丹剂,传统剂型,7,1,0,0,SoFDA
+Formula235,七味白术散,QI WEI BAI ZHU SAN,散剂,传统剂型,7,1,0,0,SoFDA
+Formula236,杞菊地黄丸,QI JU DI HUANG WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula237,羌活胜湿汤,QIANG HUO SHENG SHI TANG,汤剂,传统剂型,7,1,0,0,SoFDA
+Formula238,翘荷汤,QIAO HE TANG,汤剂,传统剂型,6,1,0,0,SoFDA
+Formula239,青黛散,QING DAI SAN,散剂,传统剂型,4,1,0,0,SoFDA
+Formula24,至宝丹,ZHI BAO DAN,丹剂,传统剂型,11,3,0,0,SoFDA
+Formula240,青蒿鳖甲汤,QING HAO BIE JIA TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula241,清宫汤,QING GONG TANG,汤剂,传统剂型,6,1,0,0,SoFDA
+Formula242,清经汤,QING JING TANG,汤剂,传统剂型,7,1,0,0,SoFDA
+Formula243,清脾除湿饮,QING PI CHU SHI YIN,unknown,未标注,13,1,0,0,SoFDA
+Formula244,清气化痰丸,QING QI HUA TAN WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula245,清热固经汤,QING RE GU JING TANG,汤剂,传统剂型,11,1,0,0,SoFDA
+Formula246,清胃散,QING WEI SAN,散剂,传统剂型,5,1,0,0,SoFDA
+Formula247,清心凉膈散,QING XIN LIANG GE SAN,散剂,传统剂型,8,1,0,0,SoFDA
+Formula248,清咽栀豉汤,QING YAN ZHI CHI TANG,汤剂,传统剂型,15,1,0,0,SoFDA
+Formula249,清营汤,QING YING TANG,汤剂,传统剂型,9,1,0,0,SoFDA
+Formula25,猪苓散,ZHU LING SAN,散剂,传统剂型,9,1,0,0,SoFDA
+Formula250,清燥润肠汤,QING ZAO RUN CHANG TANG,汤剂,传统剂型,10,1,0,0,SoFDA
+Formula251,琼玉膏,QIONG YU GAO,膏剂,传统剂型,4,2,0,0,SoFDA
+Formula252,驱风散热饮子,QU FENG SAN RE YIN ZI,unknown,未标注,11,1,0,0,SoFDA
+Formula253,祛风换肌丸,QU FENG HUAN JI WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula254,人参滋血汤,REN SHEN ZI XUE TANG,汤剂,传统剂型,7,1,0,0,SoFDA
+Formula255,润肌膏,RUN JI GAO,膏剂,传统剂型,3,1,0,0,SoFDA
+Formula256,三加减正气散,SAN JIA JIAN ZHENG QI SAN,散剂,传统剂型,6,1,0,0,SoFDA
+Formula257,三甲复脉汤,SAN JIA FU MAI TANG,汤剂,传统剂型,9,1,0,0,SoFDA
+Formula258,三妙丸,SAN MIAO WAN,丸剂,传统剂型,3,1,0,0,SoFDA
+Formula259,三拗汤,SAN AO TANG,汤剂,传统剂型,3,1,0,0,SoFDA
+Formula26,猪苓汤,ZHU LING TANG,汤剂,传统剂型,5,2,0,0,SoFDA
+Formula260,三石汤,SAN SHI TANG,汤剂,传统剂型,8,1,0,0,SoFDA
+Formula261,三物白散方,SAN WU BAI SAN FANG,unknown,未标注,3,1,0,0,SoFDA
+Formula262,三子养亲汤,SAN ZI YANG QIN TANG,汤剂,传统剂型,3,1,0,0,SoFDA
+Formula263,桑白皮散,SANG BAI PI SAN,散剂,传统剂型,8,1,0,0,SoFDA
+Formula264,桑螵蛸散,SANG PIAO XIAO SAN,散剂,传统剂型,8,1,0,0,SoFDA
+Formula265,芍药甘草附子汤,SHAO YAO GAN CAO FU ZI TANG,汤剂,传统剂型,3,1,0,0,SoFDA
+Formula266,芍药汤,SHAO YAO TANG,汤剂,传统剂型,9,1,0,0,SoFDA
+Formula267,神功内托散,SHEN GONG NEI TUO SAN,散剂,传统剂型,12,1,0,0,SoFDA
+Formula268,神犀丹,SHEN XI DAN,丹剂,传统剂型,12,1,0,0,SoFDA
+Formula269,神应养真丹,SHEN YING YANG ZHEN DAN,丹剂,传统剂型,8,1,0,0,SoFDA
+Formula27,竹叶石膏汤,ZHU YE SHI GAO TANG,汤剂,传统剂型,7,3,0,0,SoFDA
+Formula270,升阳益胃汤,SHENG YANG YI WEI TANG,汤剂,传统剂型,16,1,0,0,SoFDA
+Formula271,生姜泻心汤,SHENG JIANG XIE XIN TANG,汤剂,传统剂型,8,1,0,0,SoFDA
+Formula272,生血润肤饮,SHENG XUE RUN FU YIN,unknown,未标注,12,1,0,0,SoFDA
+Formula273,圣愈汤,SHENG YU TANG,汤剂,传统剂型,6,1,0,0,SoFDA
+Formula274,失笑散,SHI XIAO SAN,散剂,传统剂型,2,1,0,0,SoFDA
+Formula275,十灰散,SHI HUI SAN,散剂,传统剂型,10,2,0,0,SoFDA
+Formula276,十全大补汤,SHI QUAN DA BU TANG,汤剂,传统剂型,10,1,0,0,SoFDA
+Formula277,十全苦寒救补汤,SHI QUAN KU HAN JIU BU TANG,汤剂,传统剂型,10,1,0,0,SoFDA
+Formula278,十味温胆汤,SHI WEI WEN DAN TANG,汤剂,传统剂型,10,1,0,0,SoFDA
+Formula279,十枣汤,SHI ZAO TANG,汤剂,传统剂型,3,1,0,0,SoFDA
+Formula28,増液汤,ZENG YE TANG,汤剂,传统剂型,3,2,0,0,SoFDA
+Formula280,四君子汤,SI JUN ZI TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula281,四妙勇安汤,SI MIAO YONG AN TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula282,四七汤,SI QI TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula283,四物汤,SI WU TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula284,四物五子丸,SI WU WU ZI WAN,丸剂,传统剂型,9,1,0,0,SoFDA
+Formula285,苏合香丸,SU HE XIANG WAN,丸剂,传统剂型,15,1,0,0,SoFDA
+Formula286,苏子降气汤,SU ZI JIANG QI TANG,汤剂,传统剂型,10,1,0,0,SoFDA
+Formula287,酸枣仁汤,SUAN ZAO REN TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula288,痰郁汤,TAN YU TANG,汤剂,传统剂型,12,1,0,0,SoFDA
+Formula289,桃核承气汤,TAO HE CHENG QI TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula29,温胆汤,WEN DAN TANG,汤剂,传统剂型,6,3,0,0,SoFDA
+Formula290,桃花汤,TAO HUA TANG,汤剂,传统剂型,3,2,0,0,SoFDA
+Formula291,桃仁承气汤,TAO REN CHENG QI TANG,汤剂,传统剂型,6,1,0,0,SoFDA
+Formula292,天台乌药散,TIAN TAI WU YAO SAN,散剂,传统剂型,8,1,0,0,SoFDA
+Formula293,调正汤,TIAO ZHENG TANG,汤剂,传统剂型,6,1,0,0,SoFDA
+Formula294,通脉四逆汤,TONG MAI SI NI TANG,汤剂,传统剂型,3,2,0,0,SoFDA
+Formula295,痛泻要方,TONG XIE YAO FANG,unknown,未标注,4,1,0,0,SoFDA
+Formula296,退热散,TUI RE SAN,散剂,传统剂型,10,1,0,0,SoFDA
+Formula297,托里消毒散,TUO LI XIAO DU SAN,散剂,传统剂型,9,1,0,0,SoFDA
+Formula298,胃苓汤,WEI LING TANG,汤剂,传统剂型,11,1,0,0,SoFDA
+Formula299,温肺汤,WEN FEI TANG,汤剂,传统剂型,9,1,0,0,SoFDA
+Formula30,吴茱萸汤,WU ZHU YU TANG,汤剂,传统剂型,4,3,0,0,SoFDA
+Formula300,温肺止流丹,WEN FEI ZHI LIU DAN,丹剂,传统剂型,7,1,0,0,SoFDA
+Formula301,乌梅丸,WU MEI WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula302,乌头汤,WU TOU TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula303,五子衍宗丸,WU ZI YAN ZONG WAN,丸剂,传统剂型,6,1,0,0,SoFDA
+Formula304,锡类散,XI LEI SAN,散剂,传统剂型,7,1,0,0,SoFDA
+Formula305,仙方活命饮,XIAN FANG HUO MING YIN,unknown,未标注,13,1,0,0,SoFDA
+Formula306,先期汤,XIAN QI TANG,汤剂,传统剂型,12,1,0,0,SoFDA
+Formula307,消风散,XIAO FENG SAN,散剂,传统剂型,13,1,0,0,SoFDA
+Formula308,消核丸,XIAO HE WAN,丸剂,传统剂型,14,1,0,0,SoFDA
+Formula309,消乳丸,XIAO RU WAN,丸剂,传统剂型,6,1,0,0,SoFDA
+Formula31,五苓散,WU LING SAN,散剂,传统剂型,5,3,0,0,SoFDA
+Formula310,小建中汤,XIAO JIAN ZHONG TANG,汤剂,传统剂型,6,1,0,0,SoFDA
+Formula311,小金丹,XIAO JIN DAN,丹剂,传统剂型,10,1,0,0,SoFDA
+Formula312,小陷胸汤,XIAO XIAN XIONG TANG,汤剂,传统剂型,3,1,0,0,SoFDA
+Formula313,泻白散,XIE BAI SAN,散剂,传统剂型,3,1,0,0,SoFDA
+Formula314,泻肺汤,XIE FEI TANG,汤剂,传统剂型,6,1,0,0,SoFDA
+Formula315,泻肝散,XIE GAN SAN,散剂,传统剂型,13,1,0,0,SoFDA
+Formula316,泻青丸,XIE QING WAN,丸剂,传统剂型,7,2,0,0,SoFDA
+Formula317,泻心汤,XIE XIN TANG,汤剂,传统剂型,3,1,0,0,SoFDA
+Formula318,新加香薷饮,XIN JIA XIANG RU YIN,unknown,未标注,5,1,0,0,SoFDA
+Formula319,杏仁滑石汤,XING REN HUA SHI TANG,汤剂,传统剂型,9,1,0,0,SoFDA
+Formula32,少腹逐瘀汤,SHAO FU ZHU YU TANG,汤剂,传统剂型,10,3,0,0,SoFDA
+Formula320,杏苏散,XING SU SAN,散剂,传统剂型,8,1,0,0,SoFDA
+Formula321,宣白承气汤,XUAN BAI CHENG QI TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula322,宣痹汤,XUAN BI TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula323,宣明丸,XUAN MING WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula324,眼珠灌脓方,YAN ZHU GUAN NONG FANG,unknown,未标注,11,1,0,0,SoFDA
+Formula325,养血散火汤,YANG XUE SAN HUO TANG,汤剂,传统剂型,12,1,0,0,SoFDA
+Formula326,养阴清肺汤,YANG YIN QING FEI TANG,汤剂,传统剂型,8,1,0,0,SoFDA
+Formula327,一贯煎,YI GUAN JIAN,unknown,未标注,6,1,0,0,SoFDA
+Formula328,一加减正气散,YI JIA JIAN ZHENG QI SAN,散剂,传统剂型,9,1,0,0,SoFDA
+Formula329,一甲复脉汤,YI JIA FU MAI TANG,汤剂,传统剂型,6,1,0,0,SoFDA
+Formula33,金黄膏,JIN HUANG GAO,膏剂,传统剂型,10,2,0,0,SoFDA
+Formula330,异功散,YI GONG SAN,散剂,传统剂型,7,1,0,0,SoFDA
+Formula331,阴毒内消散,YIN DU NEI XIAO SAN,散剂,传统剂型,14,1,0,0,SoFDA
+Formula332,茵陈蒿汤,YIN CHEN HAO TANG,汤剂,传统剂型,3,1,0,0,SoFDA
+Formula333,茵陈术附汤,YIN CHEN ZHU FU TANG,汤剂,传统剂型,10,1,0,0,SoFDA
+Formula334,银翘红藤解毒汤,YIN QIAO HONG TENG JIE DU TANG,汤剂,传统剂型,12,1,0,0,SoFDA
+Formula335,玉女煎,YU NV JIAN,unknown,未标注,5,1,0,0,SoFDA
+Formula336,玉女煎去牛膝熟地加细生地玄参方,YU NV JIAN QU NIU XI SHU DI JIA XI SHENG DI XUAN SHEN FANG,unknown,未标注,5,1,0,0,SoFDA
+Formula337,玉钥匙,YU YAO SHI,unknown,未标注,5,1,0,0,SoFDA
+Formula338,玉竹麦门冬汤,YU ZHU MAI MEN DONG TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula339,越婢加术汤,YUE BI JIA ZHU TANG,汤剂,传统剂型,6,1,0,0,SoFDA
+Formula34,金黄散,JIN HUANG SAN,散剂,传统剂型,10,1,0,0,SoFDA
+Formula340,长胎白术丸,ZHANG TAI BAI ZHU WAN,丸剂,传统剂型,7,1,0,0,SoFDA
+Formula341,真人养脏汤,ZHEN REN YANG ZANG TANG,汤剂,传统剂型,10,2,0,0,SoFDA
+Formula342,正元饮,ZHENG YUAN YIN,unknown,未标注,13,1,0,0,SoFDA
+Formula343,知柏地黄丸,ZHI BAI DI HUANG WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula344,栀子柏皮汤,ZHI ZI BAI PI TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula345,栀子干姜汤,ZHI ZI GAN JIANG TANG,汤剂,传统剂型,2,1,0,0,SoFDA
+Formula346,栀子厚朴汤,ZHI ZI HOU PO TANG,汤剂,传统剂型,3,1,0,0,SoFDA
+Formula347,枳实薤白桂枝汤,ZHI SHI XIE BAI GUI ZHI TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula348,枳实栀子豉汤,ZHI SHI ZHI ZI CHI TANG,汤剂,传统剂型,3,1,0,0,SoFDA
+Formula349,枳术丸,ZHI ZHU WAN,丸剂,传统剂型,2,1,0,0,SoFDA
+Formula35,参附汤,SHEN FU TANG,汤剂,传统剂型,4,2,0,0,SoFDA
+Formula350,逐瘀止崩汤,ZHU YU ZHI BENG TANG,汤剂,传统剂型,12,1,0,0,SoFDA
+Formula351,助阳活血汤,ZHU YANG HUO XUE TANG,汤剂,传统剂型,8,1,0,0,SoFDA
+Formula352,坠血明目饮,ZHUI XUE MING MU YIN,unknown,未标注,13,1,0,0,SoFDA
+Formula353,资生丸,ZI SHENG WAN,丸剂,传统剂型,18,1,0,0,SoFDA
+Formula354,滋燥养荣汤,ZI ZAO YANG RONG TANG,汤剂,传统剂型,9,1,0,0,SoFDA
+Formula355,左归丸,ZUO GUI WAN,丸剂,传统剂型,8,2,0,0,SoFDA
+Formula356,四逆加人参汤,SI NI JIA REN SHEN TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula357,增液承气汤,ZENG YE CHENG QI TANG,汤剂,传统剂型,5,2,0,0,SoFDA
+Formula358,四逆散,SI NI SAN,散剂,传统剂型,4,2,0,0,SoFDA
+Formula359,理中汤加枳实,LI ZHONG TANG JIA ZHI SHI,unknown,未标注,5,1,0,0,SoFDA
+Formula36,参苓白术散,SHEN LING BAI ZHU SAN,散剂,传统剂型,10,2,0,0,SoFDA
+Formula360,脱疽三号,TUO JU SAN HAO,unknown,未标注,11,2,0,0,SoFDA
+Formula361,补心汤,BU XIN TANG,汤剂,传统剂型,14,1,0,0,SoFDA
+Formula362,化瘀温经煎,HUA YU WEN JING JIAN,unknown,未标注,11,1,0,0,SoFDA
+Formula363,荆防败毒散,JING FANG BAI DU SAN,散剂,传统剂型,9,1,0,0,SoFDA
+Formula364,清解化瘀汤,QING JIE HUA YU TANG,汤剂,传统剂型,8,1,0,0,SoFDA
+Formula365,三黄洗剂,SAN HUANG XI JI,unknown,未标注,4,1,0,0,SoFDA
+Formula366,启宫丸,QI GONG WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula367,实脾散,SHI PI SAN,散剂,传统剂型,10,1,0,0,SoFDA
+Formula368,阿归养血颗粒,E GUI YANG XUE KE LI,颗粒剂,现代剂型,9,1,0,0,SoFDA
+Formula369,阿胶补血膏,E JIAO BU XUE GAO,膏剂,传统剂型,6,1,0,0,SoFDA
+Formula37,苍耳子散,CANG ER ZI SAN,散剂,传统剂型,7,2,0,0,SoFDA
+Formula370,阿胶补血颗粒,E JIAO BU XUE KE LI,颗粒剂,现代剂型,6,1,0,0,SoFDA
+Formula371,阿胶补血口服液,E JIAO BU XUE KOU FU YE,口服液,现代剂型,6,3,0,0,SoFDA
+Formula372,阿胶当归合剂,E JIAO DANG GUI HE JI,合剂,现代剂型,9,1,0,0,SoFDA
+Formula373,阿胶三宝膏,E JIAO SAN BAO GAO,膏剂,传统剂型,3,1,0,0,SoFDA
+Formula374,阿胶生化膏,E JIAO SHENG HUA GAO,膏剂,传统剂型,13,1,0,0,SoFDA
+Formula375,阿胶益寿口服液,E JIAO YI SHOU KOU FU YE,口服液,现代剂型,8,1,0,0,SoFDA
+Formula376,安宫降压丸,AN GONG JIANG YA WAN,丸剂,传统剂型,15,1,0,0,SoFDA
+Formula377,安坤赞育丸,AN KUN ZAN YU WAN,丸剂,传统剂型,63,1,0,0,SoFDA
+Formula378,安眠补脑糖浆,AN MIAN BU NAO TANG JIANG,糖浆剂,现代剂型,10,1,0,0,SoFDA
+Formula379,安神宝颗粒,AN SHEN BAO KE LI,颗粒剂,现代剂型,3,1,0,0,SoFDA
+Formula38,干姜附子汤,GAN JIANG FU ZI TANG,汤剂,传统剂型,2,2,0,0,SoFDA
+Formula380,安神补气丸,AN SHEN BU QI WAN,丸剂,传统剂型,9,1,0,0,SoFDA
+Formula381,安神健脑液,AN SHEN JIAN NAO YE,unknown,未标注,5,2,0,0,SoFDA
+Formula382,安神宁,AN SHEN NING,unknown,未标注,3,1,0,0,SoFDA
+Formula383,安神糖浆,AN SHEN TANG JIANG,糖浆剂,现代剂型,8,1,0,0,SoFDA
+Formula384,安神养心丸,AN SHEN YANG XIN WAN,丸剂,传统剂型,13,1,0,0,SoFDA
+Formula385,安肾丸,AN SHEN WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula386,安胎益母丸,AN TAI YI MU WAN,丸剂,传统剂型,17,1,0,0,SoFDA
+Formula387,安阳固本膏,AN YANG GU BEN GAO,膏剂,传统剂型,23,1,0,0,SoFDA
+Formula388,安中片,AN ZHONG PIAN,片剂,现代剂型,7,1,0,0,SoFDA
+Formula389,敖东壮肾丸,AO DONG ZHUANG SHEN WAN,丸剂,传统剂型,21,1,0,0,SoFDA
+Formula39,葛根汤,GE GEN TANG,汤剂,传统剂型,7,2,0,0,SoFDA
+Formula390,八角茴香水,BA JIAO HUI XIANG SHUI,unknown,未标注,2,1,0,0,SoFDA
+Formula391,八味肾气丸,BA WEI SHEN QI WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula392,八珍膏,BA ZHEN GAO,膏剂,传统剂型,8,1,0,0,SoFDA
+Formula393,八珍颗粒,BA ZHEN KE LI,颗粒剂,现代剂型,8,1,0,0,SoFDA
+Formula394,八珍鹿胎膏,BA ZHEN LU TAI GAO,膏剂,传统剂型,10,1,0,0,SoFDA
+Formula395,八珍丸,BA ZHEN WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula396,八珍益母膏,BA ZHEN YI MU GAO,膏剂,传统剂型,9,1,0,0,SoFDA
+Formula397,八正合剂,BA ZHENG HE JI,合剂,现代剂型,9,1,0,0,SoFDA
+Formula398,巴戟补酒,BA JI BU JIU,酒剂,传统剂型,16,2,0,0,SoFDA
+Formula399,巴戟补肾丸,BA JI BU SHEN WAN,丸剂,传统剂型,19,1,0,0,SoFDA
+Formula40,大定风珠,DA DING FENG ZHU,unknown,未标注,11,2,0,0,SoFDA
+Formula400,巴戟口服液,BA JI KOU FU YE,口服液,现代剂型,16,1,0,0,SoFDA
+Formula401,百部丸,BAI BU WAN,丸剂,传统剂型,2,1,0,0,SoFDA
+Formula402,柏子养心片,BAI ZI YANG XIN PIAN,片剂,现代剂型,13,1,0,0,SoFDA
+Formula403,柏子滋心丸,BAI ZI ZI XIN WAN,丸剂,传统剂型,9,1,0,0,SoFDA
+Formula404,半贝丸,BAN BEI WAN,丸剂,传统剂型,2,1,0,0,SoFDA
+Formula405,宝宝乐,BAO BAO LE,unknown,未标注,8,1,0,0,SoFDA
+Formula406,宝宝牛黄散,BAO BAO NIU HUANG SAN,散剂,传统剂型,9,1,0,0,SoFDA
+Formula407,保儿宁颗粒,BAO ER NING KE LI,颗粒剂,现代剂型,7,1,0,0,SoFDA
+Formula408,保胎丸,BAO TAI WAN,丸剂,传统剂型,17,1,0,0,SoFDA
+Formula409,保胎无忧片,BAO TAI WU YOU PIAN,片剂,现代剂型,12,1,0,0,SoFDA
+Formula41,除湿汤,CHU SHI TANG,汤剂,传统剂型,12,2,0,0,SoFDA
+Formula410,保胎无忧散,BAO TAI WU YOU SAN,散剂,传统剂型,12,1,0,0,SoFDA
+Formula411,抱龙丸,BAO LONG WAN,丸剂,传统剂型,27,1,0,0,SoFDA
+Formula412,菠白散,BO BAI SAN,散剂,传统剂型,3,1,0,0,SoFDA
+Formula413,补肺丸,BU FEI WAN,丸剂,传统剂型,6,1,0,0,SoFDA
+Formula414,补骨脂注射液,BU GU ZHI ZHU SHE YE,注射剂,现代剂型,1,1,0,0,SoFDA
+Formula415,补金片,BU JIN PIAN,片剂,现代剂型,18,1,0,0,SoFDA
+Formula416,补肾斑龙片,BU SHEN BAN LONG PIAN,片剂,现代剂型,13,1,0,0,SoFDA
+Formula417,补肾防喘片,BU SHEN FANG CHUAN PIAN,片剂,现代剂型,8,1,0,0,SoFDA
+Formula418,补肾宁片,BU SHEN NING PIAN,片剂,现代剂型,6,1,0,0,SoFDA
+Formula419,补肾强身胶囊,BU SHEN QIANG SHEN JIAO NANG,胶囊剂,现代剂型,5,1,0,0,SoFDA
+Formula42,保和丸,BAO HE WAN,丸剂,传统剂型,7,2,0,0,SoFDA
+Formula420,补肾强身片,BU SHEN QIANG SHEN PIAN,片剂,现代剂型,5,1,0,0,SoFDA
+Formula421,补肾丸,BU SHEN WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula422,补肾益精酒,BU SHEN YI JING JIU,酒剂,传统剂型,13,1,0,0,SoFDA
+Formula423,补肾益脑胶囊,BU SHEN YI NAO JIAO NANG,胶囊剂,现代剂型,16,1,0,0,SoFDA
+Formula424,补肾益寿胶囊,BU SHEN YI SHOU JIAO NANG,胶囊剂,现代剂型,9,1,0,0,SoFDA
+Formula425,补天灵片,BU TIAN LING PIAN,片剂,现代剂型,17,1,0,0,SoFDA
+Formula426,补血催生丸,BU XUE CUI SHENG WAN,丸剂,传统剂型,14,1,0,0,SoFDA
+Formula427,补血当归精,BU XUE DANG GUI JING,unknown,未标注,7,1,0,0,SoFDA
+Formula428,补血调经片,BU XUE TIAO JING PIAN,片剂,现代剂型,18,1,0,0,SoFDA
+Formula429,参贝陈皮,SHEN BEI CHEN PI,unknown,未标注,7,1,0,0,SoFDA
+Formula43,桂麝散,GUI SHE SAN,散剂,传统剂型,9,2,0,0,SoFDA
+Formula430,参耳五味晶,SHEN ER WU WEI JING,unknown,未标注,4,2,0,0,SoFDA
+Formula431,参附注射液,SHEN FU ZHU SHE YE,注射剂,现代剂型,2,1,0,1,SoFDA
+Formula432,参桂理中丸,SHEN GUI LI ZHONG WAN,丸剂,传统剂型,6,1,0,0,SoFDA
+Formula433,参桂鹿茸丸,SHEN GUI LU RONG WAN,丸剂,传统剂型,39,1,0,0,SoFDA
+Formula434,参桂调经丸,SHEN GUI TIAO JING WAN,丸剂,传统剂型,11,1,0,0,SoFDA
+Formula435,参桂养荣丸,SHEN GUI YANG RONG WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula436,参苓健体粉,SHEN LING JIAN TI FEN,unknown,未标注,10,1,0,0,SoFDA
+Formula437,参鹿补膏,SHEN LU BU GAO,膏剂,传统剂型,14,2,0,0,SoFDA
+Formula438,参鹿补片,SHEN LU BU PIAN,片剂,现代剂型,14,1,0,0,SoFDA
+Formula439,参鹿膏,SHEN LU GAO,膏剂,传统剂型,13,1,0,0,SoFDA
+Formula44,黄连阿胶汤,HUANG LIAN E JIAO TANG,汤剂,传统剂型,5,2,0,0,SoFDA
+Formula440,参鹿强身丸,SHEN LU QIANG SHEN WAN,丸剂,传统剂型,13,1,0,0,SoFDA
+Formula441,参麦地黄丸,SHEN MAI DI HUANG WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula442,参麦颗粒,SHEN MAI KE LI,颗粒剂,现代剂型,6,1,0,0,SoFDA
+Formula443,参麦注射液,SHEN MAI ZHU SHE YE,注射剂,现代剂型,2,2,0,1,SoFDA
+Formula444,参梅养胃冲剂,SHEN MEI YANG WEI CHONG JI,颗粒剂,现代剂型,11,1,0,0,SoFDA
+Formula445,参芪博力康片,SHEN QI BO LI KANG PIAN,片剂,现代剂型,13,3,0,0,SoFDA
+Formula446,参芪二仙片,SHEN QI ER XIAN PIAN,片剂,现代剂型,8,1,0,0,SoFDA
+Formula447,参芪膏,SHEN QI GAO,膏剂,传统剂型,2,1,0,0,SoFDA
+Formula448,参芪蛤蚧补浆,SHEN QI GE JIE BU JIANG,unknown,未标注,3,1,0,0,SoFDA
+Formula449,参芪健胃冲剂,SHEN QI JIAN WEI CHONG JI,颗粒剂,现代剂型,14,1,0,0,SoFDA
+Formula45,黄芩汤,HUANG QIN TANG,汤剂,传统剂型,4,2,0,0,SoFDA
+Formula450,参芪片,SHEN QI PIAN,片剂,现代剂型,2,1,0,0,SoFDA
+Formula451,参芪首乌补汁,SHEN QI SHOU WU BU ZHI,unknown,未标注,4,1,0,0,SoFDA
+Formula452,参芪丸,SHEN QI WAN,丸剂,传统剂型,2,1,0,0,SoFDA
+Formula453,参芪乌鸡养血膏,SHEN QI WU JI YANG XUE GAO,膏剂,传统剂型,6,1,0,0,SoFDA
+Formula454,参芪五味子片,SHEN QI WU WEI ZI PIAN,片剂,现代剂型,4,1,0,0,SoFDA
+Formula455,参芪消渴颗粒,SHEN QI XIAO KE KE LI,颗粒剂,现代剂型,13,1,0,0,SoFDA
+Formula456,参杞酒,SHEN QI JIU,酒剂,传统剂型,2,1,0,0,SoFDA
+Formula457,参杞片,SHEN QI PIAN,片剂,现代剂型,2,1,0,0,SoFDA
+Formula458,参茸阿胶,SHEN RONG E JIAO,unknown,未标注,23,1,0,0,SoFDA
+Formula459,参茸安神丸,SHEN RONG AN SHEN WAN,丸剂,传统剂型,18,3,0,0,SoFDA
+Formula46,藿朴夏苓汤,HUO PO XIA LING TANG,汤剂,传统剂型,11,2,0,0,SoFDA
+Formula460,参茸白凤丸,SHEN RONG BAI FENG WAN,丸剂,传统剂型,18,1,0,0,SoFDA
+Formula461,参茸保胎丸,SHEN RONG BAO TAI WAN,丸剂,传统剂型,23,1,0,0,SoFDA
+Formula462,参茸鞭丸,SHEN RONG BIAN WAN,丸剂,传统剂型,29,1,0,0,SoFDA
+Formula463,参茸补酒,SHEN RONG BU JIU,酒剂,传统剂型,15,1,0,0,SoFDA
+Formula464,参茸大补膏,SHEN RONG DA BU GAO,膏剂,传统剂型,14,1,0,0,SoFDA
+Formula465,参茸多鞭酒,SHEN RONG DUO BIAN JIU,酒剂,传统剂型,31,1,0,0,SoFDA
+Formula466,参茸固本还少丸,SHEN RONG GU BEN HUAN SHAO WAN,丸剂,传统剂型,65,1,0,0,SoFDA
+Formula467,参茸固本片,SHEN RONG GU BEN PIAN,片剂,现代剂型,16,1,0,0,SoFDA
+Formula468,参茸蛤蚧保肾丸,SHEN RONG GE JIE BAO SHEN WAN,丸剂,传统剂型,17,2,0,0,SoFDA
+Formula469,参茸酒,SHEN RONG JIU,酒剂,传统剂型,15,1,0,0,SoFDA
+Formula47,雷氏芳香化浊法,LEI SHI FANG XIANG HUA ZHUO FA,unknown,未标注,7,2,0,0,SoFDA
+Formula470,参茸鹿胎膏,SHEN RONG LU TAI GAO,膏剂,传统剂型,45,1,0,0,SoFDA
+Formula471,参茸强肾口服液,SHEN RONG QIANG SHEN KOU FU YE,口服液,现代剂型,16,1,0,0,SoFDA
+Formula472,参茸三鞭丸,SHEN RONG SAN BIAN WAN,丸剂,传统剂型,26,1,0,0,SoFDA
+Formula473,参茸三七酒,SHEN RONG SAN QI JIU,酒剂,传统剂型,12,1,0,0,SoFDA
+Formula474,参茸三肾胶囊,SHEN RONG SAN SHEN JIAO NANG,胶囊剂,现代剂型,5,2,0,0,SoFDA
+Formula475,参茸天麻酒,SHEN RONG TIAN MA JIU,酒剂,传统剂型,7,1,0,0,SoFDA
+Formula476,参茸丸,SHEN RONG WAN,丸剂,传统剂型,18,1,0,0,SoFDA
+Formula477,参茸卫生丸,SHEN RONG WEI SHENG WAN,丸剂,传统剂型,51,1,0,0,SoFDA
+Formula478,参茸延龄片,SHEN RONG YAN LING PIAN,片剂,现代剂型,23,1,0,0,SoFDA
+Formula479,参茸珍宝片,SHEN RONG ZHEN BAO PIAN,片剂,现代剂型,12,1,0,0,SoFDA
+Formula48,白虎加人参汤,BAI HU JIA REN SHEN TANG,汤剂,传统剂型,5,2,0,0,SoFDA
+Formula480,参术止带糖浆,SHEN ZHU ZHI DAI TANG JIANG,糖浆剂,现代剂型,10,1,0,0,SoFDA
+Formula481,蚕蛾公补片,CAN E GONG BU PIAN,片剂,现代剂型,12,1,0,0,SoFDA
+Formula482,草豆蔻酊,CAO DOU KOU DING,unknown,未标注,1,1,0,0,SoFDA
+Formula483,产后补丸,CHAN HOU BU WAN,丸剂,传统剂型,25,2,0,0,SoFDA
+Formula484,产后康膏,CHAN HOU KANG GAO,膏剂,传统剂型,20,1,0,0,SoFDA
+Formula485,产灵丸,CHAN LING WAN,丸剂,传统剂型,19,1,0,0,SoFDA
+Formula486,肠胃宁片,CHANG WEI NING PIAN,片剂,现代剂型,16,1,0,0,SoFDA
+Formula487,嫦娥加丽丸,CHANG E JIA LI WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula488,沉香化气片,CHEN XIANG HUA QI PIAN,片剂,现代剂型,10,1,0,0,SoFDA
+Formula489,沉香曲,CHEN XIANG QU,unknown,未标注,24,1,0,0,SoFDA
+Formula49,白头翁汤,BAI TOU WENG TANG,汤剂,传统剂型,4,2,0,0,SoFDA
+Formula490,沉香舒气丸,CHEN XIANG SHU QI WAN,丸剂,传统剂型,16,2,0,0,SoFDA
+Formula491,沉香舒郁片,CHEN XIANG SHU YU PIAN,片剂,现代剂型,13,1,0,0,SoFDA
+Formula492,雏凤精,CHU FENG JING,unknown,未标注,28,3,0,0,SoFDA
+Formula493,喘舒片,CHUAN SHU PIAN,片剂,现代剂型,4,1,0,0,SoFDA
+Formula494,苁蓉补肾丸,CONG RONG BU SHEN WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula495,催乳丸,CUI RU WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula496,打虎壮元丸,DA HU ZHUANG YUAN WAN,丸剂,传统剂型,35,2,0,0,SoFDA
+Formula497,大补药酒,DA BU YAO JIU,酒剂,传统剂型,12,1,0,0,SoFDA
+Formula498,大补元煎丸,DA BU YUAN JIAN WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula499,大温中丸,DA WEN ZHONG WAN,丸剂,传统剂型,13,1,0,0,SoFDA
+Formula50,半夏厚朴汤,BAN XIA HOU PO TANG,汤剂,传统剂型,5,2,0,0,SoFDA
+Formula500,丹参片,DAN SHEN PIAN,片剂,现代剂型,1,2,0,0,SoFDA
+Formula501,丹田降脂丸,DAN TIAN JIANG ZHI WAN,丸剂,传统剂型,11,1,0,0,SoFDA
+Formula502,当归补血丸,DANG GUI BU XUE WAN,丸剂,传统剂型,2,1,0,0,SoFDA
+Formula503,当归红枣颗粒,DANG GUI HONG ZAO KE LI,颗粒剂,现代剂型,2,1,0,0,SoFDA
+Formula504,当归南枣颗粒,DANG GUI NAN ZAO KE LI,颗粒剂,现代剂型,3,1,0,0,SoFDA
+Formula505,当归片,DANG GUI PIAN,片剂,现代剂型,1,2,0,0,SoFDA
+Formula506,当归调经冲剂,DANG GUI TIAO JING CHONG JI,颗粒剂,现代剂型,7,1,0,0,SoFDA
+Formula507,当归丸,DANG GUI WAN,丸剂,传统剂型,2,1,0,0,SoFDA
+Formula508,当归养血丸,DANG GUI YANG XUE WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula509,当归益血膏,DANG GUI YI XUE GAO,膏剂,传统剂型,9,1,0,0,SoFDA
+Formula51,归脾汤,GUI PI TANG,汤剂,传统剂型,8,1,0,0,SoFDA
+Formula510,党参固本丸,DANG SHEN GU BEN WAN,丸剂,传统剂型,5,2,0,0,SoFDA
+Formula511,党参养荣丸,DANG SHEN YANG RONG WAN,丸剂,传统剂型,14,2,0,0,SoFDA
+Formula512,荡涤灵,DANG DI LING,unknown,未标注,13,1,0,0,SoFDA
+Formula513,荡石片,DANG SHI PIAN,片剂,现代剂型,9,1,0,0,SoFDA
+Formula514,灯盏花颗粒,DENG ZHAN HUA KE LI,颗粒剂,现代剂型,1,2,0,0,SoFDA
+Formula515,滴耳油,DI ER YOU,unknown,未标注,5,1,0,0,SoFDA
+Formula516,涤痰丸,DI TAN WAN,丸剂,传统剂型,3,1,0,0,SoFDA
+Formula517,地骨皮露,DI GU PI LU,露剂,传统剂型,1,1,0,0,SoFDA
+Formula518,丁蔻理中丸,DING KOU LI ZHONG WAN,丸剂,传统剂型,6,1,0,0,SoFDA
+Formula519,定坤丸,DING KUN WAN,丸剂,传统剂型,27,2,0,0,SoFDA
+Formula52,归脾丸,GUI PI WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula520,定心丸,DING XIN WAN,丸剂,传统剂型,15,2,0,0,SoFDA
+Formula521,洞天长春膏,DONG TIAN CHANG CHUN GAO,膏剂,传统剂型,20,1,0,0,SoFDA
+Formula522,耳聋丸,ER LONG WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula523,二仙膏,ER XIAN GAO,膏剂,传统剂型,16,1,0,0,SoFDA
+Formula524,二益丸,ER YI WAN,丸剂,传统剂型,22,1,0,0,SoFDA
+Formula525,二至丸,ER ZHI WAN,丸剂,传统剂型,2,1,0,0,SoFDA
+Formula526,肺结核丸,FEI JIE HE WAN,丸剂,传统剂型,3,1,0,0,SoFDA
+Formula527,肺气肿片,FEI QI ZHONG PIAN,片剂,现代剂型,9,1,0,0,SoFDA
+Formula528,封髓丸,FENG SUI WAN,丸剂,传统剂型,3,1,0,0,SoFDA
+Formula529,扶正养阴丸,FU ZHENG YANG YIN WAN,丸剂,传统剂型,13,1,0,0,SoFDA
+Formula53,萆薢渗湿汤,BI XIE SHEN SHI TANG,汤剂,传统剂型,8,2,0,0,SoFDA
+Formula530,茯苓白术丸,FU LING BAI ZHU WAN,丸剂,传统剂型,11,1,0,0,SoFDA
+Formula531,福字阿胶,FU ZI E JIAO,unknown,未标注,3,2,0,0,SoFDA
+Formula532,妇康宝口服液,FU KANG BAO KOU FU YE,口服液,现代剂型,7,1,0,0,SoFDA
+Formula533,妇康宁片,FU KANG NING PIAN,片剂,现代剂型,8,1,0,0,SoFDA
+Formula534,妇康片,FU KANG PIAN,片剂,现代剂型,11,1,0,0,SoFDA
+Formula535,妇康丸,FU KANG WAN,丸剂,传统剂型,29,1,0,0,SoFDA
+Formula536,妇科白带片,FU KE BAI DAI PIAN,片剂,现代剂型,10,1,0,0,SoFDA
+Formula537,妇科白凤口服液,FU KE BAI FENG KOU FU YE,口服液,现代剂型,20,1,0,0,SoFDA
+Formula538,妇科白凤片,FU KE BAI FENG PIAN,片剂,现代剂型,19,1,0,0,SoFDA
+Formula539,妇科回生丸,FU KE HUI SHENG WAN,丸剂,传统剂型,32,1,0,0,SoFDA
+Formula54,六味地黄汤,LIU WEI DI HUANG TANG,汤剂,传统剂型,6,2,0,0,SoFDA
+Formula540,妇科宁坤丸,FU KE NING KUN WAN,丸剂,传统剂型,22,1,0,0,SoFDA
+Formula541,妇科千金片,FU KE QIAN JIN PIAN,片剂,现代剂型,8,1,0,0,SoFDA
+Formula542,妇良片,FU LIANG PIAN,片剂,现代剂型,12,1,0,0,SoFDA
+Formula543,妇宁康片,FU NING KANG PIAN,片剂,现代剂型,18,1,0,0,SoFDA
+Formula544,妇宁丸,FU NING WAN,丸剂,传统剂型,21,1,0,0,SoFDA
+Formula545,妇女养血丸,FU NV YANG XUE WAN,丸剂,传统剂型,15,1,0,0,SoFDA
+Formula546,妇舒丸,FU SHU WAN,丸剂,传统剂型,23,1,0,0,SoFDA
+Formula547,妇炎康片,FU YAN KANG PIAN,片剂,现代剂型,13,1,0,0,SoFDA
+Formula548,附桂紫金膏,FU GUI ZI JIN GAO,膏剂,传统剂型,14,1,0,0,SoFDA
+Formula549,附片液,FU PIAN YE,unknown,未标注,1,2,0,0,SoFDA
+Formula55,麻子仁丸,MA ZI REN WAN,丸剂,传统剂型,6,3,0,0,SoFDA
+Formula550,附子理中片,FU ZI LI ZHONG PIAN,片剂,现代剂型,5,1,0,0,SoFDA
+Formula551,复方阿胶浆,FU FANG E JIAO JIANG,unknown,未标注,5,2,0,0,SoFDA
+Formula552,复方阿胶胶囊,FU FANG E JIAO JIAO NANG,胶囊剂,现代剂型,5,1,0,0,SoFDA
+Formula553,复方补骨脂冲剂,FU FANG BU GU ZHI CHONG JI,颗粒剂,现代剂型,6,1,0,0,SoFDA
+Formula554,复方春砂颗粒,FU FANG CHUN SHA KE LI,颗粒剂,现代剂型,4,1,0,0,SoFDA
+Formula555,复方刺五加片,FU FANG CI WU JIA PIAN,片剂,现代剂型,5,1,0,0,SoFDA
+Formula556,复方杜仲片,FU FANG DU ZHONG PIAN,片剂,现代剂型,2,1,0,0,SoFDA
+Formula557,复方扶芳藤合剂,FU FANG FU FANG TENG HE JI,合剂,现代剂型,3,2,0,0,SoFDA
+Formula558,复方蛤蚧口服液,FU FANG GE JIE KOU FU YE,口服液,现代剂型,15,1,0,0,SoFDA
+Formula559,复方金钱草颗粒,FU FANG JIN QIAN CAO KE LI,颗粒剂,现代剂型,4,1,0,0,SoFDA
+Formula56,清暑汤,QING SHU TANG,汤剂,传统剂型,8,2,0,0,SoFDA
+Formula560,复方羚角降压片,FU FANG LING JIAO JIANG YA PIAN,片剂,现代剂型,4,1,0,0,SoFDA
+Formula561,复方鹿参膏,FU FANG LU SHEN GAO,膏剂,传统剂型,10,2,0,0,SoFDA
+Formula562,复方罗布麻冲剂,FU FANG LUO BU MA CHONG JI,颗粒剂,现代剂型,3,1,0,0,SoFDA
+Formula563,复方三七口服液,FU FANG SAN QI KOU FU YE,口服液,现代剂型,4,1,0,0,SoFDA
+Formula564,复方石淋通片,FU FANG SHI LIN TONG PIAN,片剂,现代剂型,5,1,0,0,SoFDA
+Formula565,复方石韦片,FU FANG SHI WEI PIAN,片剂,现代剂型,4,1,0,0,SoFDA
+Formula566,复方首乌补液,FU FANG SHOU WU BU YE,unknown,未标注,9,1,0,0,SoFDA
+Formula567,复方首乌地黄丸,FU FANG SHOU WU DI HUANG WAN,丸剂,传统剂型,4,1,0,0,SoFDA
+Formula568,复方胃宁片,FU FANG WEI NING PIAN,片剂,现代剂型,3,1,0,0,SoFDA
+Formula569,复方五味子酊,FU FANG WU WEI ZI DING,unknown,未标注,4,1,0,0,SoFDA
+Formula57,桑杏汤,SANG XING TANG,汤剂,传统剂型,7,2,0,0,SoFDA
+Formula570,复方鲜石斛颗粒,FU FANG XIAN SHI HU KE LI,颗粒剂,现代剂型,3,1,0,0,SoFDA
+Formula571,复方羊角颗粒,FU FANG YANG JIAO KE LI,颗粒剂,现代剂型,4,1,0,0,SoFDA
+Formula572,复方元胡止痛片,FU FANG YUAN HU ZHI TONG PIAN,片剂,现代剂型,4,1,0,0,SoFDA
+Formula573,复方皂矾丸,FU FANG ZAO FAN WAN,丸剂,传统剂型,6,1,0,0,SoFDA
+Formula574,复方滋补力膏,FU FANG ZI BU LI GAO,膏剂,传统剂型,5,1,0,0,SoFDA
+Formula575,复芪止汗冲剂,FU QI ZHI HAN CHONG JI,颗粒剂,现代剂型,6,1,0,0,SoFDA
+Formula576,复肾宁片,FU SHEN NING PIAN,片剂,现代剂型,11,1,0,0,SoFDA
+Formula577,甘露膏,GAN LU GAO,膏剂,传统剂型,22,1,0,0,SoFDA
+Formula578,甘露消渴胶囊,GAN LU XIAO KE JIAO NANG,胶囊剂,现代剂型,19,1,0,0,SoFDA
+Formula579,肝精补血素口服液,GAN JING BU XUE SU KOU FU YE,口服液,现代剂型,5,1,0,0,SoFDA
+Formula58,沙参麦冬汤,SHA SHEN MAI DONG TANG,汤剂,传统剂型,7,2,0,0,SoFDA
+Formula580,肝肾膏,GAN SHEN GAO,膏剂,传统剂型,5,1,0,0,SoFDA
+Formula581,肝肾滋,GAN SHEN ZI,unknown,未标注,5,1,0,0,SoFDA
+Formula582,高血压速降丸,GAO XUE YA SU JIANG WAN,丸剂,传统剂型,48,2,0,0,SoFDA
+Formula583,更年灵胶囊,GENG NIAN LING JIAO NANG,胶囊剂,现代剂型,5,2,0,0,SoFDA
+Formula584,宫方润肠栓,GONG FANG RUN CHANG SHUAN,栓剂,现代剂型,4,1,0,0,SoFDA
+Formula585,古汉养生颗粒,GU HAN YANG SHENG KE LI,颗粒剂,现代剂型,11,1,0,0,SoFDA
+Formula586,固本咳喘片,GU BEN KE CHUAN PIAN,片剂,现代剂型,7,2,0,0,SoFDA
+Formula587,固本丸,GU BEN WAN,丸剂,传统剂型,5,1,0,0,SoFDA
+Formula588,固精补肾丸,GU JING BU SHEN WAN,丸剂,传统剂型,18,2,0,0,SoFDA
+Formula589,固元片,GU YUAN PIAN,片剂,现代剂型,2,1,0,0,SoFDA
+Formula59,清瘟败毒饮,QING WEN BAI DU YIN,unknown,未标注,14,2,0,0,SoFDA
+Formula590,冠心生脉丸,GUAN XIN SHENG MAI WAN,丸剂,传统剂型,7,2,0,0,SoFDA
+Formula591,归脾膏,GUI PI GAO,膏剂,传统剂型,11,1,0,0,SoFDA
+Formula592,归脾液,GUI PI YE,unknown,未标注,11,1,0,0,SoFDA
+Formula593,归芪养血糖浆,GUI QI YANG XUE TANG JIANG,糖浆剂,现代剂型,9,1,0,0,SoFDA
+Formula594,归羊冲剂,GUI YANG CHONG JI,颗粒剂,现代剂型,3,1,0,0,SoFDA
+Formula595,龟甲养阴片,GUI JIA YANG YIN PIAN,片剂,现代剂型,26,1,0,0,SoFDA
+Formula596,龟鹿补肾胶囊,GUI LU BU SHEN JIAO NANG,胶囊剂,现代剂型,16,1,0,0,SoFDA
+Formula597,龟鹿补肾口服液,GUI LU BU SHEN KOU FU YE,口服液,现代剂型,16,1,0,0,SoFDA
+Formula598,龟鹿补肾丸,GUI LU BU SHEN WAN,丸剂,传统剂型,16,2,0,0,SoFDA
+Formula599,龟鹿二胶丸,GUI LU ER JIAO WAN,丸剂,传统剂型,20,1,0,0,SoFDA
+Formula60,三仁汤,SAN REN TANG,汤剂,传统剂型,8,2,0,0,SoFDA
+Formula600,龟鹿宁神丸,GUI LU NING SHEN WAN,丸剂,传统剂型,17,1,0,0,SoFDA
+Formula601,龟鹿滋肾丸,GUI LU ZI SHEN WAN,丸剂,传统剂型,37,1,0,0,SoFDA
+Formula602,龟芪参口服液,GUI QI SHEN KOU FU YE,口服液,现代剂型,12,2,0,0,SoFDA
+Formula603,桂附地黄片,GUI FU DI HUANG PIAN,片剂,现代剂型,8,1,0,0,SoFDA
+Formula604,桂附地黄丸,GUI FU DI HUANG WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula605,桂灵丸,GUI LING WAN,丸剂,传统剂型,6,1,0,0,SoFDA
+Formula606,桂皮酊,GUI PI DING,unknown,未标注,1,1,0,0,SoFDA
+Formula607,桂圆琼玉冲剂,GUI YUAN QIONG YU CHONG JI,颗粒剂,现代剂型,7,1,0,0,SoFDA
+Formula608,蛤蚧养肺丸,GE JIE YANG FEI WAN,丸剂,传统剂型,27,1,0,0,SoFDA
+Formula609,蛤蚧治痨丸,GE JIE ZHI LAO WAN,丸剂,传统剂型,7,1,0,0,SoFDA
+Formula61,紫雪丹,ZI XUE DAN,丹剂,传统剂型,17,2,0,0,SoFDA
+Formula610,还少丹,HUAN SHAO DAN,丹剂,传统剂型,15,1,0,0,SoFDA
+Formula611,还原固精丸,HUAN YUAN GU JING WAN,丸剂,传统剂型,14,2,0,0,SoFDA
+Formula612,海龙蛤蚧口服液,HAI LONG GE JIE KOU FU YE,口服液,现代剂型,29,1,0,0,SoFDA
+Formula613,海龙胶,HAI LONG JIAO,unknown,未标注,11,1,0,0,SoFDA
+Formula614,海马巴戟胶囊,HAI MA BA JI JIAO NANG,胶囊剂,现代剂型,16,1,0,0,SoFDA
+Formula615,海马多鞭丸,HAI MA DUO BIAN WAN,丸剂,传统剂型,34,1,0,0,SoFDA
+Formula616,海马三肾丸,HAI MA SAN SHEN WAN,丸剂,传统剂型,29,1,0,0,SoFDA
+Formula617,海洋胃药,HAI YANG WEI YAO,unknown,未标注,9,1,0,0,SoFDA
+Formula618,和胃安眠丸,HE WEI AN MIAN WAN,丸剂,传统剂型,5,1,0,0,SoFDA
+Formula619,和胃平肝丸,HE WEI PING GAN WAN,丸剂,传统剂型,14,1,0,0,SoFDA
+Formula62,射干麻黄汤,SHE GAN MA HUANG TANG,汤剂,传统剂型,9,2,0,0,SoFDA
+Formula620,和血胶囊,HE XUE JIAO NANG,胶囊剂,现代剂型,2,1,0,0,SoFDA
+Formula621,河车补丸,HE CHE BU WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula622,黑归脾丸,HEI GUI PI WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula623,恒制咳喘胶囊,HENG ZHI KE CHUAN JIAO NANG,胶囊剂,现代剂型,18,1,0,0,SoFDA
+Formula624,鸿茅药酒,HONG MAO YAO JIU,酒剂,传统剂型,67,2,0,0,SoFDA
+Formula625,猴头健胃灵胶囊,HOU TOU JIAN WEI LING JIAO NANG,胶囊剂,现代剂型,6,1,0,0,SoFDA
+Formula626,琥珀安神丸,HU PO AN SHEN WAN,丸剂,传统剂型,18,1,0,0,SoFDA
+Formula627,琥珀多寐丸,HU PO DUO MEI WAN,丸剂,传统剂型,6,1,0,0,SoFDA
+Formula628,琥珀消石颗粒,HU PO XIAO SHI KE LI,颗粒剂,现代剂型,8,1,0,0,SoFDA
+Formula629,化痰平喘片,HUA TAN PING CHUAN PIAN,片剂,现代剂型,7,1,0,0,SoFDA
+Formula63,王氏连朴饮,WANG SHI LIAN PO YIN,unknown,未标注,7,2,0,0,SoFDA
+Formula630,黄精丸,HUANG JING WAN,丸剂,传统剂型,2,1,0,0,SoFDA
+Formula631,黄连羊肝片,HUANG LIAN YANG GAN PIAN,片剂,现代剂型,15,1,0,0,SoFDA
+Formula632,黄芪健胃膏,HUANG QI JIAN WEI GAO,膏剂,传统剂型,6,1,0,0,SoFDA
+Formula633,黄芪颗粒,HUANG QI KE LI,颗粒剂,现代剂型,1,2,0,0,SoFDA
+Formula634,黄芪生脉饮,HUANG QI SHENG MAI YIN,unknown,未标注,4,1,0,0,SoFDA
+Formula635,黄芪注射液,HUANG QI ZHU SHE YE,注射剂,现代剂型,1,2,0,0,SoFDA
+Formula636,回春胶囊,HUI CHUN JIAO NANG,胶囊剂,现代剂型,14,1,0,0,SoFDA
+Formula637,回春酒,HUI CHUN JIU,酒剂,传统剂型,18,1,0,0,SoFDA
+Formula638,活力源口服液,HUO LI YUAN KOU FU YE,口服液,现代剂型,5,1,0,0,SoFDA
+Formula639,活胃胶囊,HUO WEI JIAO NANG,胶囊剂,现代剂型,10,1,0,0,SoFDA
+Formula64,王氏清暑益气汤,WANG SHI QING SHU YI QI TANG,汤剂,传统剂型,10,2,0,0,SoFDA
+Formula640,鸡血藤片,JI XUE TENG PIAN,片剂,现代剂型,1,1,0,0,SoFDA
+Formula641,济坤丸,JI KUN WAN,丸剂,传统剂型,32,1,0,0,SoFDA
+Formula642,济生橘核丸,JI SHENG JU HE WAN,丸剂,传统剂型,11,1,0,0,SoFDA
+Formula643,加味八珍益母膏,JIA WEI BA ZHEN YI MU GAO,膏剂,传统剂型,15,1,0,0,SoFDA
+Formula644,加味龟龄集酒,JIA WEI GUI LING JI JIU,酒剂,传统剂型,23,1,0,0,SoFDA
+Formula645,加味青娥丸,JIA WEI QING E WAN,丸剂,传统剂型,7,1,0,0,SoFDA
+Formula646,加味左金丸,JIA WEI ZUO JIN WAN,丸剂,传统剂型,14,1,0,0,SoFDA
+Formula647,甲亢灵片,JIA KANG LING PIAN,片剂,现代剂型,6,1,0,0,SoFDA
+Formula648,建参片,JIAN SHEN PIAN,片剂,现代剂型,6,1,0,0,SoFDA
+Formula649,健脑补肾丸,JIAN NAO BU SHEN WAN,丸剂,传统剂型,25,2,0,0,SoFDA
+Formula65,温经汤,WEN JING TANG,汤剂,传统剂型,9,2,0,0,SoFDA
+Formula650,健脑灵片,JIAN NAO LING PIAN,片剂,现代剂型,13,1,0,0,SoFDA
+Formula651,健脾安神合剂,JIAN PI AN SHEN HE JI,合剂,现代剂型,1,1,0,0,SoFDA
+Formula652,健脾补血冲剂,JIAN PI BU XUE CHONG JI,颗粒剂,现代剂型,24,3,0,0,SoFDA
+Formula653,健脾补血片,JIAN PI BU XUE PIAN,片剂,现代剂型,23,1,0,0,SoFDA
+Formula654,健脾壮腰药酒,JIAN PI ZHUANG YAO YAO JIU,酒剂,传统剂型,14,1,0,0,SoFDA
+Formula655,健身安胎丸,JIAN SHEN AN TAI WAN,丸剂,传统剂型,17,1,0,0,SoFDA
+Formula656,健身全鹿丸,JIAN SHEN QUAN LU WAN,丸剂,传统剂型,35,1,0,0,SoFDA
+Formula657,健身药酒,JIAN SHEN YAO JIU,酒剂,传统剂型,15,1,0,0,SoFDA
+Formula658,健身长春膏,JIAN SHEN CHANG CHUN GAO,膏剂,传统剂型,15,1,0,0,SoFDA
+Formula659,健肾地黄丸,JIAN SHEN DI HUANG WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula66,缩泉丸,SUO QUAN WAN,丸剂,传统剂型,3,3,0,0,SoFDA
+Formula660,健肾壮腰丸,JIAN SHEN ZHUANG YAO WAN,丸剂,传统剂型,7,1,0,0,SoFDA
+Formula661,健胃止痛片,JIAN WEI ZHI TONG PIAN,片剂,现代剂型,4,1,0,0,SoFDA
+Formula662,健阳片,JIAN YANG PIAN,片剂,现代剂型,4,1,0,0,SoFDA
+Formula663,姜冲剂,JIANG CHONG JI,颗粒剂,现代剂型,1,1,0,0,SoFDA
+Formula664,降砜丸,JIANG FENG WAN,丸剂,传统剂型,5,1,0,0,SoFDA
+Formula665,降糖甲片,JIANG TANG JIA PIAN,片剂,现代剂型,5,1,0,0,SoFDA
+Formula666,降糖胶囊,JIANG TANG JIAO NANG,胶囊剂,现代剂型,6,1,0,0,SoFDA
+Formula667,降糖宁胶囊,JIANG TANG NING JIAO NANG,胶囊剂,现代剂型,13,1,0,0,SoFDA
+Formula668,降糖舒胶囊,JIANG TANG SHU JIAO NANG,胶囊剂,现代剂型,22,1,0,0,SoFDA
+Formula669,降压避风片,JIANG YA BI FENG PIAN,片剂,现代剂型,5,2,0,0,SoFDA
+Formula67,调胃承气汤,TIAO WEI CHENG QI TANG,汤剂,传统剂型,3,2,0,0,SoFDA
+Formula670,降压袋泡茶,JIANG YA DAI PAO CHA,茶剂,传统剂型,6,1,0,0,SoFDA
+Formula671,降压片,JIANG YA PIAN,片剂,现代剂型,7,1,0,0,SoFDA
+Formula672,降压平片,JIANG YA PING PIAN,片剂,现代剂型,11,1,0,0,SoFDA
+Formula673,降压丸,JIANG YA WAN,丸剂,传统剂型,6,1,0,0,SoFDA
+Formula674,接骨续筋片,JIE GU XU JIN PIAN,片剂,现代剂型,3,1,0,0,SoFDA
+Formula675,结石通茶,JIE SHI TONG CHA,茶剂,传统剂型,8,1,0,0,SoFDA
+Formula676,结石通片,JIE SHI TONG PIAN,片剂,现代剂型,8,1,0,0,SoFDA
+Formula677,金佛止痛丸,JIN FO ZHI TONG WAN,丸剂,传统剂型,7,2,0,0,SoFDA
+Formula678,金刚片,JIN GANG PIAN,片剂,现代剂型,7,1,0,0,SoFDA
+Formula679,金蚧片,JIN JIE PIAN,片剂,现代剂型,5,2,0,0,SoFDA
+Formula68,柴胡清肝汤,CHAI HU QING GAN TANG,汤剂,传统剂型,12,1,0,0,SoFDA
+Formula680,金匮肾气丸,JIN KUI SHEN QI WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula681,金钱草片,JIN QIAN CAO PIAN,片剂,现代剂型,1,1,0,0,SoFDA
+Formula682,金砂五淋丸,JIN SHA WU LIN WAN,丸剂,传统剂型,13,1,0,0,SoFDA
+Formula683,颈复康颗粒,JING FU KANG KE LI,颗粒剂,现代剂型,21,1,0,0,SoFDA
+Formula684,净石灵胶囊,JING SHI LING JIAO NANG,胶囊剂,现代剂型,17,1,0,0,SoFDA
+Formula685,九气心痛丸,JIU QI XIN TONG WAN,丸剂,传统剂型,7,1,0,0,SoFDA
+Formula686,九制香附丸,JIU ZHI XIANG FU WAN,丸剂,传统剂型,1,1,0,0,SoFDA
+Formula687,久强脑立清,JIU QIANG NAO LI QING,unknown,未标注,10,2,0,0,SoFDA
+Formula688,菊明降压片,JU MING JIANG YA PIAN,片剂,现代剂型,2,1,0,0,SoFDA
+Formula689,菊明降压丸,JU MING JIANG YA WAN,丸剂,传统剂型,2,1,0,0,SoFDA
+Formula69,柴胡清肝饮子,CHAI HU QING GAN YIN ZI,unknown,未标注,8,1,0,0,SoFDA
+Formula690,橘核疝气丸,JU HE SHAN QI WAN,丸剂,传统剂型,13,1,0,0,SoFDA
+Formula691,橘红化痰丸,JU HONG HUA TAN WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula692,开郁老蔻丸,KAI YU LAO KOU WAN,丸剂,传统剂型,24,2,0,0,SoFDA
+Formula693,康尔心胶囊,KANG ER XIN JIAO NANG,胶囊剂,现代剂型,7,3,0,0,SoFDA
+Formula694,康复春口服液,KANG FU CHUN KOU FU YE,口服液,现代剂型,4,2,0,0,SoFDA
+Formula695,康寿丸,KANG SHOU WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula696,抗饥消渴片,KANG JI XIAO KE PIAN,片剂,现代剂型,9,1,0,0,SoFDA
+Formula697,抗痨丸,KANG LAO WAN,丸剂,传统剂型,6,1,0,0,SoFDA
+Formula698,抗衰复春片,KANG SHUAI FU CHUN PIAN,片剂,现代剂型,20,1,0,0,SoFDA
+Formula699,咳灵胶囊,KE LING JIAO NANG,胶囊剂,现代剂型,12,1,0,0,SoFDA
+Formula70,五味消毒饮,WU WEI XIAO DU YIN,unknown,未标注,5,2,0,0,SoFDA
+Formula700,宽胸舒气化滞丸,KUAN XIONG SHU QI HUA ZHI WAN,丸剂,传统剂型,5,1,0,0,SoFDA
+Formula701,溃疡片,KUI YANG PIAN,片剂,现代剂型,6,1,0,0,SoFDA
+Formula702,坤宝丸,KUN BAO WAN,丸剂,传统剂型,23,1,0,0,SoFDA
+Formula703,坤灵丸,KUN LING WAN,丸剂,传统剂型,17,2,0,0,SoFDA
+Formula704,坤顺丸,KUN SHUN WAN,丸剂,传统剂型,21,1,0,0,SoFDA
+Formula705,老蔻丸,LAO KOU WAN,丸剂,传统剂型,24,1,0,0,SoFDA
+Formula706,党参理中丸,DANG SHEN LI ZHONG WAN,丸剂,传统剂型,4,1,0,0,SoFDA
+Formula707,利胆石颗粒,LI DAN SHI KE LI,颗粒剂,现代剂型,15,1,0,0,SoFDA
+Formula708,利肺片,LI FEI PIAN,片剂,现代剂型,9,1,0,0,SoFDA
+Formula709,利心丸,LI XIN WAN,丸剂,传统剂型,8,2,0,0,SoFDA
+Formula71,五汁饮,WU ZHI YIN,unknown,未标注,5,2,0,0,SoFDA
+Formula710,两仪膏,LIANG YI GAO,膏剂,传统剂型,2,1,0,0,SoFDA
+Formula711,疗肺宁片,LIAO FEI NING PIAN,片剂,现代剂型,4,1,0,0,SoFDA
+Formula712,灵宝如意丸,LING BAO RU YI WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula713,灵芝北芪片,LING ZHI BEI QI PIAN,片剂,现代剂型,2,1,0,0,SoFDA
+Formula714,灵芝桂圆酒,LING ZHI GUI YUAN JIU,酒剂,传统剂型,13,1,0,0,SoFDA
+Formula715,灵芝胶囊,LING ZHI JIAO NANG,胶囊剂,现代剂型,1,1,0,0,SoFDA
+Formula716,灵芝片,LING ZHI PIAN,片剂,现代剂型,1,1,0,0,SoFDA
+Formula717,灵芝糖浆,LING ZHI TANG JIANG,糖浆剂,现代剂型,1,1,0,0,SoFDA
+Formula718,灵芝益寿胶囊,LING ZHI YI SHOU JIAO NANG,胶囊剂,现代剂型,9,1,0,0,SoFDA
+Formula719,六味地黄胶囊,LIU WEI DI HUANG JIAO NANG,胶囊剂,现代剂型,6,1,0,0,SoFDA
+Formula72,犀角地黄汤,XI JIAO DI HUANG TANG,汤剂,传统剂型,4,2,0,0,SoFDA
+Formula720,六味地黄丸,LIU WEI DI HUANG WAN,丸剂,传统剂型,6,1,0,0,SoFDA
+Formula721,龙蛾酒,LONG E JIU,酒剂,传统剂型,6,1,0,0,SoFDA
+Formula722,龙凤宝胶囊,LONG FENG BAO JIAO NANG,胶囊剂,现代剂型,9,1,0,0,SoFDA
+Formula723,龙苓春药酒,LONG LING CHUN YAO JIU,酒剂,传统剂型,15,2,0,0,SoFDA
+Formula724,龙燕补肾酒,LONG YAN BU SHEN JIU,酒剂,传统剂型,5,1,0,0,SoFDA
+Formula725,鹿鞭补酒,LU BIAN BU JIU,酒剂,传统剂型,18,1,0,0,SoFDA
+Formula726,鹿茸参鞭酒,LU RONG SHEN BIAN JIU,酒剂,传统剂型,19,3,0,0,SoFDA
+Formula727,鹿胎膏,LU TAI GAO,膏剂,传统剂型,24,2,0,0,SoFDA
+Formula728,鹿胎胶囊,LU TAI JIAO NANG,胶囊剂,现代剂型,24,2,0,0,SoFDA
+Formula729,鹿尾鞭酒,LU WEI BIAN JIU,酒剂,传统剂型,13,1,0,0,SoFDA
+Formula73,小承气汤,XIAO CHENG QI TANG,汤剂,传统剂型,3,2,0,0,SoFDA
+Formula730,鹿尾补肾丸,LU WEI BU SHEN WAN,丸剂,传统剂型,24,1,0,0,SoFDA
+Formula731,罗布麻降压片,LUO BU MA JIANG YA PIAN,片剂,现代剂型,8,1,0,0,SoFDA
+Formula732,罗布麻叶冲剂,LUO BU MA YE CHONG JI,颗粒剂,现代剂型,1,2,0,0,SoFDA
+Formula733,罗黄降压片,LUO HUANG JIANG YA PIAN,片剂,现代剂型,14,1,0,0,SoFDA
+Formula734,驴胶补血颗粒,LV JIAO BU XUE KE LI,颗粒剂,现代剂型,6,1,0,0,SoFDA
+Formula735,麦味地黄口服液,MAI WEI DI HUANG KOU FU YE,口服液,现代剂型,8,1,0,0,SoFDA
+Formula736,麦味地黄片,MAI WEI DI HUANG PIAN,片剂,现代剂型,8,1,0,0,SoFDA
+Formula737,麦味地黄丸,MAI WEI DI HUANG WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula738,脉君安片,MAI JUN AN PIAN,片剂,现代剂型,3,1,0,0,SoFDA
+Formula739,脉络宁注射液,MAI LUO NING ZHU SHE YE,注射剂,现代剂型,4,1,0,0,SoFDA
+Formula74,小青龙汤,XIAO QING LONG TANG,汤剂,传统剂型,8,2,0,0,SoFDA
+Formula740,蛮龙液,MAN LONG YE,unknown,未标注,6,1,0,0,SoFDA
+Formula741,慢惊丸,MAN JING WAN,丸剂,传统剂型,9,1,0,0,SoFDA
+Formula742,慢肾宝合剂,MAN SHEN BAO HE JI,合剂,现代剂型,5,1,0,0,SoFDA
+Formula743,毛鸡补血酒,MAO JI BU XUE JIU,酒剂,传统剂型,25,2,0,0,SoFDA
+Formula744,媚灵丸,MEI LING WAN,丸剂,传统剂型,5,1,0,0,SoFDA
+Formula745,男宝胶囊,NAN BAO JIAO NANG,胶囊剂,现代剂型,31,1,0,0,SoFDA
+Formula746,脑力静糖浆,NAO LI JING TANG JIANG,糖浆剂,现代剂型,7,1,0,0,SoFDA
+Formula747,脑立清胶囊,NAO LI QING JIAO NANG,胶囊剂,现代剂型,10,1,0,0,SoFDA
+Formula748,脑立清片,NAO LI QING PIAN,片剂,现代剂型,10,1,0,0,SoFDA
+Formula749,脑立清丸,NAO LI QING WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula75,血府逐瘀汤,XUE FU ZHU YU TANG,汤剂,传统剂型,11,2,0,0,SoFDA
+Formula750,内补养荣丸,NEI BU YANG RONG WAN,丸剂,传统剂型,15,1,0,0,SoFDA
+Formula751,尿毒灵灌肠液,NIAO DU LING GUAN CHANG YE,unknown,未标注,15,1,0,0,SoFDA
+Formula752,尿感宁冲剂,NIAO GAN NING CHONG JI,颗粒剂,现代剂型,5,1,0,0,SoFDA
+Formula753,宁坤养血丸,NING KUN YANG XUE WAN,丸剂,传统剂型,15,2,0,0,SoFDA
+Formula754,牛黄清热胶囊,NIU HUANG QING RE JIAO NANG,胶囊剂,现代剂型,11,1,0,0,SoFDA
+Formula755,牛黄清胃丸,NIU HUANG QING WEI WAN,丸剂,传统剂型,17,2,0,0,SoFDA
+Formula756,浓缩当归丸,NONG SUO DANG GUI WAN,丸剂,传统剂型,1,1,0,0,SoFDA
+Formula757,浓缩养荣丸,NONG SUO YANG RONG WAN,丸剂,传统剂型,14,1,0,0,SoFDA
+Formula758,暖宫孕子丸,NUAN GONG YUN ZI WAN,丸剂,传统剂型,10,2,0,0,SoFDA
+Formula759,暖胃舒乐片,NUAN WEI SHU LE PIAN,片剂,现代剂型,12,2,0,0,SoFDA
+Formula76,阳和解凝膏,YANG HE JIE NING GAO,膏剂,传统剂型,30,2,0,0,SoFDA
+Formula760,女宝胶囊,NV BAO JIAO NANG,胶囊剂,现代剂型,45,1,0,0,SoFDA
+Formula761,女金片,NV JIN PIAN,片剂,现代剂型,23,1,0,0,SoFDA
+Formula762,女金糖浆,NV JIN TANG JIANG,糖浆剂,现代剂型,23,1,0,0,SoFDA
+Formula763,女科十珍丸,NV KE SHI ZHEN WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula764,女胜金丹,NV SHENG JIN DAN,丹剂,传统剂型,25,1,0,0,SoFDA
+Formula765,排石颗粒,PAI SHI KE LI,颗粒剂,现代剂型,10,1,0,0,SoFDA
+Formula766,培坤丸,PEI KUN WAN,丸剂,传统剂型,21,1,0,0,SoFDA
+Formula767,脾肾双补丸,PI SHEN SHUANG BU WAN,丸剂,传统剂型,23,2,0,0,SoFDA
+Formula768,脾胃舒丸,PI WEI SHU WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula769,屏风生脉胶囊,PING FENG SHENG MAI JIAO NANG,胶囊剂,现代剂型,7,1,0,0,SoFDA
+Formula77,薏苡竹叶散,YI YI ZHU YE SAN,散剂,传统剂型,7,2,0,0,SoFDA
+Formula770,朴沉化郁丸,PO CHEN HUA YU WAN,丸剂,传统剂型,18,1,0,0,SoFDA
+Formula771,七鞭回春乐胶囊,QI BIAN HUI CHUN LE JIAO NANG,胶囊剂,现代剂型,11,1,0,0,SoFDA
+Formula772,七味都气丸,QI WEI DU QI WAN,丸剂,传统剂型,7,2,0,0,SoFDA
+Formula773,芪枣冲剂,QI ZAO CHONG JI,颗粒剂,现代剂型,4,1,0,0,SoFDA
+Formula774,气血双补丸,QI XUE SHUANG BU WAN,丸剂,传统剂型,11,1,0,0,SoFDA
+Formula775,气滞胃痛颗粒,QI ZHI WEI TONG KE LI,颗粒剂,现代剂型,6,2,0,0,SoFDA
+Formula776,气滞胃痛片,QI ZHI WEI TONG PIAN,片剂,现代剂型,6,2,0,0,SoFDA
+Formula777,千金保孕丸,QIAN JIN BAO YUN WAN,丸剂,传统剂型,18,1,0,0,SoFDA
+Formula778,强肝丸,QIANG GAN WAN,丸剂,传统剂型,16,2,0,0,SoFDA
+Formula779,强力定眩片,QIANG LI DING XUAN PIAN,片剂,现代剂型,5,1,0,0,SoFDA
+Formula78,镇肝息风汤,ZHEN GAN XI FENG TANG,汤剂,传统剂型,12,1,0,0,SoFDA
+Formula780,强力蜂乳浆胶丸,QIANG LI FENG RU JIANG JIAO WAN,丸剂,传统剂型,5,1,0,0,SoFDA
+Formula781,强力宁片,QIANG LI NING PIAN,片剂,现代剂型,2,1,0,0,SoFDA
+Formula782,强龙益肾胶囊,QIANG LONG YI SHEN JIAO NANG,胶囊剂,现代剂型,9,1,0,0,SoFDA
+Formula783,强身酒,QIANG SHEN JIU,酒剂,传统剂型,23,1,0,0,SoFDA
+Formula784,强身口服液,QIANG SHEN KOU FU YE,口服液,现代剂型,4,1,0,0,SoFDA
+Formula785,强肾片,QIANG SHEN PIAN,片剂,现代剂型,14,1,0,0,SoFDA
+Formula786,强心丸,QIANG XIN WAN,丸剂,传统剂型,44,1,0,0,SoFDA
+Formula787,噙化上清丸,QIN HUA SHANG QING WAN,丸剂,传统剂型,4,1,0,0,SoFDA
+Formula788,清淋冲剂,QING LIN CHONG JI,颗粒剂,现代剂型,8,1,0,0,SoFDA
+Formula789,清脑安神丸,QING NAO AN SHEN WAN,丸剂,传统剂型,19,1,0,0,SoFDA
+Formula79,栀子豉汤,ZHI ZI CHI TANG,汤剂,传统剂型,2,2,0,0,SoFDA
+Formula790,清热明目茶,QING RE MING MU CHA,茶剂,传统剂型,3,1,0,0,SoFDA
+Formula791,清身饮冲剂,QING SHEN YIN CHONG JI,颗粒剂,现代剂型,8,1,0,0,SoFDA
+Formula792,清心莲子饮,QING XIN LIAN ZI YIN,unknown,未标注,10,1,0,0,SoFDA
+Formula793,清眩治瘫丸,QING XUAN ZHI TAN WAN,丸剂,传统剂型,39,2,0,0,SoFDA
+Formula794,驱风苏合丸,QU FENG SU HE WAN,丸剂,传统剂型,28,1,0,0,SoFDA
+Formula795,全杜仲胶囊,QUAN DU ZHONG JIAO NANG,胶囊剂,现代剂型,1,1,0,0,SoFDA
+Formula796,全鹿大补丸,QUAN LU DA BU WAN,丸剂,传统剂型,39,1,0,0,SoFDA
+Formula797,全鹿丸,QUAN LU WAN,丸剂,传统剂型,32,2,0,0,SoFDA
+Formula798,人参保肺丸,REN SHEN BAO FEI WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula799,人参北芪片,REN SHEN BEI QI PIAN,片剂,现代剂型,2,2,0,0,SoFDA
+Formula80,枳实导滞汤,ZHI SHI DAO ZHI TANG,汤剂,传统剂型,11,2,0,0,SoFDA
+Formula800,人参补膏,REN SHEN BU GAO,膏剂,传统剂型,8,2,0,0,SoFDA
+Formula801,人参补气胶囊,REN SHEN BU QI JIAO NANG,胶囊剂,现代剂型,2,1,0,0,SoFDA
+Formula802,人参补丸,REN SHEN BU WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula803,人参当归颗粒,REN SHEN DANG GUI KE LI,颗粒剂,现代剂型,2,1,0,0,SoFDA
+Formula804,人参固本丸,REN SHEN GU BEN WAN,丸剂,传统剂型,10,3,0,0,SoFDA
+Formula805,人参归脾丸,REN SHEN GUI PI WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula806,人参健脾片,REN SHEN JIAN PI PIAN,片剂,现代剂型,17,1,0,0,SoFDA
+Formula807,人参鹿茸丸,REN SHEN LU RONG WAN,丸剂,传统剂型,15,1,0,0,SoFDA
+Formula808,人参女金丸,REN SHEN NV JIN WAN,丸剂,传统剂型,16,1,0,0,SoFDA
+Formula809,人参首乌胶囊,REN SHEN SHOU WU JIAO NANG,胶囊剂,现代剂型,2,1,0,0,SoFDA
+Formula81,艾附暖宫丸,AI FU NUAN GONG WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula810,人参首乌精,REN SHEN SHOU WU JING,unknown,未标注,2,1,0,0,SoFDA
+Formula811,人参五味子冲剂,REN SHEN WU WEI ZI CHONG JI,颗粒剂,现代剂型,2,1,0,0,SoFDA
+Formula812,人参养荣膏,REN SHEN YANG RONG GAO,膏剂,传统剂型,14,1,0,0,SoFDA
+Formula813,人参药酒,REN SHEN YAO JIU,酒剂,传统剂型,14,1,0,0,SoFDA
+Formula814,人参益母丸,REN SHEN YI MU WAN,丸剂,传统剂型,9,1,0,0,SoFDA
+Formula815,茸坤丸,RONG KUN WAN,丸剂,传统剂型,22,1,0,0,SoFDA
+Formula816,肉蔻四神丸,ROU KOU SI SHEN WAN,丸剂,传统剂型,9,1,0,0,SoFDA
+Formula817,如意定喘片,RU YI DING CHUAN PIAN,片剂,现代剂型,21,1,0,0,SoFDA
+Formula818,如意定喘丸,RU YI DING CHUAN WAN,丸剂,传统剂型,21,1,0,0,SoFDA
+Formula819,乳鹿膏,RU LU GAO,膏剂,传统剂型,11,1,0,0,SoFDA
+Formula82,安胎和气散,AN TAI HE QI SAN,散剂,传统剂型,8,1,0,0,SoFDA
+Formula820,润肺化痰丸,RUN FEI HUA TAN WAN,丸剂,传统剂型,14,1,0,0,SoFDA
+Formula821,润肺止嗽丸,RUN FEI ZHI SOU WAN,丸剂,传统剂型,21,1,0,0,SoFDA
+Formula822,三鞭参茸固本丸,SAN BIAN SHEN RONG GU BEN WAN,丸剂,传统剂型,13,1,0,0,SoFDA
+Formula823,三鞭酒,SAN BIAN JIU,酒剂,传统剂型,8,1,0,0,SoFDA
+Formula824,三参降脂液,SAN SHEN JIANG ZHI YE,unknown,未标注,8,1,0,0,SoFDA
+Formula825,三层茴香丸,SAN CENG HUI XIANG WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula826,三金颗粒,SAN JIN KE LI,颗粒剂,现代剂型,5,1,0,0,SoFDA
+Formula827,三金片,SAN JIN PIAN,片剂,现代剂型,5,1,0,0,SoFDA
+Formula828,三肾丸,SAN SHEN WAN,丸剂,传统剂型,39,1,0,0,SoFDA
+Formula829,砂锅丸,SHA GUO WAN,丸剂,传统剂型,9,1,0,0,SoFDA
+Formula83,安胃汤,AN WEI TANG,汤剂,传统剂型,8,1,0,0,SoFDA
+Formula830,山东阿胶膏,SHAN DONG E JIAO GAO,膏剂,传统剂型,7,1,0,0,SoFDA
+Formula831,山鸡大补酒,SHAN JI DA BU JIU,酒剂,传统剂型,16,1,0,0,SoFDA
+Formula832,山楂降压丸,SHAN ZHA JIANG YA WAN,丸剂,传统剂型,6,1,0,0,SoFDA
+Formula833,疝气丸,SHAN QI WAN,丸剂,传统剂型,5,1,0,0,SoFDA
+Formula834,绍兴大补酒,SHAO XING DA BU JIU,酒剂,传统剂型,12,1,0,0,SoFDA
+Formula835,蛇胆陈皮片,SHE DAN CHEN PI PIAN,片剂,现代剂型,2,1,0,0,SoFDA
+Formula836,深海龙胶囊,SHEN HAI LONG JIAO NANG,胶囊剂,现代剂型,26,1,0,0,SoFDA
+Formula837,深海龙丸,SHEN HAI LONG WAN,丸剂,传统剂型,26,1,0,0,SoFDA
+Formula838,神香苏合丸,SHEN XIANG SU HE WAN,丸剂,传统剂型,11,2,0,0,SoFDA
+Formula839,肾宝合剂,SHEN BAO HE JI,合剂,现代剂型,22,3,0,0,SoFDA
+Formula84,八味顺气散,BA WEI SHUN QI SAN,散剂,传统剂型,8,1,0,0,SoFDA
+Formula840,肾宝糖浆,SHEN BAO TANG JIANG,糖浆剂,现代剂型,22,1,0,0,SoFDA
+Formula841,肾复康胶囊,SHEN FU KANG JIAO NANG,胶囊剂,现代剂型,5,1,0,0,SoFDA
+Formula842,肾康宁片,SHEN KANG NING PIAN,片剂,现代剂型,8,1,0,0,SoFDA
+Formula843,肾舒冲剂,SHEN SHU CHONG JI,颗粒剂,现代剂型,10,1,0,0,SoFDA
+Formula844,肾炎平颗粒,SHEN YAN PING KE LI,颗粒剂,现代剂型,13,2,0,0,SoFDA
+Formula845,升气养元糖浆,SHENG QI YANG YUAN TANG JIANG,糖浆剂,现代剂型,3,1,0,0,SoFDA
+Formula846,升血膏,SHENG XUE GAO,膏剂,传统剂型,12,1,0,0,SoFDA
+Formula847,升血灵颗粒,SHENG XUE LING KE LI,颗粒剂,现代剂型,5,1,0,0,SoFDA
+Formula848,升血调无汤,SHENG XUE TIAO WU TANG,汤剂,传统剂型,8,2,0,0,SoFDA
+Formula849,生发片,SHENG FA PIAN,片剂,现代剂型,12,1,0,0,SoFDA
+Formula85,八珍汤,BA ZHEN TANG,汤剂,传统剂型,8,1,0,0,SoFDA
+Formula850,生化丸,SHENG HUA WAN,丸剂,传统剂型,5,1,0,0,SoFDA
+Formula851,生力胶囊,SHENG LI JIAO NANG,胶囊剂,现代剂型,10,1,0,0,SoFDA
+Formula852,生力雄丸,SHENG LI XIONG WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula853,生脉袋泡茶,SHENG MAI DAI PAO CHA,茶剂,传统剂型,3,1,0,0,SoFDA
+Formula854,生脉胶囊,SHENG MAI JIAO NANG,胶囊剂,现代剂型,3,1,0,0,SoFDA
+Formula855,生脉颗粒,SHENG MAI KE LI,颗粒剂,现代剂型,3,1,0,0,SoFDA
+Formula856,生脉注射液,SHENG MAI ZHU SHE YE,注射剂,现代剂型,3,1,0,1,SoFDA
+Formula857,生乳片,SHENG RU PIAN,片剂,现代剂型,12,1,0,0,SoFDA
+Formula858,生乳汁,SHENG RU ZHI,unknown,未标注,8,1,0,0,SoFDA
+Formula859,十二温经丸,SHI ER WEN JING WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula86,八正散,BA ZHENG SAN,散剂,传统剂型,8,1,0,0,SoFDA
+Formula860,十二乌鸡白凤丸,SHI ER WU JI BAI FENG WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula861,十全大补膏,SHI QUAN DA BU GAO,膏剂,传统剂型,10,1,0,0,SoFDA
+Formula862,十全大补酒,SHI QUAN DA BU JIU,酒剂,传统剂型,10,1,0,0,SoFDA
+Formula863,十全大补片,SHI QUAN DA BU PIAN,片剂,现代剂型,10,1,0,0,SoFDA
+Formula864,十全大补糖浆,SHI QUAN DA BU TANG JIANG,糖浆剂,现代剂型,10,1,0,0,SoFDA
+Formula865,十全大补丸,SHI QUAN DA BU WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula866,十香定痛丸,SHI XIANG DING TONG WAN,丸剂,传统剂型,37,1,0,0,SoFDA
+Formula867,十香暖脐膏,SHI XIANG NUAN QI GAO,膏剂,传统剂型,12,1,0,0,SoFDA
+Formula868,十珍香附丸,SHI ZHEN XIANG FU WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula869,石淋通冲剂,SHI LIN TONG CHONG JI,颗粒剂,现代剂型,1,1,0,0,SoFDA
+Formula87,白虎加苍术汤,BAI HU JIA CANG ZHU TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula870,首乌补肾酒,SHOU WU BU SHEN JIU,酒剂,传统剂型,9,1,0,0,SoFDA
+Formula871,寿星补汁,SHOU XING BU ZHI,unknown,未标注,13,1,0,0,SoFDA
+Formula872,舒肝健胃丸,SHU GAN JIAN WEI WAN,丸剂,传统剂型,15,1,0,0,SoFDA
+Formula873,舒肝调气丸,SHU GAN TIAO QI WAN,丸剂,传统剂型,21,1,0,0,SoFDA
+Formula874,舒肝丸,SHU GAN WAN,丸剂,传统剂型,13,2,0,0,SoFDA
+Formula875,舒冠片,SHU GUAN PIAN,片剂,现代剂型,7,2,0,0,SoFDA
+Formula876,熟三七片,SHU SAN QI PIAN,片剂,现代剂型,1,1,0,0,SoFDA
+Formula877,薯蓣丸,SHU YU WAN,丸剂,传统剂型,21,1,0,0,SoFDA
+Formula878,双香排石颗粒,SHUANG XIANG PAI SHI KE LI,颗粒剂,现代剂型,13,1,0,0,SoFDA
+Formula879,四方胃胶囊,SI FANG WEI JIAO NANG,胶囊剂,现代剂型,9,1,0,0,SoFDA
+Formula88,白通加猪胆汁汤,BAI TONG JIA ZHU DAN ZHI TANG,汤剂,传统剂型,5,1,0,0,SoFDA
+Formula880,四神片,SI SHEN PIAN,片剂,现代剂型,6,1,0,0,SoFDA
+Formula881,四物合剂,SI WU HE JI,合剂,现代剂型,4,1,0,0,SoFDA
+Formula882,四物益母丸,SI WU YI MU WAN,丸剂,传统剂型,5,1,0,0,SoFDA
+Formula883,嗣育保胎丸,SI YU BAO TAI WAN,丸剂,传统剂型,19,1,0,0,SoFDA
+Formula884,苏合丸,SU HE WAN,丸剂,传统剂型,13,1,0,0,SoFDA
+Formula885,苏子降气丸,SU ZI JIANG QI WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula886,锁阳补肾胶囊,SUO YANG BU SHEN JIAO NANG,胶囊剂,现代剂型,35,1,0,0,SoFDA
+Formula887,糖尿乐胶囊,TANG NIAO LE JIAO NANG,胶囊剂,现代剂型,13,1,0,0,SoFDA
+Formula888,糖尿灵片,TANG NIAO LING PIAN,片剂,现代剂型,8,1,0,0,SoFDA
+Formula889,天麻钩藤颗粒,TIAN MA GOU TENG KE LI,颗粒剂,现代剂型,11,1,0,0,SoFDA
+Formula89,白通汤,BAI TONG TANG,汤剂,传统剂型,3,1,0,0,SoFDA
+Formula890,天麻头痛片,TIAN MA TOU TONG PIAN,片剂,现代剂型,6,1,0,0,SoFDA
+Formula891,天麻眩晕宁合剂,TIAN MA XUAN YUN NING HE JI,合剂,现代剂型,12,1,0,0,SoFDA
+Formula892,天王补心丸,TIAN WANG BU XIN WAN,丸剂,传统剂型,15,1,0,0,SoFDA
+Formula893,天王补心液,TIAN WANG BU XIN YE,unknown,未标注,15,1,0,0,SoFDA
+Formula894,天紫红女金胶囊,TIAN ZI HONG NV JIN JIAO NANG,胶囊剂,现代剂型,36,2,0,0,SoFDA
+Formula895,添精补肾膏,TIAN JING BU SHEN GAO,膏剂,传统剂型,16,1,0,0,SoFDA
+Formula896,三七补血丸,SAN QI BU XUE WAN,丸剂,传统剂型,10,1,0,0,SoFDA
+Formula897,田七颗粒,TIAN QI KE LI,颗粒剂,现代剂型,1,1,0,0,SoFDA
+Formula898,调经促孕丸,TIAO JING CU YUN WAN,丸剂,传统剂型,18,1,0,0,SoFDA
+Formula899,调经养血丸,TIAO JING YANG XUE WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula90,百合固金汤,BAI HE GU JIN TANG,汤剂,传统剂型,10,1,0,0,SoFDA
+Formula900,调经止带丸,TIAO JING ZHI DAI WAN,丸剂,传统剂型,11,1,0,0,SoFDA
+Formula901,调经止痛片,TIAO JING ZHI TONG PIAN,片剂,现代剂型,7,1,0,0,SoFDA
+Formula902,调胃丹,TIAO WEI DAN,丹剂,传统剂型,12,1,0,0,SoFDA
+Formula903,调胃舒肝丸,TIAO WEI SHU GAN WAN,丸剂,传统剂型,13,1,0,0,SoFDA
+Formula904,通络生乳糖浆,TONG LUO SHENG RU TANG JIANG,糖浆剂,现代剂型,6,1,0,0,SoFDA
+Formula905,通乳颗粒,TONG RU KE LI,颗粒剂,现代剂型,15,1,0,0,SoFDA
+Formula906,同仁安神丸,TONG REN AN SHEN WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula907,朱砂安神丸,ZHU SHA AN SHEN WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula908,同仁牛黄清心丸,TONG REN NIU HUANG QING XIN WAN,丸剂,传统剂型,27,1,0,0,SoFDA
+Formula909,同仁乌鸡白凤丸,TONG REN WU JI BAI FENG WAN,丸剂,传统剂型,19,1,0,0,SoFDA
+Formula91,半夏散及汤,BAN XIA SAN JI TANG,汤剂,传统剂型,3,2,0,0,SoFDA
+Formula910,外搽白灵酊,WAI CHA BAI LING DING,unknown,未标注,8,1,0,0,SoFDA
+Formula911,王氏保赤丸,WANG SHI BAO CHI WAN,丸剂,传统剂型,4,1,0,0,SoFDA
+Formula912,微达康膏,WEI DA KANG GAO,膏剂,传统剂型,7,1,0,0,SoFDA
+Formula913,微达康颗粒,WEI DA KANG KE LI,颗粒剂,现代剂型,7,1,0,0,SoFDA
+Formula914,微达康口服液,WEI DA KANG KOU FU YE,口服液,现代剂型,7,1,0,0,SoFDA
+Formula915,维尔康胶囊,WEI ER KANG JIAO NANG,胶囊剂,现代剂型,8,1,0,0,SoFDA
+Formula916,维甜美降糖茶,WEI TIAN MEI JIANG TANG CHA,茶剂,传统剂型,14,1,0,0,SoFDA
+Formula917,维血康糖浆,WEI XUE KANG TANG JIANG,糖浆剂,现代剂型,9,2,0,0,SoFDA
+Formula918,维血宁,WEI XUE NING,unknown,未标注,8,1,0,0,SoFDA
+Formula919,卫生培元丸,WEI SHENG PEI YUAN WAN,丸剂,传统剂型,20,1,0,0,SoFDA
+Formula92,半夏泻心汤,BAN XIA XIE XIN TANG,汤剂,传统剂型,7,1,0,0,SoFDA
+Formula920,卫生丸,WEI SHENG WAN,丸剂,传统剂型,13,1,0,0,SoFDA
+Formula921,胃安胶囊,WEI AN JIAO NANG,胶囊剂,现代剂型,8,1,0,0,SoFDA
+Formula922,胃肠灵胶囊,WEI CHANG LING JIAO NANG,胶囊剂,现代剂型,10,1,0,0,SoFDA
+Formula923,胃痛丸,WEI TONG WAN,丸剂,传统剂型,18,2,0,0,SoFDA
+Formula924,胃炎康胶囊,WEI YAN KANG JIAO NANG,胶囊剂,现代剂型,6,1,0,0,SoFDA
+Formula925,胃疡灵颗粒,WEI YANG LING KE LI,颗粒剂,现代剂型,6,1,0,0,SoFDA
+Formula926,胃益胶囊,WEI YI JIAO NANG,胶囊剂,现代剂型,6,1,0,0,SoFDA
+Formula927,温经白带丸,WEN JING BAI DAI WAN,丸剂,传统剂型,14,1,0,0,SoFDA
+Formula928,温经丸,WEN JING WAN,丸剂,传统剂型,11,1,0,0,SoFDA
+Formula929,温经养血合剂,WEN JING YANG XUE HE JI,合剂,现代剂型,12,1,0,0,SoFDA
+Formula93,保安万灵丹,BAO AN WAN LING DAN,丹剂,传统剂型,8,1,0,0,SoFDA
+Formula930,温脾止泻丸,WEN PI ZHI XIE WAN,丸剂,传统剂型,13,1,0,0,SoFDA
+Formula931,温肾全鹿丸,WEN SHEN QUAN LU WAN,丸剂,传统剂型,58,2,0,0,SoFDA
+Formula932,温胃舒胶囊,WEN WEI SHU JIAO NANG,胶囊剂,现代剂型,12,1,0,0,SoFDA
+Formula933,温胃舒颗粒,WEN WEI SHU KE LI,颗粒剂,现代剂型,12,1,0,0,SoFDA
+Formula934,乌鸡桂圆补酒,WU JI GUI YUAN BU JIU,酒剂,传统剂型,6,1,0,0,SoFDA
+Formula935,乌鸡丸,WU JI WAN,丸剂,传统剂型,26,1,0,0,SoFDA
+Formula936,五加参归芪精,WU JIA SHEN GUI QI JING,unknown,未标注,3,1,0,0,SoFDA
+Formula937,五加参蛤蚧精,WU JIA SHEN GE JIE JING,unknown,未标注,4,2,0,0,SoFDA
+Formula938,五加参精,WU JIA SHEN JING,unknown,未标注,2,1,0,0,SoFDA
+Formula939,五淋化石丸,WU LIN HUA SHI WAN,丸剂,传统剂型,11,1,0,0,SoFDA
+Formula94,保阴煎,BAO YIN JIAN,unknown,未标注,8,1,0,0,SoFDA
+Formula940,五淋丸,WU LIN WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula941,五味子丸,WU WEI ZI WAN,丸剂,传统剂型,6,1,0,0,SoFDA
+Formula942,五香丸,WU XIANG WAN,丸剂,传统剂型,5,1,0,0,SoFDA
+Formula943,五芝地仙金髓膏,WU ZHI DI XIAN JIN SUI GAO,膏剂,传统剂型,11,1,0,0,SoFDA
+Formula944,西汉古酒,XI HAN GU JIU,酒剂,传统剂型,7,1,0,0,SoFDA
+Formula945,喜字阿胶,XI ZI E JIAO,unknown,未标注,10,2,0,0,SoFDA
+Formula946,仙鹤胶囊,XIAN HE JIAO NANG,胶囊剂,现代剂型,6,1,0,0,SoFDA
+Formula947,仙乐雄胶囊,XIAN LE XIONG JIAO NANG,胶囊剂,现代剂型,6,1,0,0,SoFDA
+Formula948,仙灵脾冲剂,XIAN LING PI CHONG JI,颗粒剂,现代剂型,1,1,0,0,SoFDA
+Formula949,仙灵脾酒,XIAN LING PI JIU,酒剂,传统剂型,1,1,0,0,SoFDA
+Formula95,保元汤,BAO YUAN TANG,汤剂,传统剂型,4,1,0,0,SoFDA
+Formula950,仙茸壮阳口服液,XIAN RONG ZHUANG YANG KOU FU YE,口服液,现代剂型,8,1,0,0,SoFDA
+Formula951,香砂理中丸,XIANG SHA LI ZHONG WAN,丸剂,传统剂型,6,1,0,0,SoFDA
+Formula952,香砂养胃颗粒,XIANG SHA YANG WEI KE LI,颗粒剂,现代剂型,12,1,0,0,SoFDA
+Formula953,香砂养胃丸,XIANG SHA YANG WEI WAN,丸剂,传统剂型,14,1,0,0,SoFDA
+Formula954,消渴降糖片,XIAO KE JIANG TANG PIAN,片剂,现代剂型,7,1,0,0,SoFDA
+Formula955,消渴灵片,XIAO KE LING PIAN,片剂,现代剂型,11,1,0,0,SoFDA
+Formula956,消渴平片,XIAO KE PING PIAN,片剂,现代剂型,12,1,0,0,SoFDA
+Formula957,消渴丸,XIAO KE WAN,丸剂,传统剂型,8,1,0,0,SoFDA
+Formula958,消疲灵颗粒,XIAO PI LING KE LI,颗粒剂,现代剂型,14,1,0,0,SoFDA
+Formula959,消石片,XIAO SHI PIAN,片剂,现代剂型,10,1,0,0,SoFDA
+Formula96,贝母瓜蒌散,BEI MU GUA LOU SAN,散剂,传统剂型,6,1,0,0,SoFDA
+Formula960,消痰益康,XIAO TAN YI KANG,unknown,未标注,4,1,0,0,SoFDA
+Formula961,消糖灵胶囊,XIAO TANG LING JIAO NANG,胶囊剂,现代剂型,12,1,0,0,SoFDA
+Formula962,消炎生肌膏,XIAO YAN SHENG JI GAO,膏剂,传统剂型,6,1,0,0,SoFDA
+Formula963,小儿健脾散,XIAO ER JIAN PI SAN,散剂,传统剂型,10,1,0,0,SoFDA
+Formula964,小儿健脾贴膏,XIAO ER JIAN PI TIE GAO,膏剂,传统剂型,6,1,0,0,SoFDA
+Formula965,小儿健脾止泻丸,XIAO ER JIAN PI ZHI XIE WAN,丸剂,传统剂型,9,1,0,0,SoFDA
+Formula966,小儿暖脐膏,XIAO ER NUAN QI GAO,膏剂,传统剂型,9,1,0,0,SoFDA
+Formula967,小儿生血糖浆,XIAO ER SHENG XUE TANG JIANG,糖浆剂,现代剂型,4,1,0,0,SoFDA
+Formula968,小儿消咳片,XIAO ER XIAO KE PIAN,片剂,现代剂型,7,1,0,0,SoFDA
+Formula969,小儿止嗽丸,XIAO ER ZHI SOU WAN,丸剂,传统剂型,15,1,0,0,SoFDA
+Formula97,补肝汤,BU GAN TANG,汤剂,传统剂型,10,1,0,0,SoFDA
+Formula970,小儿止泻安冲剂,XIAO ER ZHI XIE AN CHONG JI,颗粒剂,现代剂型,7,1,0,0,SoFDA
+Formula971,小儿止泻灵胶囊,XIAO ER ZHI XIE LING JIAO NANG,胶囊剂,现代剂型,10,1,0,0,SoFDA
+Formula972,泻肝安神丸,XIE GAN AN SHEN WAN,丸剂,传统剂型,17,1,0,0,SoFDA
+Formula973,心宝丸,XIN BAO WAN,丸剂,传统剂型,9,1,0,0,SoFDA
+Formula974,心脑舒口服液,XIN NAO SHU KOU FU YE,口服液,现代剂型,5,1,0,0,SoFDA
+Formula975,心脑舒通胶囊,XIN NAO SHU TONG JIAO NANG,胶囊剂,现代剂型,1,1,0,0,SoFDA
+Formula976,辛芩冲剂,XIN QIN CHONG JI,颗粒剂,现代剂型,10,1,0,0,SoFDA
+Formula977,新血宝胶囊,XIN XUE BAO JIAO NANG,胶囊剂,现代剂型,7,1,0,0,SoFDA
+Formula978,熊胆丸,XIONG DAN WAN,丸剂,传统剂型,17,1,0,0,SoFDA
+Formula979,虚寒胃痛胶囊,XU HAN WEI TONG JIAO NANG,胶囊剂,现代剂型,8,1,0,0,SoFDA
+Formula98,补阳还五汤,BU YANG HUAN WU TANG,汤剂,传统剂型,7,1,0,0,SoFDA
+Formula980,虚寒胃痛颗粒,XU HAN WEI TONG KE LI,颗粒剂,现代剂型,8,1,0,0,SoFDA
+Formula981,虚汗停颗粒,XU HAN TING KE LI,颗粒剂,现代剂型,5,1,0,0,SoFDA
+Formula982,雪哈大补素片,XUE HA DA BU SU PIAN,片剂,现代剂型,2,1,0,0,SoFDA
+Formula983,雪哈灵芝酒,XUE HA LING ZHI JIU,酒剂,传统剂型,3,1,0,0,SoFDA
+Formula984,血宝胶囊,XUE BAO JIAO NANG,胶囊剂,现代剂型,30,2,0,0,SoFDA
+Formula985,血府逐瘀胶囊,XUE FU ZHU YU JIAO NANG,胶囊剂,现代剂型,11,1,0,0,SoFDA
+Formula986,血复生片,XUE FU SHENG PIAN,片剂,现代剂型,16,1,0,0,SoFDA
+Formula987,血速升颗粒,XUE SU SHENG KE LI,颗粒剂,现代剂型,6,1,0,0,SoFDA
+Formula988,血压平片,XUE YA PING PIAN,片剂,现代剂型,12,1,0,0,SoFDA
+Formula989,血再生片,XUE ZAI SHENG PIAN,片剂,现代剂型,3,1,0,0,SoFDA
+Formula99,参附龙牡汤,SHEN FU LONG MU TANG,汤剂,传统剂型,6,1,0,0,SoFDA
+Formula990,延龄长春胶囊,YAN LING CHANG CHUN JIAO NANG,胶囊剂,现代剂型,17,1,0,0,SoFDA
+Formula991,羊羔补酒,YANG GAO BU JIU,酒剂,传统剂型,5,1,0,0,SoFDA
+Formula992,阳春胶囊,YANG CHUN JIAO NANG,胶囊剂,现代剂型,13,1,0,0,SoFDA
+Formula993,阳春口服液,YANG CHUN KOU FU YE,口服液,现代剂型,7,1,0,0,SoFDA
+Formula994,阳春玉液,YANG CHUN YU YE,unknown,未标注,11,1,0,0,SoFDA
+Formula995,养荣丸,YANG RONG WAN,丸剂,传统剂型,14,1,0,0,SoFDA
+Formula996,养胃舒胶囊,YANG WEI SHU JIAO NANG,胶囊剂,现代剂型,11,1,0,0,SoFDA
+Formula997,养胃舒颗粒,YANG WEI SHU KE LI,颗粒剂,现代剂型,11,1,0,0,SoFDA
+Formula998,养心宁神丸,YANG XIN NING SHEN WAN,丸剂,传统剂型,12,1,0,0,SoFDA
+Formula999,养血当归糖浆,YANG XUE DANG GUI TANG JIANG,糖浆剂,现代剂型,8,1,0,0,SoFDA
