@@ -22,15 +22,12 @@ wheels = [
 
 [[package]]
 name = "neo4j"
-version = "6.4.1"
+version = "4.4.13"
 source = { registry = "https://pypi.tuna.tsinghua.edu.cn/simple" }
 dependencies = [
     { name = "pytz" },
 ]
-sdist = { url = "https://pypi.tuna.tsinghua.edu.cn/packages/d1/d1/bc40a291c60b06738ce92d5f0259d348eee1f07ba10d569a881c848c8afe/neo4j-6.4.1.tar.gz", hash = "sha256:fac99b7cb9679b93ef97dc23f22a3f0e7c3feb2db223eddfd2521f27005cfeaf", size = 287897, upload-time = "2026-10-15T10:47:26.666Z" }
-wheels = [
-    { url = "https://pypi.tuna.tsinghua.edu.cn/packages/07/69/3036bdcacfba561c6ef4b00fe72529e0a1b6241a6b2de82572a0940a276b/neo4j-6.4.1-py3-none-any.whl", hash = "sha256:f56a281c74355522fc2642df8919bec450115431531b8f3f6fe1cc17acb57a27", size = 390684, upload-time = "2026-10-15T10:47:25.236Z" },
-]
+sdist = { url = "https://pypi.tuna.tsinghua.edu.cn/packages/c2/81/15c199172d18a965ba5720b07bfabb6f51a96ebabd6ebe7e993cff902b78/neo4j-4.4.13.tar.gz", hash = "sha256:d8c74f73c145d54bdb95d2c7f24961a44efedcf840c5f9fe1d1dcb36c669b7a2", size = 89278, upload-time = "2025-07-30T07:07:08.764Z" }
 
 [[package]]
 name = "packaging"
@@ -98,7 +95,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "neo4j", specifier = ">=6.4.1" }]
+requires-dist = [{ name = "neo4j", specifier = ">=4.4,<5" }]
 
 [package.metadata.requires-dev]
 dev = [{ name = "pytest", specifier = ">=9.2.0" }]
