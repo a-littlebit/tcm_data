@@ -1,0 +1,14 @@
+﻿guideline_id,western_disease,tcm_disease,syndrome_id,syndrome_guideline,mapping_layer,component_role,sofda_syndrome,sofda_syndrome_id,sofda_scope,in_99_subgraph,in_main_37,note,source_url
+GL-FD-2025,功能性消化不良,胃痞病/胃脘痛病,FD-S1,寒热错杂证,L2_composite,热,胃热证,Syndrome202,脾胃内科,1,1,按寒热两端拆分,https://www.wfcms.org/public/filespath/files/f91840910aa41d03eae8d32224b7dfb9.pdf
+GL-FD-2025,功能性消化不良,胃痞病/胃脘痛病,FD-S1,寒热错杂证,L2_composite,寒,脾胃阳虚证,Syndrome213,脾胃内科,1,1,按寒热两端拆分,https://www.wfcms.org/public/filespath/files/f91840910aa41d03eae8d32224b7dfb9.pdf
+GL-FD-2025,功能性消化不良,胃痞病/胃脘痛病,FD-S2,脾虚气滞证,L1_near,single,脾气虚证,Syndrome200,脾胃内科,1,1,气滞为兼症，主干取脾气虚,https://www.wfcms.org/public/filespath/files/f91840910aa41d03eae8d32224b7dfb9.pdf
+GL-FD-2025,功能性消化不良,胃痞病/胃脘痛病,FD-S3,肝胃不和证,L1_exact,single,肝胃不和证,Syndrome279,脾胃内科,1,1,,https://www.wfcms.org/public/filespath/files/f91840910aa41d03eae8d32224b7dfb9.pdf
+GL-FD-2025,功能性消化不良,胃痞病/胃脘痛病,FD-S4,脾胃湿热证,L1_exact,single,脾胃湿热证,Syndrome197,脾胃内科,1,1,,https://www.wfcms.org/public/filespath/files/f91840910aa41d03eae8d32224b7dfb9.pdf
+GL-FD-2025,功能性消化不良,胃痞病/胃脘痛病,FD-S5,脾胃虚寒（弱）证,L1_near,single,脾胃阳虚证,Syndrome213,脾胃内科,1,1,脾胃虚寒→脾胃阳虚（近义）,https://www.wfcms.org/public/filespath/files/f91840910aa41d03eae8d32224b7dfb9.pdf
+GL-CAG-2025,慢性萎缩性胃炎,胃痞病/胃脘痛病,CAG-S1,肝胃气滞证,L1_near,single,肝胃不和证,Syndrome279,脾胃内科,1,1,气滞为主，主干取肝胃不和,https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2025.03.04
+GL-CAG-2025,慢性萎缩性胃炎,胃痞病/胃脘痛病,CAG-S2,肝胃郁热证,L2_composite,热,胃热证,Syndrome202,脾胃内科,1,1,按热+肝胃拆分,https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2025.03.04
+GL-CAG-2025,慢性萎缩性胃炎,胃痞病/胃脘痛病,CAG-S2,肝胃郁热证,L2_composite,肝胃,肝胃不和证,Syndrome279,脾胃内科,1,1,按热+肝胃拆分,https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2025.03.04
+GL-CAG-2025,慢性萎缩性胃炎,胃痞病/胃脘痛病,CAG-S3,脾胃湿热证,L1_exact,single,脾胃湿热证,Syndrome197,脾胃内科,1,1,,https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2025.03.04
+GL-CAG-2025,慢性萎缩性胃炎,胃痞病/胃脘痛病,CAG-S5,脾胃虚弱证（脾胃虚寒证）,L2_composite,气虚,脾气虚证,Syndrome200,脾胃内科,1,1,指南为虚弱/虚寒复合表述，拆成气虚+虚寒,https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2025.03.04
+GL-CAG-2025,慢性萎缩性胃炎,胃痞病/胃脘痛病,CAG-S5,脾胃虚弱证（脾胃虚寒证）,L2_composite,虚寒,脾胃阳虚证,Syndrome213,脾胃内科,1,1,指南为虚弱/虚寒复合表述，拆成气虚+虚寒,https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2025.03.04
+GL-CAG-2025,慢性萎缩性胃炎,胃痞病/胃脘痛病,CAG-S6,胃阴不足证,L1_near,single,胃阴虚证,Syndrome203,脾胃内科,1,1,胃阴不足→胃阴虚（近义）,https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2025.03.04

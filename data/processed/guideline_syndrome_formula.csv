@@ -1,0 +1,17 @@
+﻿guideline_id,western_disease,syndrome_id,syndrome_guideline,formula_guideline,formula_status,formula_id_sofda,target_syndrome,note
+GL-FD-2025,功能性消化不良,FD-S1,寒热错杂证,半夏泻心汤,in_sofda,Formula92,胃热证;脾胃阳虚证,指南推荐方在 SoFDA 方剂表中命中
+GL-FD-2025,功能性消化不良,FD-S2,脾虚气滞证,香砂六君子汤,missing,,脾气虚证,指南推荐方未在 SoFDA 方剂表中；以目标证候的 SoFDA 方剂为准
+GL-FD-2025,功能性消化不良,FD-S2,脾虚气滞证,枳实消痞丸,missing,,脾气虚证,指南推荐方未在 SoFDA 方剂表中；以目标证候的 SoFDA 方剂为准
+GL-FD-2025,功能性消化不良,FD-S3,肝胃不和证,柴胡疏肝散,missing,,肝胃不和证,指南推荐方未在 SoFDA 方剂表中；以目标证候的 SoFDA 方剂为准
+GL-FD-2025,功能性消化不良,FD-S4,脾胃湿热证,连朴饮,missing,,脾胃湿热证,指南推荐方未在 SoFDA 方剂表中；以目标证候的 SoFDA 方剂为准
+GL-FD-2025,功能性消化不良,FD-S4,脾胃湿热证,柴胡达原饮,missing,,脾胃湿热证,指南推荐方未在 SoFDA 方剂表中；以目标证候的 SoFDA 方剂为准
+GL-FD-2025,功能性消化不良,FD-S4,脾胃湿热证,三仁汤,in_sofda,Formula60,脾胃湿热证,指南推荐方在 SoFDA 方剂表中命中
+GL-FD-2025,功能性消化不良,FD-S5,脾胃虚寒（弱）证,附子理中汤,missing,,脾胃阳虚证,指南推荐方未在 SoFDA 方剂表中；以目标证候的 SoFDA 方剂为准
+GL-CAG-2025,慢性萎缩性胃炎,CAG-S1,肝胃气滞证,柴胡疏肝散,missing,,肝胃不和证,指南推荐方未在 SoFDA 方剂表中；以目标证候的 SoFDA 方剂为准
+GL-CAG-2025,慢性萎缩性胃炎,CAG-S2,肝胃郁热证,化肝煎,missing,,胃热证;肝胃不和证,指南推荐方未在 SoFDA 方剂表中；以目标证候的 SoFDA 方剂为准
+GL-CAG-2025,慢性萎缩性胃炎,CAG-S2,肝胃郁热证,左金丸,missing,,胃热证;肝胃不和证,指南推荐方未在 SoFDA 方剂表中；以目标证候的 SoFDA 方剂为准
+GL-CAG-2025,慢性萎缩性胃炎,CAG-S3,脾胃湿热证,连朴饮,missing,,脾胃湿热证,指南推荐方未在 SoFDA 方剂表中；以目标证候的 SoFDA 方剂为准
+GL-CAG-2025,慢性萎缩性胃炎,CAG-S5,脾胃虚弱证（脾胃虚寒证）,香砂六君子汤,missing,,脾气虚证;脾胃阳虚证,指南推荐方未在 SoFDA 方剂表中；以目标证候的 SoFDA 方剂为准
+GL-CAG-2025,慢性萎缩性胃炎,CAG-S5,脾胃虚弱证（脾胃虚寒证）,黄芪建中汤,in_sofda,Formula188,脾气虚证;脾胃阳虚证,指南推荐方在 SoFDA 方剂表中命中
+GL-CAG-2025,慢性萎缩性胃炎,CAG-S6,胃阴不足证,益胃汤,missing,,胃阴虚证,指南推荐方未在 SoFDA 方剂表中；以目标证候的 SoFDA 方剂为准
+GL-CAG-2025,慢性萎缩性胃炎,CAG-S6,胃阴不足证,沙参麦冬汤,in_sofda,Formula58,胃阴虚证,指南推荐方在 SoFDA 方剂表中命中

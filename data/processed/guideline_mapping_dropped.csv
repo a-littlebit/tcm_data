@@ -1,0 +1,2 @@
+﻿guideline_id,western_disease,tcm_disease,syndrome_id,syndrome_guideline,reason,note,source_url
+GL-CAG-2025,慢性萎缩性胃炎,胃痞病/胃脘痛病,CAG-S4,胃络瘀阻证,no_main_syndrome_counterpart,主干无对应证型；通用血瘀证不在 99 子图，按规则不建映射,https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2025.03.04
