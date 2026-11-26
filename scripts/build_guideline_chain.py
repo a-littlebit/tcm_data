@@ -2,15 +2,15 @@ import csv, os, collections
 BASE = r"d:\workspace\src\tcm\tcm_data"
 P = lambda *a: os.path.join(BASE,*a)
 
-def load(f):
-    return list(csv.DictReader(open(P("data","processed",f), encoding="utf-8-sig")))
+def load(base, fname):
+    return list(csv.DictReader(open(P("data",base,fname), encoding="utf-8-sig")))
 
-synd = {r["证候名称"]: r for r in load("sofda_syndrome_detail_cn.csv")}
-scope = {r["证候名称"]: r["scope_class"] for r in load("subgraph_scope_v2.csv")}
-formulas = {r["Formula_name"]: r["Formula_ID"] for r in load("nodes_formula.csv")}
-atoms = {r["原子词"] for r in load("symptom_atomic_index.csv")}
+synd = {r["证候名称"]: r for r in load("generated/sofda","sofda_syndrome_detail_cn.csv")}
+scope = {r["证候名称"]: r["scope_class"] for r in load("generated/sofda","subgraph_scope_v2.csv")}
+formulas = {r["Formula_name"]: r["Formula_ID"] for r in load("generated/formula","nodes_formula.csv")}
+atoms = {r["原子词"] for r in load("generated/symptom","symptom_atomic_index.csv")}
 variants = {}
-for r in load("synonym_map.csv"):
+for r in load("generated/symptom","synonym_map.csv"):
     for v in r["同义/变体"].split("；"):
         if v.strip(): variants[v.strip()] = r["规范词"]
 EXTRA = {"善叹息":"善太息","手足不温":"四肢不温","稀溏":"大便稀溏","食少":"食欲不振","纳呆":"食欲不振","疲乏":"倦怠乏力"}
@@ -358,17 +358,16 @@ def match_atom(text):
     if bestv: return variants[bestv], "near"
     return t, "new"
 
-OUT = "official/guideline"
-def write(fname, rows, fields):
-    path = P("data","processed",OUT,fname)
+def write(base, fname, rows, fields):
+    path = P("data", base, fname)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path,"w",encoding="utf-8-sig",newline="") as f:
         w=csv.DictWriter(f,fieldnames=fields); w.writeheader(); w.writerows(rows)
 
-write("guideline_sources.csv", SOURCES, ["guideline_id","title","version","publisher","source_type","scope","url","accessed"])
-write("guideline_disease_nodes.csv", DISEASES, ["disease_id","name","type","source_id","note"])
-write("guideline_disease_map.csv", DISEASE_MAP, ["western_id","western_name","tcm_id","tcm_name","subtype","note"])
-write("guideline_disease_symptom.csv", DISEASE_SYMPTOMS, ["disease_id","western","tcm","subtype","guideline_symptom","a_layer","source_id","source_text","needs_review","note"])
+write("official/guideline", "guideline_sources.csv", SOURCES, ["guideline_id","title","version","publisher","source_type","scope","url","accessed"])
+write("official/guideline", "guideline_disease_nodes.csv", DISEASES, ["disease_id","name","type","source_id","note"])
+write("official/guideline", "guideline_disease_map.csv", DISEASE_MAP, ["western_id","western_name","tcm_id","tcm_name","subtype","note"])
+write("curated/pending_review", "guideline_disease_symptom.csv", DISEASE_SYMPTOMS, ["disease_id","western","tcm","subtype","guideline_symptom","a_layer","source_id","source_text","needs_review","note"])
 
 ds_rows=[]; sym_rows=[]; formula_rows=[]; drop_rows=[]
 missing_targets=[]
@@ -426,13 +425,13 @@ for r in ds_rows:
                          "mapping_layer":r["mapping_layer"],"component_role":r["component_role"],
                          "review_status":r["review_status"]})
 
-write("guideline_disease_syndrome.csv", ds_rows, ["guideline_id","western_disease","tcm_disease","syndrome_id","syndrome_guideline","mapping_layer","component_role","sofda_syndrome","sofda_syndrome_id","sofda_scope","in_99_subgraph","in_main_37","review_status","note","source_url"])
-write("disease_syndrome_runtime.csv", runtime_rows, ["disease_id","disease_name","guideline_id","syndrome_id","syndrome_guideline","sofda_syndrome_id","sofda_syndrome","mapping_layer","component_role","review_status"])
+write("official/guideline", "guideline_disease_syndrome.csv", ds_rows, ["guideline_id","western_disease","tcm_disease","syndrome_id","syndrome_guideline","mapping_layer","component_role","sofda_syndrome","sofda_syndrome_id","sofda_scope","in_99_subgraph","in_main_37","review_status","note","source_url"])
+write("official/guideline", "disease_syndrome_runtime.csv", runtime_rows, ["disease_id","disease_name","guideline_id","syndrome_id","syndrome_guideline","sofda_syndrome_id","sofda_syndrome","mapping_layer","component_role","review_status"])
 # 以下两张表仅用于映射审计/未来 L3，不进入主推理图
-write("audit/guideline_syndrome_symptom_audit.csv", sym_rows, ["guideline_id","western_disease","syndrome_id","syndrome_guideline","field","symptom_text","segment","atom_guess","match_status","note"])
-write("audit/guideline_syndrome_formula_audit.csv", formula_rows, ["guideline_id","western_disease","syndrome_id","syndrome_guideline","formula_guideline","formula_status","formula_id_sofda","target_syndrome","note"])
-write("guideline_mapping_dropped.csv", drop_rows, ["guideline_id","western_disease","tcm_disease","syndrome_id","syndrome_guideline","reason","review_status","note","source_url"])
-write("deferred/guideline_mapping_deferred.csv", [dict(r, review_status="deferred") for r in DEFERRED], ["guideline_id","western_disease","tcm_disease","syndrome_id","syndrome_guideline","mapping_layer","reason","review_status","note","source_url"])
+write("generated/guideline/audit", "guideline_syndrome_symptom_audit.csv", sym_rows, ["guideline_id","western_disease","syndrome_id","syndrome_guideline","field","symptom_text","segment","atom_guess","match_status","note"])
+write("generated/guideline/audit", "guideline_syndrome_formula_audit.csv", formula_rows, ["guideline_id","western_disease","syndrome_id","syndrome_guideline","formula_guideline","formula_status","formula_id_sofda","target_syndrome","note"])
+write("curated/rejected", "guideline_mapping_dropped.csv", drop_rows, ["guideline_id","western_disease","tcm_disease","syndrome_id","syndrome_guideline","reason","review_status","note","source_url"])
+write("curated/pending_review", "guideline_mapping_deferred.csv", [dict(r, review_status="deferred") for r in DEFERRED], ["guideline_id","western_disease","tcm_disease","syndrome_id","syndrome_guideline","mapping_layer","reason","review_status","note","source_url"])
 
 print("sources:",len(SOURCES))
 print("disease nodes:",len(DISEASES))

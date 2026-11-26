@@ -4,8 +4,8 @@ P = lambda *a: os.path.join(BASE,*a)
 
 # 1) 方剂表
 fr = [r for r in csv.DictReader(open(P("data","raw","sofda","sofda_formula.xls"),encoding="utf-8"), delimiter="\t") if r.get("Formula_ID")]
-chain = list(csv.DictReader(open(P("data","processed","tcm_syndrome_formula_chain.csv"),encoding="utf-8-sig")))
-synd = list(csv.DictReader(open(P("data","processed","sofda_syndrome_detail_cn.csv"),encoding="utf-8-sig")))
+chain = list(csv.DictReader(open(P("data","generated","sofda","tcm_syndrome_formula_chain.csv"),encoding="utf-8-sig")))
+synd = list(csv.DictReader(open(P("data","generated","sofda","sofda_syndrome_detail_cn.csv"),encoding="utf-8-sig")))
 synd_id = {r["证候名称"]: r["Syndrome_ID"] for r in synd}
 
 def tokens(s):
@@ -52,7 +52,7 @@ for r in fr:
         "name_duplicate": 1 if name_count[r["Formula_name"]]>1 else 0,
         "source": "SoFDA",
     })
-with open(P("data","processed","nodes_formula.csv"),"w",encoding="utf-8-sig",newline="") as f:
+with open(P("data","generated","formula","nodes_formula.csv"),"w",encoding="utf-8-sig",newline="") as f:
     w=csv.DictWriter(f,fieldnames=list(node_rows[0].keys())); w.writeheader(); w.writerows(node_rows)
 
 # 3) 中药节点 + 方剂-中药边
@@ -74,9 +74,9 @@ for h,c in herb_freq.most_common():
                       "formula_count":len(herb_formulas[h]),
                       "has_parentheses":1 if re.search(r"[()（）]",h) else 0,
                       "example_formula":herb_example[h]})
-with open(P("data","processed","nodes_herb.csv"),"w",encoding="utf-8-sig",newline="") as f:
+with open(P("data","generated","formula","nodes_herb.csv"),"w",encoding="utf-8-sig",newline="") as f:
     w=csv.DictWriter(f,fieldnames=list(herb_rows[0].keys())); w.writeheader(); w.writerows(herb_rows)
-with open(P("data","processed","edges_formula_herb.csv"),"w",encoding="utf-8-sig",newline="") as f:
+with open(P("data","generated","formula","edges_formula_herb.csv"),"w",encoding="utf-8-sig",newline="") as f:
     w=csv.DictWriter(f,fieldnames=list(edge_rows[0].keys())); w.writeheader(); w.writerows(edge_rows)
 
 # 4) 证候-方剂边
@@ -95,7 +95,7 @@ for row in chain:
         else: amb=1; ambiguous+=1
     edge_sf.append({"Syndrome_ID":sid,"证候":row["证候"].strip(),"Formula_ID":fid,
                     "方剂":name,"source":"SoFDA","ambiguous_name":amb})
-with open(P("data","processed","edges_syndrome_formula.csv"),"w",encoding="utf-8-sig",newline="") as f:
+with open(P("data","generated","formula","edges_syndrome_formula.csv"),"w",encoding="utf-8-sig",newline="") as f:
     w=csv.DictWriter(f,fieldnames=list(edge_sf[0].keys())); w.writeheader(); w.writerows(edge_sf)
 
 print("nodes_formula:",len(node_rows))

@@ -79,7 +79,7 @@ def clean(name):
     n = re.sub(r"\d+.*$", "", n).strip()
     return n
 
-HERB_ROWS = [r for r in csv.DictReader(open(P("data","processed","nodes_herb.csv"),encoding="utf-8-sig")) if r["ingredient_type"]=="herb"]
+HERB_ROWS = [r for r in csv.DictReader(open(P("data","generated","formula","nodes_herb.csv"),encoding="utf-8-sig")) if r["ingredient_type"]=="herb"]
 HERB_NAMES = {r["herb_name"] for r in HERB_ROWS}
 
 def norm(name):
@@ -109,7 +109,7 @@ for cat,members in CATEGORY.items():
         if m in HERB_NAMES and (m,cat) not in seen:
             alias_rows.append({"原始名":m,"规范名":cat,"类别":cat,"来源":"经典分类","备注":"类别展开"})
             seen.add((m,cat))
-with open(P("data","processed","herb_alias.csv"),"w",encoding="utf-8-sig",newline="") as f:
+with open(P("data","generated","contraindication","herb_alias.csv"),"w",encoding="utf-8-sig",newline="") as f:
     w=csv.DictWriter(f,fieldnames=["原始名","规范名","类别","来源","备注"]); w.writeheader(); w.writerows(alias_rows)
 
 # ---------- 禁忌表 ----------
@@ -127,11 +127,11 @@ for h in TOXIC:
     contra.append({"type":"有毒","herb_a":h,"herb_b":"","severity":"有毒","source":"《中国药典》2020（摘要）","note":"非穷尽；炮制品毒性可能降低"})
 for h in TOXIC_MINOR:
     contra.append({"type":"小毒","herb_a":h,"herb_b":"","severity":"小毒","source":"《中国药典》2020（摘要）","note":"非穷尽"})
-with open(P("data","processed","herb_contraindication.csv"),"w",encoding="utf-8-sig",newline="") as f:
+with open(P("data","generated","contraindication","herb_contraindication.csv"),"w",encoding="utf-8-sig",newline="") as f:
     w=csv.DictWriter(f,fieldnames=["type","herb_a","herb_b","severity","source","note"]); w.writeheader(); w.writerows(contra)
 
 # ---------- 方剂警告 ----------
-edges=list(csv.DictReader(open(P("data","processed","edges_formula_herb.csv"),encoding="utf-8-sig")))
+edges=list(csv.DictReader(open(P("data","generated","formula","edges_formula_herb.csv"),encoding="utf-8-sig")))
 by_f=collections.defaultdict(set); fname={}
 for r in edges:
     if r["ingredient_type"]!="herb": continue
@@ -164,7 +164,7 @@ for w in warns:
     uniq[k]=w
 warns=list(uniq.values())
 warns.sort(key=lambda x:(x["Formula_ID"],x["warning_type"]))
-with open(P("data","processed","formula_warnings.csv"),"w",encoding="utf-8-sig",newline="") as f:
+with open(P("data","generated","contraindication","formula_warnings.csv"),"w",encoding="utf-8-sig",newline="") as f:
     w=csv.DictWriter(f,fieldnames=["Formula_ID","Formula_name","warning_type","herb_a","herb_b","severity","source","note"]); w.writeheader(); w.writerows(warns)
 
 # ---------- 覆盖率 ----------
@@ -182,7 +182,7 @@ for typ,lst in [("十八反",[x for p in PAIRS_18 for x in p]),("十九畏",[x f
     fw={w["Formula_ID"] for w in warns if w["warning_type"]==typ or (typ=="十八反" and w["warning_type"]=="十八反") or (typ=="十九畏" and w["warning_type"]=="十九畏")}
     cov.append({"list_type":typ,"required_herbs":len(cans),"matched_herbs":len(hit),
                 "unmatched_herbs":"；".join(miss),"formulas_with_warning":len(fw)})
-with open(P("data","processed","contraindication_coverage.csv"),"w",encoding="utf-8-sig",newline="") as f:
+with open(P("data","generated","contraindication","contraindication_coverage.csv"),"w",encoding="utf-8-sig",newline="") as f:
     w=csv.DictWriter(f,fieldnames=["list_type","required_herbs","matched_herbs","unmatched_herbs","formulas_with_warning"]); w.writeheader(); w.writerows(cov)
 
 print("herb_alias:",len(alias_rows))
