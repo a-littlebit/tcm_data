@@ -14,3 +14,7 @@ DIS-W-UC,溃疡性结肠炎,DIS-T-LJ,痢疾病,all,里急后重/脓血便
 DIS-W-UC,溃疡性结肠炎,DIS-T-BX,便血病,all,便血
 DIS-W-UC,溃疡性结肠炎,DIS-T-FT,腹痛病,all,腹痛
 DIS-W-CONST,便秘,DIS-T-BM,便秘病,all,排便困难
+DIS-W-CNAG,慢性非萎缩性胃炎,DIS-T-WP,胃痞病,all,痞满为主
+DIS-W-CNAG,慢性非萎缩性胃炎,DIS-T-WT,胃脘痛病,all,疼痛为主
+DIS-W-PU,消化性溃疡,DIS-T-WT,胃脘痛病,all,胃痛为主
+DIS-W-PU,消化性溃疡,DIS-T-WY,胃疡病,all,溃疡

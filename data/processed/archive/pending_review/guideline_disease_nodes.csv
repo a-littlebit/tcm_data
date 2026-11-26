@@ -13,3 +13,8 @@ DIS-T-BM,便秘病,tcm,GB/T 15657-2021,IBS-C、便秘
 DIS-T-FT,腹痛病,tcm,GB/T 15657-2021,IBS/UC 腹痛
 DIS-T-LJ,痢疾病,tcm,GB/T 15657-2021,UC 里急后重/脓血便
 DIS-T-BX,便血病,tcm,GB/T 15657-2021,UC 便血
+DIS-W-CNAG,慢性非萎缩性胃炎,western,GL-CNAG-2025,
+DIS-W-PU,消化性溃疡,western,GL-PU-2025,
+DIS-T-OT,呕吐病,tcm,GB/T 15657-2021,
+DIS-T-WX,胃缓病,tcm,GB/T 15657-2021,胃下垂
+DIS-T-WY,胃疡病,tcm,GB/T 15657-2021,消化性溃疡

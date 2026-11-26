@@ -218,6 +218,104 @@ SYNDROMES = [
   "targets":[("胃热证","热"),("脾胃阳虚证","寒")],"formula":[],"note":"按寒热两端拆分"},
 ]
 
+# ---- 15 病种扩展：新增 9 个病种，仅做证型覆盖评估，症状不抽取 ----
+SOURCES += [
+ {"guideline_id":"GL-CNAG-2025","title":"慢性非萎缩性胃炎中西医结合诊疗专家共识（2025年）","version":"2025","publisher":"中国中西医结合学会消化系统疾病专业委员会","source_type":"专家共识","scope":"慢性非萎缩性胃炎","url":"https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2025.12.02","accessed":"2026-11-26"},
+ {"guideline_id":"GL-PU-2025","title":"消化性溃疡中西医结合诊疗专家共识（2025年）","version":"2025","publisher":"中国中西医结合学会消化系统疾病专业委员会","source_type":"专家共识","scope":"消化性溃疡","url":"https://zxyxh.whuhzzs.com/data/article/zxyxh/preview/pdf/zgzxyjhxhzz-33-11-977.pdf","accessed":"2026-11-26"},
+ {"guideline_id":"GL-PM-2023","title":"痞满中医诊疗专家共识（2023）","version":"2023","publisher":"中华中医药学会脾胃病分会","source_type":"专家共识","scope":"痞满/胃痞","url":"https://zxyxh.whuhzzs.com/article/id/663f0acb798df2658cca3d50","accessed":"2026-11-26"},
+ {"guideline_id":"GL-WT-2024","title":"胃痛中医诊疗专家共识（2024）","version":"2024","publisher":"中华中医药学会脾胃病分会","source_type":"专家共识","scope":"胃脘痛","url":"https://zzyz.cbpt.cnki.net/portal/journal/portal/client/paper/b4fa91aed78c2b099a669361001110e3","accessed":"2026-11-26"},
+ {"guideline_id":"GL-XE-2023","title":"泄泻中医诊疗专家共识（2023）","version":"2023","publisher":"中华中医药学会脾胃病分会","source_type":"专家共识","scope":"泄泻","url":"https://en.whuhzzs.com/data/article/zxyxh/preview/pdf/zgzxyjhxhzz-33-4-435.pdf","accessed":"2026-11-26"},
+ {"guideline_id":"GL-FT-2023","title":"腹痛中医诊疗专家共识（2023）","version":"2023","publisher":"中华中医药学会脾胃病分会","source_type":"专家共识","scope":"腹痛","url":"https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2024.09.02","accessed":"2026-11-26"},
+ {"guideline_id":"GL-OT-2008","title":"中医内科常见病诊疗指南·呕吐（ZYYXH/T25-2008）","version":"2008","publisher":"中华中医药学会","source_type":"诊疗指南","scope":"呕吐","url":"http://medi-guide.meditool.cn/guidepdf/F5FB9070-B063-AA0B-712A-D37A64CB5C9E.pdf","accessed":"2026-11-26"},
+ {"guideline_id":"GL-WX-2015","title":"中医临床诊疗指南释义·脾胃病分册·胃下垂","version":"2015","publisher":"中华中医药学会/中国中医药出版社","source_type":"指南释义","scope":"胃下垂/胃缓","url":"http://io.ctdm.org.cn/upload/ueditor/file/20260228/1772260943279058900.pdf","accessed":"2026-11-26"},
+ {"guideline_id":"GL-BX-2021","title":"中医血液病临床名词术语（GB/T 15657-2021）·便血","version":"2021","publisher":"国家标准化管理委员会","source_type":"国家标准","scope":"便血","url":"https://www.cacm.org.cn/wp-content/uploads/2026/07/1.%E4%B8%AD%E5%8C%BB%E8%A1%80%E6%B6%B2%E7%97%85%E4%B8%B4%E5%BA%8A%E5%90%8D%E8%AF%8D%E6%9C%AF%E8%AF%AD-%E5%85%AC%E7%A4%BA%E7%A8%BF.pdf","accessed":"2026-11-26"},
+]
+DISEASES += [
+ {"disease_id":"DIS-W-CNAG","name":"慢性非萎缩性胃炎","type":"western","source_id":"GL-CNAG-2025","note":""},
+ {"disease_id":"DIS-W-PU","name":"消化性溃疡","type":"western","source_id":"GL-PU-2025","note":""},
+ {"disease_id":"DIS-T-OT","name":"呕吐病","type":"tcm","source_id":"GB/T 15657-2021","note":""},
+ {"disease_id":"DIS-T-WX","name":"胃缓病","type":"tcm","source_id":"GB/T 15657-2021","note":"胃下垂"},
+ {"disease_id":"DIS-T-WY","name":"胃疡病","type":"tcm","source_id":"GB/T 15657-2021","note":"消化性溃疡"},
+]
+DISEASE_MAP += [
+ {"western_id":"DIS-W-CNAG","western_name":"慢性非萎缩性胃炎","tcm_id":"DIS-T-WP","tcm_name":"胃痞病","subtype":"all","note":"痞满为主"},
+ {"western_id":"DIS-W-CNAG","western_name":"慢性非萎缩性胃炎","tcm_id":"DIS-T-WT","tcm_name":"胃脘痛病","subtype":"all","note":"疼痛为主"},
+ {"western_id":"DIS-W-PU","western_name":"消化性溃疡","tcm_id":"DIS-T-WT","tcm_name":"胃脘痛病","subtype":"all","note":"胃痛为主"},
+ {"western_id":"DIS-W-PU","western_name":"消化性溃疡","tcm_id":"DIS-T-WY","tcm_name":"胃疡病","subtype":"all","note":"溃疡"},
+]
+DISEASE_SYMPTOMS += [
+ {"disease_id":"DIS-W-CNAG","western":"慢性非萎缩性胃炎","tcm":"胃痞病","subtype":"all","guideline_symptom":"胃脘痞满","a_layer":"胃脘痞满","source_id":"GL-CNAG-2025","source_text":"临床表现：上腹饱胀/痞满","needs_review":1,"note":"证型覆盖评估"},
+ {"disease_id":"DIS-W-CNAG","western":"慢性非萎缩性胃炎","tcm":"胃脘痛病","subtype":"all","guideline_symptom":"胃脘疼痛","a_layer":"胃脘疼痛","source_id":"GL-CNAG-2025","source_text":"临床表现：上腹痛","needs_review":1,"note":"证型覆盖评估"},
+ {"disease_id":"DIS-W-PU","western":"消化性溃疡","tcm":"胃脘痛病","subtype":"all","guideline_symptom":"胃脘疼痛","a_layer":"胃脘疼痛","source_id":"GL-PU-2025","source_text":"主症：胃脘疼痛","needs_review":1,"note":"证型覆盖评估"},
+ {"disease_id":"DIS-T-WP","western":"痞满","tcm":"胃痞病","subtype":"all","guideline_symptom":"胃脘痞满","a_layer":"胃脘痞满","source_id":"GL-PM-2023","source_text":"痞满定义：胃脘痞塞满闷","needs_review":1,"note":"中医病名"},
+ {"disease_id":"DIS-T-WT","western":"胃痛","tcm":"胃脘痛病","subtype":"all","guideline_symptom":"胃脘疼痛","a_layer":"胃脘疼痛","source_id":"GL-WT-2024","source_text":"胃痛定义：胃脘部疼痛","needs_review":1,"note":"中医病名"},
+ {"disease_id":"DIS-T-XE","western":"泄泻","tcm":"泄泻病","subtype":"all","guideline_symptom":"大便稀溏","a_layer":"大便稀溏","source_id":"GL-XE-2023","source_text":"泄泻定义：大便次数增多/溏薄","needs_review":1,"note":"中医病名"},
+ {"disease_id":"DIS-T-FT","western":"腹痛","tcm":"腹痛病","subtype":"all","guideline_symptom":"腹痛","a_layer":"腹痛","source_id":"GL-FT-2023","source_text":"腹痛定义：胃脘以下/耻骨以上疼痛","needs_review":1,"note":"中医病名"},
+ {"disease_id":"DIS-T-OT","western":"呕吐","tcm":"呕吐病","subtype":"all","guideline_symptom":"恶心呕吐","a_layer":"恶心呕吐","source_id":"GL-OT-2008","source_text":"呕吐定义：胃内容物反出","needs_review":1,"note":"中医病名"},
+ {"disease_id":"DIS-T-WX","western":"胃下垂","tcm":"胃缓病","subtype":"all","guideline_symptom":"胃脘痞满","a_layer":"胃脘痞满","source_id":"GL-WX-2015","source_text":"胃缓：脘腹胀满/食后坠胀","needs_review":1,"note":"中医病名"},
+ {"disease_id":"DIS-T-BX","western":"便血","tcm":"便血病","subtype":"all","guideline_symptom":"便血","a_layer":"便血","source_id":"GL-BX-2021","source_text":"便血定义：血从肛门排出","needs_review":1,"note":"中医病名"},
+]
+NEW_DISEASES = [
+ {"prefix":"CNAG","gid":"GL-CNAG-2025","western":"慢性非萎缩性胃炎","tcm":"胃痞病/胃脘痛病","syndromes":[
+   ("肝胃不和证","L1_exact",[("肝胃不和证","single")],""),
+   ("脾胃湿热证","L1_exact",[("脾胃湿热证","single")],""),
+   ("脾胃虚弱证","L1_near",[("脾气虚证","single")],"脾胃虚弱→脾气虚"),
+   ("胃阴不足证","L1_near",[("胃阴虚证","single")],"胃阴不足→胃阴虚"),
+   ("胃络瘀阻证","DROP",[],"主干无血瘀对应，按规则丢弃")]},
+ {"prefix":"PU","gid":"GL-PU-2025","western":"消化性溃疡","tcm":"胃脘痛病/胃疡病","syndromes":[
+   ("肝气犯胃证","L1_near",[("肝胃不和证","single")],"肝气犯胃→肝胃不和"),
+   ("脾胃湿热证","L1_exact",[("脾胃湿热证","single")],""),
+   ("脾胃虚弱证","L1_near",[("脾气虚证","single")],""),
+   ("胃阴不足证","L1_near",[("胃阴虚证","single")],""),
+   ("胃络瘀阻证","DROP",[],"主干无血瘀对应，按规则丢弃")]},
+ {"prefix":"PM","gid":"GL-PM-2023","western":"痞满","tcm":"胃痞病","syndromes":[
+   ("肝胃不和证","L1_exact",[("肝胃不和证","single")],""),
+   ("胆胃郁热证","L2_composite",[("胃热证","热"),("肝胃不和证","胆胃")],"按热+肝胃拆分"),
+   ("痰湿内阻证","L1_near",[("湿痰证","single")],"痰湿内阻→湿痰"),
+   ("脾胃虚弱（寒）证","L2_composite",[("脾气虚证","气虚"),("脾胃阳虚证","虚寒")],"按气虚+虚寒拆分"),
+   ("胃阴不足证","L1_near",[("胃阴虚证","single")],"")]},
+ {"prefix":"WT","gid":"GL-WT-2024","western":"胃痛","tcm":"胃脘痛病","syndromes":[
+   ("肝气犯胃证","L1_near",[("肝胃不和证","single")],""),
+   ("脾胃湿热证","L1_exact",[("脾胃湿热证","single")],""),
+   ("脾胃虚寒证","L1_near",[("脾胃阳虚证","single")],""),
+   ("胃阴不足证","L1_near",[("胃阴虚证","single")],""),
+   ("瘀血停胃证","DROP",[],"主干无血瘀对应，按规则丢弃")]},
+ {"prefix":"XE","gid":"GL-XE-2023","western":"泄泻","tcm":"泄泻病","syndromes":[
+   ("寒湿内盛证","L1_near",[("脾虚湿困证","single")],""),
+   ("湿热伤中证","L1_near",[("大肠湿热证","single")],""),
+   ("食滞肠胃证","L1_near",[("食伤脾胃证","single")],"食滞肠胃→食伤脾胃"),
+   ("肝气乘脾证","L1_near",[("肝脾不调证","single")],""),
+   ("脾胃虚弱证","L1_near",[("脾气虚证","single")],""),
+   ("肾阳虚衰证","L1_near",[("脾肾阳虚证","single")],"")]},
+ {"prefix":"FT","gid":"GL-FT-2023","western":"腹痛","tcm":"腹痛病","syndromes":[
+   ("寒邪内阻证","L1_near",[("胃寒证","single")],"寒邪内阻→胃寒"),
+   ("湿热壅滞证","L1_near",[("脾胃湿热证","single")],""),
+   ("饮食积滞证","L1_near",[("食伤脾胃证","single")],""),
+   ("肝郁气滞证","L1_near",[("肝脾不调证","single")],""),
+   ("瘀血内停证","DROP",[],"主干无血瘀对应，按规则丢弃"),
+   ("中虚脏寒证","L1_near",[("脾胃阳虚证","single")],"")]},
+ {"prefix":"OT","gid":"GL-OT-2008","western":"呕吐","tcm":"呕吐病","syndromes":[
+   ("外邪犯胃证","L1_near",[("胃寒证","single")],"外邪犯胃→胃寒"),
+   ("饮食停滞证","L1_near",[("食伤脾胃证","single")],""),
+   ("痰饮内阻证","L1_near",[("湿痰证","single")],""),
+   ("肝气犯胃证","L1_near",[("肝胃不和证","single")],""),
+   ("脾胃虚寒证","L1_near",[("脾胃阳虚证","single")],""),
+   ("胃阴不足证","L1_near",[("胃阴虚证","single")],"")]},
+ {"prefix":"WX","gid":"GL-WX-2015","western":"胃下垂","tcm":"胃缓病","syndromes":[
+   ("脾虚气陷证","L1_near",[("脾气下陷证","single")],"脾虚气陷→脾气下陷"),
+   ("脾胃虚弱证","L1_near",[("脾气虚证","single")],""),
+   ("肝胃不和证","L1_exact",[("肝胃不和证","single")],"")]},
+ {"prefix":"BX","gid":"GL-BX-2021","western":"便血","tcm":"便血病","syndromes":[
+   ("肠道湿热证","L1_near",[("大肠湿热证","single")],""),
+   ("脾胃虚寒证","L1_near",[("脾胃阳虚证","single")],""),
+   ("气不摄血证","L1_near",[("脾不统血证","single")],"气不摄血→脾不统血")]},
+]
+for d in NEW_DISEASES:
+    for i,(name,layer,targets,note) in enumerate(d["syndromes"],1):
+        SYNDROMES.append({"sid":f"{d['prefix']}-S{i}","gid":d["gid"],"western":d["western"],"tcm":d["tcm"],
+                          "name":name,"layer":layer,"primary":[],"secondary":[],"tongue":[],
+                          "targets":targets,"formula":[],"note":note or "证型覆盖评估，症状未抽取"})
+
 def split_phrase(s):
     for ch in ["或","，","、","；"]:
         s = s.replace(ch,"|")
@@ -270,7 +368,9 @@ for s in SYNDROMES:
                             "sofda_scope":sc,"in_99_subgraph":in99,"in_main_37":in37,"note":s["note"],"source_url":src_url})
             prefix = s["sid"].split("-")[0]
             did = {"FD":"DIS-W-FD","CAG":"DIS-W-CAG","GERD":"DIS-W-GERD",
-                   "IBSD":"DIS-W-IBS","IBSC":"DIS-W-IBS","UC":"DIS-W-UC","CONST":"DIS-W-CONST"}[prefix]
+                   "IBSD":"DIS-W-IBS","IBSC":"DIS-W-IBS","UC":"DIS-W-UC","CONST":"DIS-W-CONST",
+                   "CNAG":"DIS-W-CNAG","PU":"DIS-W-PU","PM":"DIS-T-WP","WT":"DIS-T-WT",
+                   "XE":"DIS-T-XE","FT":"DIS-T-FT","OT":"DIS-T-OT","WX":"DIS-T-WX","BX":"DIS-T-BX"}[prefix]
             prior_rows.append({"disease_id":did,
                                "disease_name":s["western"],"guideline_id":s["gid"],"syndrome_id":s["sid"],
                                "syndrome_guideline":s["name"],"sofda_syndrome_id":r["Syndrome_ID"],
