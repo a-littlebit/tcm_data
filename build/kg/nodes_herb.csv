@@ -33,7 +33,7 @@ H:党参,党参,herb,,,,,,sofda,SoFDA
 H:八角茴香,八角茴香,herb,,,,,,sofda,SoFDA
 H:六和曲,六和曲,herb,,,,,,sofda,SoFDA
 H:六神曲,六神曲,herb,,,,,,sofda,SoFDA
-H:关木通,关木通,herb,,,,,,sofda,SoFDA
+H:关木通,关木通,herb,,,有毒,《中国药典》2020（摘要）,非穷尽；炮制品毒性可能降低,sofda,SoFDA
 H:冬桑叶,冬桑叶,herb,,,,,,sofda,SoFDA
 H:冬瓜子,冬瓜子,herb,,,,,,sofda,SoFDA
 H:冬葵子,冬葵子,herb,,慎用,,《中国药典》2020/中药学教材（摘要）,非穷尽；炮制品按基名归并,sofda,SoFDA
@@ -384,7 +384,7 @@ H:细辛,细辛,herb,,慎用,小毒,《中国药典》2020/中药学教材（摘
 H:续断,续断,herb,,,,,,sofda,SoFDA
 H:绵茵陈,绵茵陈,herb,,,,,,sofda,SoFDA
 H:缩砂仁,缩砂仁,herb,,,,,,sofda,SoFDA
-H:罂粟壳,罂粟壳,herb,,,,,,sofda,SoFDA
+H:罂粟壳,罂粟壳,herb,,,有毒,《中国药典》2020（摘要）,非穷尽；炮制品毒性可能降低,sofda,SoFDA
 H:羊开口,羊开口,herb,,,,,,sofda,SoFDA
 H:羊睾丸浸膏,羊睾丸浸膏,herb,,,,,,sofda,SoFDA
 H:羌活,羌活,herb,,,,,,sofda,SoFDA
@@ -392,7 +392,7 @@ H:羔羊肉,羔羊肉,herb,,,,,,sofda,SoFDA
 H:羚羊角,羚羊角,herb,,,,,,sofda,SoFDA
 H:老紫草,老紫草,herb,,,,,,sofda,SoFDA
 H:肉共蓉,肉共蓉,herb,,,,,,sofda,SoFDA
-H:肉桂,肉桂,herb,官桂,,,,,sofda,SoFDA
+H:肉桂,肉桂,herb,官桂,慎用,,《中国药典》2020/中药学教材（摘要）,非穷尽；炮制品按基名归并,sofda,SoFDA
 H:肉苁蓉,肉苁蓉,herb,,,,,,sofda,SoFDA
 H:肉豆蔻,肉豆蔻,herb,,,,,,sofda,SoFDA
 H:胆南星,胆南星,herb,,,,,,sofda,SoFDA
@@ -544,7 +544,7 @@ H:阳起石,阳起石,herb,,,,,,sofda,SoFDA
 H:阴起石,阴起石,herb,,,,,,sofda,SoFDA
 H:阿胶,阿胶,herb,,,,,,sofda,SoFDA
 H:阿魏,阿魏,herb,,,,,,sofda,SoFDA
-H:附子,附子,herb,黑顺片,,,,,sofda,SoFDA
+H:附子,附子,herb,黑顺片,慎用,有毒,《中国药典》2020/中药学教材（摘要）；《中国药典》2020（摘要）,非穷尽；炮制品按基名归并；非穷尽；炮制品毒性可能降低,sofda,SoFDA
 H:陈皮,陈皮,herb,,,,,,sofda,SoFDA
 H:降香,降香,herb,,,,,,sofda,SoFDA
 H:雄黄,雄黄,herb,,禁用,有毒,《中国药典》2020/中药学教材（摘要）；《中国药典》2020（摘要）,非穷尽；炮制品按基名归并；非穷尽；炮制品毒性可能降低,sofda,SoFDA

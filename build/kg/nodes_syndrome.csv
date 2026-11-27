@@ -7,7 +7,7 @@ Syndrome117,阳明湿热兼表证,阳明湿热兼表发黄证、麻黄连轺赤�
 Syndrome118,阳明湿热里实证,阳明瘀热发黄证、茵陈蒿汤证,阳明、里,湿热、里实,伤寒六经,0,sofda,SoFDA
 Syndrome119,阳明湿热证,伤寒身黄发热证、栀子柏皮汤证,阳明,湿热,伤寒六经,0,sofda,SoFDA
 Syndrome120,阳明津伤肠燥证,阳明津伤便鞭证,阳明,津伤、肠燥,伤寒六经,0,sofda,SoFDA
-Syndrome124,水湿泛滥证,阳虛水泛证,全身,水湿,其他,0,sofda,SoFDA
+Syndrome124,水湿泛滥证,阳虚水泛证,全身,水湿,其他,0,sofda,SoFDA
 Syndrome127,大肠津亏证,大肠阴虚燥结证,大肠,津亏,脾胃内科,1,sofda,SoFDA
 Syndrome136,痰湿阻胞证,胞宫痰阻证,胞宫,痰湿,妇科,0,sofda,SoFDA
 Syndrome137,水轮痰湿证,瞳神痰湿证,水轮,痰、湿,眼科,0,sofda,SoFDA
@@ -18,7 +18,7 @@ Syndrome172,大肠湿热证,湿热下注大肠证,大肠,湿热,脾胃内科,1,s
 Syndrome177,燥伤肺胃证,肺胃燥热证,肺、胃,燥,脾胃相关,1,sofda,SoFDA
 Syndrome183,肝经湿热证,湿热犯肝证,肝经,湿热,肝胆,0,sofda,SoFDA
 Syndrome184,肝经湿热犯耳证,肝胆湿热犯耳证,肝经、耳,湿热,耳鼻喉,0,sofda,SoFDA
-Syndrome186,肝脾不调证,肝脾不和证、肝郁脾虛证、肝气犯脾证，肝气乘脾证,肝脾,不调,脾胃内科,1,sofda,SoFDA
+Syndrome186,肝脾不调证,肝脾不和证、肝郁脾虚证、肝气犯脾证、肝气乘脾证,肝脾,不调,脾胃内科,1,sofda,SoFDA
 Syndrome19,大肠虚寒证,大肠虚冷证,大肠,虚寒,脾胃内科,1,sofda,SoFDA
 Syndrome196,脾虚湿困证,寒湿困脾证,脾,脾虚、湿,脾胃内科,1,sofda,SoFDA
 Syndrome197,脾胃湿热证,中焦湿热证,脾、胃,湿热,脾胃内科,1,sofda,SoFDA
@@ -26,7 +26,7 @@ Syndrome198,脾肾阳虚证,脾肾两虚证,脾、肾,阳虚,脾胃相关,1,sofd
 Syndrome199,脾肺气虚证,肺脾两虚证,脾、肺,气虚,脾胃相关,1,sofda,SoFDA
 Syndrome20,小肠虚寒证,小肠虚冷证,小肠,虚寒,脾胃内科,1,sofda,SoFDA
 Syndrome200,脾气虚证,脾气虚弱证,脾,气虚,脾胃内科,1,sofda,SoFDA
-Syndrome201,脾阳虚证,中焦阳虛证,脾,阳虚,脾胃内科,1,sofda,SoFDA
+Syndrome201,脾阳虚证,中焦阳虚证,脾,阳虚,脾胃内科,1,sofda,SoFDA
 Syndrome202,胃热证,胃火炽盛证,胃,胃火盛,脾胃内科,1,sofda,SoFDA
 Syndrome203,胃阴虚证,胃阴不足证,胃,阴虚,脾胃内科,1,sofda,SoFDA
 Syndrome204,小儿脾胃虚寒证,小儿脾胃阳虚证、小儿脾胃阳气不足说,脾胃,虚寒,小儿,1,sofda,SoFDA
@@ -139,7 +139,7 @@ SyndromeG:胆胃郁热证,胆胃郁热证,,,,胃痞病,0,consensus,GL-PM-2023
 SyndromeG:脾肾阳虚证,脾肾阳虚证,,,,便秘病|便血病|泄泻病|痢疾病|胃缓病|腹痛病,0,consensus,GL-CONST-2024|GL-IBS-2025|GL-UC-2023|GL-WX-2023
 SyndromeG:脾胃湿热证,脾胃湿热证,,,,胃疡病|胃痞病|胃脘痛病,0,consensus|standard,GL-CAG-2025|GL-CNAG-2025|GL-FD-2025|GL-PM-2023|GL-PU-2025
 SyndromeG:脾胃虚寒证,脾胃虚寒证,脾胃虚寒（弱）证,,,便血病|胃疡病|胃痞病|胃脘痛病,0,consensus|standard,GL-BX-2021|GL-CNAG-2025|GL-FD-2025|GL-PU-2025|GL-WT-2024
-SyndromeG:脾胃虚弱证,脾胃虚弱证,脾胃虚弱证（脾胃虚寒证）；脾胃虚弱（寒）证,,,呕吐病|泄泻病|胃痞病|胃脘痛病,0,consensus|guideline,GL-CAG-2025|GL-CNAG-2025|GL-OT-2008|GL-PM-2023|GL-XE-2023
+SyndromeG:脾胃虚弱证,脾胃虚弱证,脾胃虚弱证（脾胃虚寒证）、脾胃虚弱（寒）证,,,呕吐病|泄泻病|胃痞病|胃脘痛病,0,consensus|guideline,GL-CAG-2025|GL-CNAG-2025|GL-OT-2008|GL-PM-2023|GL-XE-2023
 SyndromeG:脾虚气滞证,脾虚气滞证,,,,胃痞病|胃脘痛病,0,standard,GL-FD-2025
 SyndromeG:脾虚气陷证,脾虚气陷证,,,,胃缓病,0,consensus,GL-WX-2023
 SyndromeG:脾虚水停证,脾虚水停证,,,,胃缓病,0,consensus,GL-WX-2023

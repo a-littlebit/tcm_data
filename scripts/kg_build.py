@@ -199,6 +199,29 @@ def _category(name: str) -> str:
     return "症状"
 
 
+def _normalize_aliases(value: str) -> str:
+    text = str(value or "").replace("虛", "虚")
+    for sep in ("；", "，", ",", ";", "／", "/"):
+        text = text.replace(sep, "、")
+    parts = [part.strip() for part in text.split("、") if part.strip()]
+    return "、".join(dict.fromkeys(parts))
+
+
+DOSAGE_FORM_BY_SUFFIX = [("汤", "汤剂"), ("饮", "汤剂"), ("煎", "汤剂"), ("丸", "丸剂"), ("散", "散剂")]
+DOSAGE_FORM_OVERRIDES = {"痛泻要方": "汤剂"}
+
+
+def _dosage_form(name: str) -> str:
+    if name in DOSAGE_FORM_OVERRIDES:
+        return DOSAGE_FORM_OVERRIDES[name]
+    if "合" in name:
+        return "汤剂"
+    for suffix, form in DOSAGE_FORM_BY_SUFFIX:
+        if name.endswith(suffix):
+            return form
+    return ""
+
+
 def _draft_atoms(draft: list[dict[str, str]]) -> set[str]:
     atoms: set[str] = set()
     for row in draft:
@@ -246,7 +269,7 @@ def _expand_herb(
     category_map: dict[str, set[str]],
     herb_names: set[str],
 ) -> set[str]:
-    return (set(category_map.get(name, {name})) - {""}) & herb_names
+    return ((set(category_map.get(name, set())) | {name}) - {""}) & herb_names
 
 
 def build_nodes(src: dict[str, list[dict[str, str]]]) -> dict[str, list[Row]]:
@@ -291,7 +314,7 @@ def build_nodes(src: dict[str, list[dict[str, str]]]) -> dict[str, list[Row]]:
         {
             "id": row["Syndrome_ID"],
             "name": row["证候名称"],
-            "aliases": row.get("证候异名", ""),
+            "aliases": _normalize_aliases(row.get("证候异名", "")),
             "location_pattern": row.get("病位证素", ""),
             "nature_pattern": row.get("病性证素", ""),
             "scope_classes": row.get("scope_class", ""),
@@ -305,7 +328,7 @@ def build_nodes(src: dict[str, list[dict[str, str]]]) -> dict[str, list[Row]]:
         {
             "id": row["syndrome_id"],
             "name": row["name"],
-            "aliases": row["aliases"],
+            "aliases": _normalize_aliases(row["aliases"]),
             "location_pattern": "",
             "nature_pattern": "",
             "scope_classes": row["scope_classes"],
@@ -353,8 +376,8 @@ def build_nodes(src: dict[str, list[dict[str, str]]]) -> dict[str, list[Row]]:
             {
                 "id": f"FormulaG:{name}",
                 "name": name,
-                "dosage_form": "",
-                "formula_type": "",
+                "dosage_form": _dosage_form(name),
+                "formula_type": "传统剂型" if _dosage_form(name) else "",
                 "source_type": "guideline",
                 "source_ids": set(),
                 "composition_status": row["composition_status"],
@@ -743,6 +766,14 @@ def build_edges(
                     "HAS_HERB",
                 )
 
+    ordered_contains = sorted(
+        contains.values(), key=lambda row: (row["from_id"], int(row["position"]))
+    )
+    position_counter: dict[str, int] = defaultdict(int)
+    for row in ordered_contains:
+        position_counter[row["from_id"]] += 1
+        row["position"] = position_counter[row["from_id"]]
+
     return {
         "projects_to": sorted(projects.values(), key=lambda row: row["from_id"]),
         "has_symptom": sorted(has_symptom.values(), key=lambda row: (row["from_id"], row["to_id"])),
@@ -756,10 +787,7 @@ def build_edges(
             recommends.values(),
             key=lambda row: (row["from_id"], row["to_id"], row["guideline_id"]),
         ),
-        "contains": sorted(
-            contains.values(),
-            key=lambda row: (row["from_id"], row["to_id"], int(row["position"])),
-        ),
+        "contains": ordered_contains,
         "has_herb": sorted(has_herb.values(), key=lambda row: (row["from_id"], row["to_id"])),
     }
 

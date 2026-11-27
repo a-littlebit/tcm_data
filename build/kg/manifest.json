@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-27T08:29:43.342128+00:00",
-  "source_commit": "2ae66f34fd4a422daefa081b0c66c0ee8df49183",
-  "git_dirty": false,
+  "generated_at": "2026-11-27T08:59:05.686402+00:00",
+  "source_commit": "f8aa0109dda65022040cd2612ed1e51b4b06a6c5",
+  "git_dirty": true,
   "python_version": "3.13.14",
   "counts": {
     "nodes": 2107,
@@ -72,7 +72,7 @@
     {
       "path": "edges_contains.csv",
       "rows": 3667,
-      "sha256": "4341e4afde56cd591867dda026bcbb2a4697194b13ec337e394f38ccc5f05d7d"
+      "sha256": "45979fecba551656a3e03b3b535282c2d7ac2a29bad8bd31259beb2659f2e138"
     },
     {
       "path": "edges_has_herb.csv",
@@ -122,7 +122,7 @@
     {
       "path": "nodes_contraindication_rule.csv",
       "rows": 13,
-      "sha256": "9c54bbcb018a59af5462a661868d4ea207fd80d9effa62c8497f9355742eac32"
+      "sha256": "e0aae0e59e8d9e38f3aa464ff429076bca0fdec40f9ab7db2dd7d9dba4314b9c"
     },
     {
       "path": "nodes_disease.csv",
@@ -132,17 +132,17 @@
     {
       "path": "nodes_formula.csv",
       "rows": 391,
-      "sha256": "8f28dab7ab61ff003cc30405fb450d8e11665095de2d2b8bf3dbeffb3bff03b8"
+      "sha256": "cf708f6057b932ebfe1d03a5d47450e96bfcae696b4732d8f5cbda97442b95ba"
     },
     {
       "path": "nodes_herb.csv",
       "rows": 615,
-      "sha256": "13b4ad1b337dae6335aaba3262ced3ee073b7f3419b4882193ec236e7ca394a7"
+      "sha256": "e952bbfd895376347d2857a66ac17bfde102610db3899011d82a126f12b58077"
     },
     {
       "path": "nodes_syndrome.csv",
       "rows": 154,
-      "sha256": "d80fcfe32737cc5f4a2fec7b6ffe06e892ed08d75c4b3878324efc0e1e7aed9d"
+      "sha256": "05f0e43fdd849a893f23c24bf2143fa70d2e1a6c317297aeac202b00c41f3b8e"
     }
   ]
 }
