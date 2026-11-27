@@ -1,47 +1,43 @@
 {
-  "generated_at": "2026-11-27T05:25:26.030229+00:00",
-  "source_commit": "1e6637b54234a81a86696462dd9b9a9646013e46",
-  "git_dirty": false,
+  "generated_at": "2026-11-27T06:39:42.591060+00:00",
+  "source_commit": "c7c355ec94563254e5686b6f9cfc9a5500333d61",
+  "git_dirty": true,
   "python_version": "3.13.14",
   "counts": {
-    "nodes": 1918,
-    "edges": 5303,
+    "nodes": 1891,
+    "edges": 5232,
     "asymptom": 14,
     "bsymptom": 781,
     "disease": 19,
-    "guideline_syndrome": 75,
-    "syndrome": 99,
+    "syndrome": 147,
     "formula": 338,
     "herb": 579,
     "contraindication_rule": 13,
     "projects_to": 81,
     "has_symptom": 1327,
     "has_manifestation": 43,
-    "has_syndrome": 75,
-    "same_as": 17,
-    "approx_of": 57,
+    "has_syndrome": 78,
+    "approx_of": 0,
     "tcm_name_of": 19,
     "recommends": 369,
     "contains": 3262,
     "has_herb": 53
   },
   "baseline": {
-    "nodes": 1918,
-    "edges": 5303,
+    "nodes": 1891,
+    "edges": 5232,
     "asymptom": 14,
     "bsymptom": 781,
     "disease": 19,
-    "guideline_syndrome": 75,
-    "syndrome": 99,
+    "syndrome": 147,
     "formula": 338,
     "herb": 579,
     "contraindication_rule": 13,
     "projects_to": 81,
     "has_symptom": 1327,
     "has_manifestation": 43,
-    "has_syndrome": 75,
-    "same_as": 17,
-    "approx_of": 57,
+    "has_syndrome": 78,
+    "approx_of": 0,
     "tcm_name_of": 19,
     "recommends": 369,
     "contains": 3262,
@@ -53,7 +49,6 @@
     "asymptom": 0,
     "bsymptom": 0,
     "disease": 0,
-    "guideline_syndrome": 0,
     "syndrome": 0,
     "formula": 0,
     "herb": 0,
@@ -62,7 +57,6 @@
     "has_symptom": 0,
     "has_manifestation": 0,
     "has_syndrome": 0,
-    "same_as": 0,
     "approx_of": 0,
     "tcm_name_of": 0,
     "recommends": 0,
@@ -72,8 +66,8 @@
   "files": [
     {
       "path": "edges_approx_of.csv",
-      "rows": 57,
-      "sha256": "3c1bc7c4ba7ddd6a43a2fdfaba33886b52f04d5b5e909b7da52a95bfd8a3c96d"
+      "rows": 0,
+      "sha256": "0cb50e01d36c2105330243a384fb0c78a6b8387b720f1d8a51effe74e7f67ee9"
     },
     {
       "path": "edges_contains.csv",
@@ -93,12 +87,12 @@
     {
       "path": "edges_has_symptom.csv",
       "rows": 1327,
-      "sha256": "773e6a7c95b5317c048335dd9409de0739f5129a3fce89fe6b74d6b54c6a9442"
+      "sha256": "e9f1501d9c5ac4bbd3367946ec3bf1a1b7f3e3b338255355c37d0c170680f662"
     },
     {
       "path": "edges_has_syndrome.csv",
-      "rows": 75,
-      "sha256": "239c6cb1a53d0527072f8d922c0ea462ad302b702cf20533aeda1a6e3ade880c"
+      "rows": 78,
+      "sha256": "9ba866a841aedd715341b2a23bd26bea5502b6be04acbf5ca6ae805dc36aa2db"
     },
     {
       "path": "edges_projects_to.csv",
@@ -108,12 +102,7 @@
     {
       "path": "edges_recommends.csv",
       "rows": 369,
-      "sha256": "1e3d86b2048365424d77de49f677fdbc7cf109a9b0aabda9a18642fd23a0e086"
-    },
-    {
-      "path": "edges_same_as.csv",
-      "rows": 17,
-      "sha256": "a2be624f9d474518a43d13c06c7da1ec34902ce7dba4dc3d34359e54cfb5327e"
+      "sha256": "430df0642145ae30ef8aaccc5852e3a4f0f3c788298a04f1e11bff2eb168cb0a"
     },
     {
       "path": "edges_tcm_name_of.csv",
@@ -143,22 +132,17 @@
     {
       "path": "nodes_formula.csv",
       "rows": 338,
-      "sha256": "149ac35a128cbabddad7c192c36211e879c73fa6203679f8df2cca565869acc8"
-    },
-    {
-      "path": "nodes_guideline_syndrome.csv",
-      "rows": 75,
-      "sha256": "100e0439ec4bc0674d0b8e897939245100e4df473fe7dc78cfefa7188f7c04d9"
+      "sha256": "b05aaf8ecfcd1cbf44a80a5ac7bb05404c43fe083cacebaa298881c6e050cd0e"
     },
     {
       "path": "nodes_herb.csv",
       "rows": 579,
-      "sha256": "367161bad1f9293d0eb6c5b9e92c7fdfab439bec1a2e62c903daff2652d19628"
+      "sha256": "5066ce4876506ed21b1f8375c0926bec615011b0882b5a05dcf52bdcb57dcf34"
     },
     {
       "path": "nodes_syndrome.csv",
-      "rows": 99,
-      "sha256": "52ab4fb75cd557be4e6980d7d03b6d6cb1a80268912c4c6fc7ac51b6a981df24"
+      "rows": 147,
+      "sha256": "4510143c2f41ce956ff4540e6405aa3c1bae4c362e414d87c485a5bea7545609"
     }
   ]
 }
