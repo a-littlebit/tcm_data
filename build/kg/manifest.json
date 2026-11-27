@@ -1,9 +1,29 @@
 {
-  "generated_at": "2026-11-27T07:02:07.057086+00:00",
-  "source_commit": "cf6f4344016fc6da7ef03b1c4fed00d1f830d083",
+  "generated_at": "2026-11-27T07:11:24.343179+00:00",
+  "source_commit": "ccb96c8e66e6c3286f669c2ce3987a990f72344f",
   "git_dirty": true,
   "python_version": "3.13.14",
   "counts": {
+    "nodes": 1978,
+    "edges": 5739,
+    "asymptom": 14,
+    "bsymptom": 781,
+    "disease": 19,
+    "syndrome": 154,
+    "formula": 390,
+    "herb": 607,
+    "contraindication_rule": 13,
+    "projects_to": 81,
+    "has_symptom": 1327,
+    "has_manifestation": 43,
+    "has_syndrome": 97,
+    "approx_of": 0,
+    "tcm_name_of": 19,
+    "recommends": 470,
+    "contains": 3649,
+    "has_herb": 53
+  },
+  "baseline": {
     "nodes": 1966,
     "edges": 5649,
     "asymptom": 14,
@@ -23,44 +43,24 @@
     "contains": 3581,
     "has_herb": 53
   },
-  "baseline": {
-    "nodes": 1891,
-    "edges": 5232,
-    "asymptom": 14,
-    "bsymptom": 781,
-    "disease": 19,
-    "syndrome": 147,
-    "formula": 338,
-    "herb": 579,
-    "contraindication_rule": 13,
-    "projects_to": 81,
-    "has_symptom": 1327,
-    "has_manifestation": 43,
-    "has_syndrome": 78,
-    "approx_of": 0,
-    "tcm_name_of": 19,
-    "recommends": 369,
-    "contains": 3262,
-    "has_herb": 53
-  },
   "delta": {
-    "nodes": 75,
-    "edges": 417,
+    "nodes": 12,
+    "edges": 90,
     "asymptom": 0,
     "bsymptom": 0,
     "disease": 0,
-    "syndrome": 7,
-    "formula": 48,
-    "herb": 20,
+    "syndrome": 0,
+    "formula": 4,
+    "herb": 8,
     "contraindication_rule": 0,
     "projects_to": 0,
     "has_symptom": 0,
     "has_manifestation": 0,
-    "has_syndrome": 19,
+    "has_syndrome": 0,
     "approx_of": 0,
     "tcm_name_of": 0,
-    "recommends": 79,
-    "contains": 319,
+    "recommends": 22,
+    "contains": 68,
     "has_herb": 0
   },
   "files": [
@@ -71,8 +71,8 @@
     },
     {
       "path": "edges_contains.csv",
-      "rows": 3581,
-      "sha256": "30b7de70b7138cc1b421b443991226f4e8e0650131309db8b840f0b26078c750"
+      "rows": 3649,
+      "sha256": "9d7bd8dca9630fd875b896065476ebcd80842796c0088474dfb352db962600ac"
     },
     {
       "path": "edges_has_herb.csv",
@@ -101,8 +101,8 @@
     },
     {
       "path": "edges_recommends.csv",
-      "rows": 448,
-      "sha256": "6c0c9a05a9033b88c3bd6c8509f5ad39af28814c6bf72804233de685f9370d2e"
+      "rows": 470,
+      "sha256": "a82f31283ef006ae8ac7836266445ca3d0fdbb012c559866817faca4cbda77b0"
     },
     {
       "path": "edges_tcm_name_of.csv",
@@ -131,13 +131,13 @@
     },
     {
       "path": "nodes_formula.csv",
-      "rows": 386,
-      "sha256": "45db92020912c81b857bf8fb5581a90218d57da2e8ff7caf078b2f0565c42c32"
+      "rows": 390,
+      "sha256": "bc35ab4d9f8ef121810059dcb906cd49f008de43081427ae1ced4cb314c90418"
     },
     {
       "path": "nodes_herb.csv",
-      "rows": 599,
-      "sha256": "f67cd7496ea2cc0385b45e48b4b2291bbc0d087c4d318df9f22e29c9e41486a5"
+      "rows": 607,
+      "sha256": "054757e6b77080d3a5295cd197fad6b59b6a301962659b42bd5a064f7381a678"
     },
     {
       "path": "nodes_syndrome.csv",

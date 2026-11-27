@@ -1,6 +1,7 @@
 ﻿id,name,ingredient_type,aliases,pregnancy_use,toxicity,contraindication_source,contraindication_note,source_type,source_ids
 H:丁香,丁香,herb,丁香；公丁香；母丁香,,,,,sofda,SoFDA
 H:三七,三七,herb,,,,,,sofda,SoFDA
+H:三七粉,三七粉,herb,,,,,,guideline,GL-CAG-2025
 H:三棱,三棱,herb,三棱,禁用,,《中国药典》2020/中药学教材（摘要）,非穷尽；炮制品按基名归并,sofda,SoFDA
 H:丹参,丹参,herb,,,,,,sofda,SoFDA
 H:丹皮,丹皮,herb,,,,,,sofda,SoFDA
@@ -137,6 +138,7 @@ H:巴豆,巴豆,herb,巴豆；巴豆霜,禁用,有毒,《中国药典》2020/中
 H:干地黄,干地黄,herb,,,,,,sofda,SoFDA
 H:干姜,干姜,herb,,慎用,,《中国药典》2020/中药学教材（摘要）,非穷尽；炮制品按基名归并,sofda,SoFDA
 H:干芦根,干芦根,herb,,,,,,sofda,SoFDA
+H:广木香,广木香,herb,,,,,,guideline,GL-CAG-2025
 H:广皮,广皮,herb,,,,,,sofda,SoFDA
 H:广藿香,广藿香,herb,,,,,,sofda,SoFDA
 H:广金钱草,广金钱草,herb,,,,,,sofda,SoFDA
@@ -240,7 +242,7 @@ H:灵脂,灵脂,herb,,,,,,sofda,SoFDA
 H:灵芝,灵芝,herb,,,,,,sofda,SoFDA
 H:灶心黄土,灶心黄土,herb,,,,,,sofda,SoFDA
 H:炒当归,炒当归,herb,,,,,,guideline,GL-UC-2023
-H:炒枳实,炒枳实,herb,,,,,,guideline,GL-UC-2023
+H:炒枳实,炒枳实,herb,,,,,,guideline,GL-GERD-2025|GL-UC-2023
 H:炒柴胡,炒柴胡,herb,,,,,,guideline,GL-UC-2023
 H:炒栀子,炒栀子,herb,,,,,,sofda,SoFDA
 H:炒甲片,炒甲片,herb,,,,,,sofda,SoFDA
@@ -254,6 +256,7 @@ H:炮附子,炮附子,herb,,,,,,guideline,GL-WX-2015
 H:炮附片,炮附片,herb,,,,,,guideline,GL-CONST-2024
 H:焦三仙,焦三仙,herb,,,,,,sofda,SoFDA
 H:焦槟榔,焦槟榔,herb,,,,,,sofda,SoFDA
+H:煅瓦楞子,煅瓦楞子,herb,,,,,,guideline,GL-GERD-2025
 H:煨草果,煨草果,herb,,,,,,sofda,SoFDA
 H:熊胆,熊胆,herb,,,,,,sofda,SoFDA
 H:熟地,熟地,herb,,,,,,sofda,SoFDA
@@ -293,6 +296,7 @@ H:甘草节,甘草节,herb,,,,,,sofda,SoFDA
 H:生半夏,生半夏,herb,,,,,,sofda,SoFDA
 H:生地,生地,herb,,,,,,sofda,SoFDA
 H:生地黄,生地黄,herb,,,,,,sofda,SoFDA
+H:生大黄,生大黄,herb,,,,,,sofda,SoFDA
 H:生姜,生姜,herb,,,,,,sofda,SoFDA
 H:生扁豆,生扁豆,herb,,,,,,sofda,SoFDA
 H:生梓白皮,生梓白皮,herb,,,,,,sofda,SoFDA
@@ -304,6 +308,7 @@ H:生薏仁,生薏仁,herb,,,,,,sofda,SoFDA
 H:生薏苡仁,生薏苡仁,herb,,,,,,sofda,SoFDA
 H:生锦纹,生锦纹,herb,,,,,,sofda,SoFDA
 H:生麻黄,生麻黄,herb,,,,,,sofda,SoFDA
+H:生黄芪,生黄芪,herb,,,,,,sofda,SoFDA
 H:白及,白及,herb,,,,,,sofda,SoFDA
 H:白头翁,白头翁,herb,,,,,,sofda,SoFDA
 H:白扁豆,白扁豆,herb,,,,,,sofda,SoFDA
@@ -321,7 +326,7 @@ H:白蔹,白蔹,herb,,,,,,sofda,SoFDA
 H:白蔻,白蔻,herb,,,,,,sofda,SoFDA
 H:白蔻仁,白蔻仁,herb,,,,,,sofda,SoFDA
 H:白薇,白薇,herb,,,,,,sofda,SoFDA
-H:白蜜,白蜜,herb,,,,,,guideline,GL-CONST-2024
+H:白蜜,白蜜,herb,,,,,,guideline,GL-CONST-2024|GL-IBS-2025
 H:白通草,白通草,herb,,,,,,sofda,SoFDA
 H:百合,百合,herb,,,,,,sofda,SoFDA
 H:皂矾,皂矾,herb,,,,,,sofda,SoFDA
@@ -405,10 +410,12 @@ H:花椒,花椒,herb,,,,,,sofda,SoFDA
 H:花生衣,花生衣,herb,,,,,,sofda,SoFDA
 H:花粉,花粉,herb,,,,,,sofda,SoFDA
 H:苍术,苍术,herb,,,,,,sofda,SoFDA
+H:苏叶,苏叶,herb,,,,,,sofda,SoFDA
 H:苏合油,苏合油,herb,,,,,,sofda,SoFDA
 H:苏合香,苏合香,herb,,,,,,sofda,SoFDA
 H:苏合香油,苏合香油,herb,,,,,,sofda,SoFDA
 H:苏木,苏木,herb,,慎用,,《中国药典》2020/中药学教材（摘要）,非穷尽；炮制品按基名归并,sofda,SoFDA
+H:苏梗,苏梗,herb,,,,,,guideline,GL-CAG-2025
 H:苘麻子,苘麻子,herb,,,,,,sofda,SoFDA
 H:苡仁,苡仁,herb,,,,,,sofda,SoFDA
 H:苦参,苦参,herb,,,,,,sofda,SoFDA
@@ -439,7 +446,7 @@ H:荸荠汁,荸荠汁,herb,,,,,,sofda,SoFDA
 H:莪术,莪术,herb,,禁用,,《中国药典》2020/中药学教材（摘要）,非穷尽；炮制品按基名归并,sofda,SoFDA
 H:莱菔子,莱菔子,herb,,,,,,sofda,SoFDA
 H:莲子,莲子,herb,,,,,,sofda,SoFDA
-H:莲子肉,莲子肉,herb,,,,,,guideline,GL-UC-2023
+H:莲子肉,莲子肉,herb,,,,,,guideline,GL-IBS-2025|GL-UC-2023
 H:莲须,莲须,herb,,,,,,sofda,SoFDA
 H:菊花,菊花,herb,,,,,,sofda,SoFDA
 H:菝葜,菝葜,herb,,,,,,sofda,SoFDA
@@ -547,6 +554,7 @@ H:饴糖,饴糖,herb,,,,,,sofda,SoFDA
 H:首乌藤,首乌藤,herb,,,,,,sofda,SoFDA
 H:香椽,香椽,herb,,,,,,sofda,SoFDA
 H:香橼,香橼,herb,,,,,,sofda,SoFDA
+H:香橼皮,香橼皮,herb,,,,,,guideline,GL-CAG-2025
 H:香油,香油,herb,,,,,,sofda,SoFDA
 H:香薷,香薷,herb,,,,,,sofda,SoFDA
 H:香豆豉,香豆豉,herb,,,,,,sofda,SoFDA
