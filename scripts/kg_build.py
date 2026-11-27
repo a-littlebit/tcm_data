@@ -162,23 +162,23 @@ EDGE_ENDPOINTS: dict[str, tuple[str, str]] = {
 }
 
 BASELINE: dict[str, int] = {
-    "nodes": 1891,
-    "edges": 5232,
+    "nodes": 1966,
+    "edges": 5649,
     "asymptom": 14,
     "bsymptom": 781,
     "disease": 19,
-    "syndrome": 147,
-    "formula": 338,
-    "herb": 579,
+    "syndrome": 154,
+    "formula": 386,
+    "herb": 599,
     "contraindication_rule": 13,
     "projects_to": 81,
     "has_symptom": 1327,
     "has_manifestation": 43,
-    "has_syndrome": 78,
+    "has_syndrome": 97,
     "approx_of": 0,
     "tcm_name_of": 19,
-    "recommends": 369,
-    "contains": 3262,
+    "recommends": 448,
+    "contains": 3581,
     "has_herb": 53,
 }
 
@@ -316,6 +316,11 @@ def build_nodes(src: dict[str, list[dict[str, str]]]) -> dict[str, list[Row]]:
     syndrome_ids = {row["Syndrome_ID"] for row in src["subgraph"]}
     formula_ids = {
         row["Formula_ID"] for row in src["syndrome_formula"] if row["Syndrome_ID"] in syndrome_ids
+    }
+    formula_ids |= {
+        row["formula_id"]
+        for row in src["guideline_syndrome_formulas"]
+        if row["match_type"] in {"exact", "alias"} and row["formula_id"]
     }
     formula = sorted(
         (
@@ -486,6 +491,14 @@ def _merge_symptom_edge(index: dict[tuple, Row], key: tuple, item: Row) -> None:
         existing["evidence_phrase"] = item["evidence_phrase"]
 
 
+def _put_contains(index: dict[tuple, Row], key: tuple, item: Row) -> None:
+    if key not in index:
+        index[key] = item
+        return
+    if int(item["position"]) < int(index[key]["position"]):
+        index[key] = item
+
+
 def build_edges(
     src: dict[str, list[dict[str, str]]],
     nodes: dict[str, list[Row]],
@@ -493,6 +506,11 @@ def build_edges(
     syndrome_ids = {row["Syndrome_ID"] for row in src["subgraph"]}
     formula_ids = {
         row["Formula_ID"] for row in src["syndrome_formula"] if row["Syndrome_ID"] in syndrome_ids
+    }
+    formula_ids |= {
+        row["formula_id"]
+        for row in src["guideline_syndrome_formulas"]
+        if row["match_type"] in {"exact", "alias"} and row["formula_id"]
     }
     pseudo_atoms = _unparsed_atoms(src["draft"])
     unparsed_phrases = {
@@ -672,11 +690,10 @@ def build_edges(
             "position": position,
             "ingredient_type": row["ingredient_type"],
         }
-        _put_edge(
+        _put_contains(
             contains,
-            (item["from_id"], item["to_id"], position),
+            (item["from_id"], item["to_id"]),
             item,
-            "CONTAINS",
         )
     for row in src["guideline_formula_herbs"]:
         position = int(row["position"])
@@ -686,11 +703,10 @@ def build_edges(
             "position": position,
             "ingredient_type": "herb",
         }
-        _put_edge(
+        _put_contains(
             contains,
-            (item["from_id"], item["to_id"], position),
+            (item["from_id"], item["to_id"]),
             item,
-            "CONTAINS",
         )
 
     has_herb: dict[tuple, Row] = {}
@@ -739,7 +755,7 @@ def _edge_key(edge_type: str, row: Row) -> tuple:
     if edge_type == "tcm_name_of":
         return (row["from_id"], row["to_id"], row["subtype"])
     if edge_type == "contains":
-        return (row["from_id"], row["to_id"], int(row["position"]))
+        return (row["from_id"], row["to_id"])
     if edge_type == "recommends":
         return (row["from_id"], row["to_id"], row["guideline_id"])
     return (row["from_id"], row["to_id"])
