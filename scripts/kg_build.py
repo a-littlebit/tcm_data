@@ -163,7 +163,7 @@ EDGE_ENDPOINTS: dict[str, tuple[str, str]] = {
 
 BASELINE: dict[str, int] = {
     "nodes": 1978,
-    "edges": 5739,
+    "edges": 6268,
     "asymptom": 14,
     "bsymptom": 781,
     "disease": 19,
@@ -172,10 +172,10 @@ BASELINE: dict[str, int] = {
     "herb": 607,
     "contraindication_rule": 13,
     "projects_to": 81,
-    "has_symptom": 1327,
+    "has_symptom": 1826,
     "has_manifestation": 43,
     "has_syndrome": 97,
-    "approx_of": 0,
+    "approx_of": 30,
     "tcm_name_of": 19,
     "recommends": 470,
     "contains": 3649,
@@ -480,7 +480,18 @@ def _merge_symptom_edge(index: dict[tuple, Row], key: tuple, item: Row) -> None:
         return
     existing = index[key]
     if existing["role"] != item["role"]:
-        raise BuildError(f"HAS_SYMPTOM 角色冲突: {key}")
+        if not (existing["guideline_id"] or item["guideline_id"]):
+            raise BuildError(f"HAS_SYMPTOM 角色冲突: {key}")
+        priority = {"主症": 0, "次症": 1, "舌脉": 2}
+        keep = item if priority[item["role"]] < priority[existing["role"]] else existing
+        keep["guideline_id"] = "|".join(
+            sorted(
+                {value for value in existing["guideline_id"].split("|") if value}
+                | {value for value in item["guideline_id"].split("|") if value}
+            )
+        )
+        index[key] = keep
+        return
     existing["guideline_id"] = "|".join(
         sorted(
             {value for value in existing["guideline_id"].split("|") if value}

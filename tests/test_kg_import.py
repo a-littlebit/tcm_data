@@ -18,7 +18,7 @@ def test_load_build_matches_manifest(tmp_path):
     manifest, nodes, edges = load_build(tmp_path)
     assert manifest["counts"]["nodes"] == 1978
     assert sum(len(v) for v in nodes.values()) == 1978
-    assert sum(len(v) for v in edges.values()) == 5739
+    assert sum(len(v) for v in edges.values()) == 6268
 
 
 def test_main_dry_run_needs_no_password(tmp_path, monkeypatch, capsys):

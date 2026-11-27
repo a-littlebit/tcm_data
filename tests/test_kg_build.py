@@ -66,10 +66,10 @@ def test_edge_counts():
     _, edges = _all()
     assert "same_as" not in edges
     assert len(edges["projects_to"]) == 81
-    assert len(edges["has_symptom"]) == 1327
-    assert len(edges["has_manifestation"]) == 43
+    assert len(edges["has_symptom"]) == 1826
     assert len(edges["has_syndrome"]) == 97
-    assert len(edges["approx_of"]) == 0
+    assert len(edges["approx_of"]) == 30
+    assert len(edges["has_manifestation"]) == 43
     assert len(edges["tcm_name_of"]) == 19
     assert len(edges["recommends"]) == 470
     assert len(edges["contains"]) == 3649
@@ -131,7 +131,13 @@ def test_validate_passes_and_reports_counts():
     assert report["ok"] is True
     assert report["errors"] == []
     assert report["counts"]["nodes"] == 1978
-    assert report["counts"]["edges"] == 5739
+    assert report["counts"]["edges"] == 6268
+
+
+def test_all_guideline_syndromes_have_symptom_edges():
+    nodes, edges = _all()
+    guideline_ids = {n["id"] for n in nodes["syndrome"] if n["source_type"] != "sofda"}
+    assert guideline_ids <= {e["from_id"] for e in edges["has_symptom"]}
 
 
 def test_validate_allows_guideline_without_formula():
@@ -221,7 +227,7 @@ def test_build_writes_files_and_is_deterministic(tmp_path):
     assert (tmp_path / "a" / "manifest.json").exists()
     assert (tmp_path / "a" / "validation.json").exists()
     assert first["counts"]["nodes"] == 1978
-    assert first["counts"]["edges"] == 5739
+    assert first["counts"]["edges"] == 6268
 
 
 def test_no_review_status_in_headers(tmp_path):
