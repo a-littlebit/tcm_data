@@ -387,6 +387,7 @@ SyndromeG:寒热错杂证,Formula92,guideline,0,GL-CNAG-2025,B,弱推荐,辛开�
 SyndromeG:寒热错杂证,Formula92,guideline,0,GL-FD-2025,Ⅲ级,强推荐,辛开苦降，和胃开痞
 SyndromeG:寒热错杂证,Formula92,guideline,0,GL-GERD-2025,,,辛开苦降，和胃降逆
 SyndromeG:寒热错杂证,Formula92,guideline,0,GL-PM-2023,,,辛开苦降，和中消痞
+SyndromeG:寒热错杂证,Formula92,guideline,0,GL-PU-2025,C,强推荐,辛开苦降，和胃消痞
 SyndromeG:寒热错杂证,Formula92,guideline,0,GL-WT-2024,,,辛开苦降，寒热并用，和胃止痛
 SyndromeG:寒邪外袭证,Formula212,guideline,0,GL-FT-2023,,,散寒温里，理气止痛
 SyndromeG:寒邪外袭证,FormulaG:正气天香散,guideline,0,GL-FT-2023,,,原文未给组成
@@ -405,6 +406,7 @@ SyndromeG:瘀血阻络证,FormulaG:失笑散合丹参饮,guideline,0,GL-PU-2025,
 SyndromeG:瘀阻胃络证,FormulaG:丹参饮合失笑散,guideline,0,GL-WX-2015,,,活血化瘀
 SyndromeG:肝气乘脾证,FormulaG:痛泻要方,guideline,0,GL-XE-2023,,,抑肝扶脾，理气止泻
 SyndromeG:肝气犯胃证,FormulaG:四逆散合半夏厚朴汤,guideline,0,GL-OT-2008,,,疏肝和胃，降逆止呕
+SyndromeG:肝气犯胃证,FormulaG:柴胡疏肝散,guideline,0,GL-PU-2025,C,强推荐,疏肝理气，和胃止痛
 SyndromeG:肝胃不和证,FormulaG:柴胡疏肝散,guideline,0,GL-CNAG-2025,,,疏肝理气，和胃止痛
 SyndromeG:肝胃不和证,FormulaG:柴胡疏肝散,guideline,0,GL-FD-2025,Ⅲ级,强推荐,理气解郁，和胃降逆
 SyndromeG:肝胃不和证,FormulaG:柴胡疏肝散,guideline,0,GL-GERD-2025,,,疏肝和胃，理气降逆
@@ -415,6 +417,7 @@ SyndromeG:肝胃不和证,FormulaG:越鞠丸,guideline,0,GL-PM-2023,,,原文仅�
 SyndromeG:肝胃气滞证,FormulaG:柴胡疏肝散,guideline,0,GL-CAG-2025,C,弱推荐,疏肝理气，和胃止痛
 SyndromeG:肝胃郁热证,FormulaG:化肝煎合左金丸,guideline,0,GL-CAG-2025,C,强推荐,疏肝泄热，和胃止痛
 SyndromeG:肝胃郁热证,FormulaG:化肝煎合左金丸,guideline,0,GL-CNAG-2025,,,疏肝泄热，和胃止痛
+SyndromeG:肝胃郁热证,FormulaG:化肝煎合左金丸,guideline,0,GL-PU-2025,C,强推荐,疏肝泄热，和胃止痛
 SyndromeG:肝胃郁热证,FormulaG:化肝煎合左金丸,guideline,0,GL-WT-2024,,,疏肝泄热，和胃止痛
 SyndromeG:肝胃郁热证,FormulaG:左金丸合小柴胡汤,guideline,0,GL-GERD-2025,,,清肝泻热，和胃降逆
 SyndromeG:肝郁气滞证,FormulaG:六磨汤,guideline,0,GL-IBS-2025,,,顺气导滞，通便
@@ -441,6 +444,7 @@ SyndromeG:脾肾阳虚证,FormulaG:附子理中丸合四神丸,guideline,0,GL-UC
 SyndromeG:脾肾阳虚证,FormulaG:附子理中汤,guideline,0,GL-WX-2015,,,温阳散寒，补益脾肾
 SyndromeG:脾胃湿热证,FormulaG:三仁汤,guideline,0,GL-FD-2025,Ⅲ级,弱推荐,清热化湿，理气和中
 SyndromeG:脾胃湿热证,FormulaG:柴胡达原饮,guideline,0,GL-FD-2025,Ⅱ级,弱推荐,清热化湿，理气和中
+SyndromeG:脾胃湿热证,FormulaG:王氏连朴饮,guideline,0,GL-PU-2025,C,强推荐,清热化湿，理气和中
 SyndromeG:脾胃湿热证,FormulaG:连朴饮,guideline,0,GL-CAG-2025,C,强推荐,清热化湿，理气和中
 SyndromeG:脾胃湿热证,FormulaG:连朴饮,guideline,0,GL-CNAG-2025,,,清热化湿，和胃消痞
 SyndromeG:脾胃湿热证,FormulaG:连朴饮,guideline,0,GL-FD-2025,Ⅲ级,弱推荐,清热化湿，理气和中
@@ -449,6 +453,7 @@ SyndromeG:脾胃虚寒证,FormulaG:四君子汤,guideline,0,GL-FD-2025,Ⅲ级,�
 SyndromeG:脾胃虚寒证,FormulaG:附子理中汤,guideline,0,GL-FD-2025,Ⅲ级,强推荐,健脾和胃，温中散寒
 SyndromeG:脾胃虚寒证,FormulaG:黄土汤,guideline,0,GL-BX-2021,,,温阳健脾，养血止血
 SyndromeG:脾胃虚寒证,FormulaG:黄芪建中汤,guideline,0,GL-CNAG-2025,B,弱推荐,温中健脾，和胃止痛
+SyndromeG:脾胃虚寒证,FormulaG:黄芪建中汤,guideline,0,GL-PU-2025,C,强推荐,原文作黄芪健中汤；温中健脾，和胃止痛
 SyndromeG:脾胃虚寒证,FormulaG:黄芪建中汤,guideline,0,GL-WT-2024,,,温中健脾，和胃止痛
 SyndromeG:脾胃虚弱证,Formula06,guideline,0,GL-PM-2023,,,温补脾胃
 SyndromeG:脾胃虚弱证,FormulaG:参苓白术散,guideline,0,GL-XE-2023,,,健脾益气，渗湿止泻

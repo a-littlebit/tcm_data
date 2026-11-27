@@ -54,6 +54,7 @@ H:刺五加清膏,刺五加清膏,herb,,,,,,sofda,SoFDA
 H:前胡,前胡,herb,,,,,,sofda,SoFDA
 H:功劳木,功劳木,herb,,,,,,sofda,SoFDA
 H:化橘红,化橘红,herb,,,,,,sofda,SoFDA
+H:北柴胡,北柴胡,herb,,,,,,guideline,GL-PU-2025
 H:北沙参,北沙参,herb,,,,,,sofda,SoFDA
 H:千斤拔,千斤拔,herb,,,,,,sofda,SoFDA
 H:千金子霜,千金子霜,herb,,,,,,sofda,SoFDA
@@ -100,6 +101,7 @@ H:姜,姜,herb,,,,,,sofda,SoFDA
 H:姜半夏,姜半夏,herb,,慎用,有毒,《中国药典》2020/中药学教材（摘要）；《中国药典》2020（摘要）,非穷尽；炮制品按基名归并；非穷尽；炮制品毒性可能降低,sofda,SoFDA
 H:姜皮,姜皮,herb,,,,,,sofda,SoFDA
 H:姜黄,姜黄,herb,,,,,,sofda,SoFDA
+H:姜黄连,姜黄连,herb,,,,,,guideline,GL-PU-2025
 H:威灵仙,威灵仙,herb,,,,,,sofda,SoFDA
 H:安息香,安息香,herb,,,,,,sofda,SoFDA
 H:官桂,官桂,herb,官桂；肉桂,慎用,,《中国药典》2020/中药学教材（摘要）,非穷尽；炮制品按基名归并,sofda,SoFDA
@@ -247,6 +249,7 @@ H:炒柴胡,炒柴胡,herb,,,,,,guideline,GL-UC-2023
 H:炒栀子,炒栀子,herb,,,,,,sofda,SoFDA
 H:炒甲片,炒甲片,herb,,,,,,sofda,SoFDA
 H:炒白术,炒白术,herb,,,,,,sofda,SoFDA
+H:炒白芍,炒白芍,herb,,,,,,sofda,SoFDA
 H:炙乳没,炙乳没,herb,,,,,,sofda,SoFDA
 H:炙甘草,炙甘草,herb,,,,,,sofda,SoFDA
 H:炙草,炙草,herb,,,,,,sofda,SoFDA
@@ -255,6 +258,7 @@ H:炮姜,炮姜,herb,,,,,,sofda,SoFDA
 H:炮附子,炮附子,herb,,,,,,guideline,GL-WX-2015
 H:炮附片,炮附片,herb,,,,,,guideline,GL-CONST-2024
 H:焦三仙,焦三仙,herb,,,,,,sofda,SoFDA
+H:焦栀子,焦栀子,herb,,,,,,sofda,SoFDA
 H:焦槟榔,焦槟榔,herb,,,,,,sofda,SoFDA
 H:煅瓦楞子,煅瓦楞子,herb,,,,,,guideline,GL-GERD-2025
 H:煨草果,煨草果,herb,,,,,,sofda,SoFDA
@@ -454,6 +458,7 @@ H:菝葜,菝葜,herb,,,,,,sofda,SoFDA
 H:菟丝子,菟丝子,herb,,,,,,sofda,SoFDA
 H:萆薢,萆薢,herb,,,,,,sofda,SoFDA
 H:萝卜子,萝卜子,herb,,,,,,sofda,SoFDA
+H:萸黄连,萸黄连,herb,,,,,,guideline,GL-PU-2025
 H:萹蓄,萹蓄,herb,,,,,,sofda,SoFDA
 H:葛根,葛根,herb,,,,,,sofda,SoFDA
 H:葛花,葛花,herb,,,,,,sofda,SoFDA
@@ -518,6 +523,7 @@ H:郁金,郁金,herb,川郁金；郁金,,,,,sofda,SoFDA
 H:酒石酸,酒石酸,herb,,,,,,sofda,SoFDA
 H:酸枣,酸枣,herb,,,,,,sofda,SoFDA
 H:酸枣仁,酸枣仁,herb,,,,,,sofda,SoFDA
+H:醋香附,醋香附,herb,,,,,,guideline,GL-PU-2025
 H:金刚刺,金刚刺,herb,,,,,,sofda,SoFDA
 H:金樱子,金樱子,herb,,,,,,sofda,SoFDA
 H:金樱根,金樱根,herb,,,,,,sofda,SoFDA
