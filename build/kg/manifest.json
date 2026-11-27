@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-27T07:26:58.438430+00:00",
-  "source_commit": "3ee54176ee0cad1c8047d79f633aaa73cab11a9c",
-  "git_dirty": false,
+  "generated_at": "2026-11-27T07:36:09.133768+00:00",
+  "source_commit": "74b1c1fd5655d0b70e1d3db1e98ae6bdc54cd357",
+  "git_dirty": true,
   "python_version": "3.13.14",
   "counts": {
-    "nodes": 1978,
-    "edges": 6268,
+    "nodes": 2085,
+    "edges": 6449,
     "asymptom": 14,
-    "bsymptom": 781,
+    "bsymptom": 888,
     "disease": 19,
     "syndrome": 154,
     "formula": 390,
     "herb": 607,
     "contraindication_rule": 13,
     "projects_to": 81,
-    "has_symptom": 1826,
+    "has_symptom": 2007,
     "has_manifestation": 43,
     "has_syndrome": 97,
     "approx_of": 30,
@@ -24,17 +24,17 @@
     "has_herb": 53
   },
   "baseline": {
-    "nodes": 1978,
-    "edges": 6268,
+    "nodes": 2085,
+    "edges": 6449,
     "asymptom": 14,
-    "bsymptom": 781,
+    "bsymptom": 888,
     "disease": 19,
     "syndrome": 154,
     "formula": 390,
     "herb": 607,
     "contraindication_rule": 13,
     "projects_to": 81,
-    "has_symptom": 1826,
+    "has_symptom": 2007,
     "has_manifestation": 43,
     "has_syndrome": 97,
     "approx_of": 30,
@@ -86,8 +86,8 @@
     },
     {
       "path": "edges_has_symptom.csv",
-      "rows": 1826,
-      "sha256": "fb4f9a3514dcbb5dff5234c3b434cc6486b1d00c11e0ab27d329134beca78d30"
+      "rows": 2007,
+      "sha256": "3e6a3188f4b2098812ae02f457bbccf22352954a917dc255095ff7573d37699c"
     },
     {
       "path": "edges_has_syndrome.csv",
@@ -116,8 +116,8 @@
     },
     {
       "path": "nodes_bsymptom.csv",
-      "rows": 781,
-      "sha256": "7f747a9288ba8243280078313af6335ea63fc3a208893986073f13f563e06599"
+      "rows": 888,
+      "sha256": "46d5cb9fa944cdc28ab0266261738e5abef854feacf2fce02e854bd6e4c23af7"
     },
     {
       "path": "nodes_contraindication_rule.csv",
