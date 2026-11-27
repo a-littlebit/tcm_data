@@ -1,16 +1,22 @@
 {
   "ok": true,
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "nodes: 实际 2100，基线 2098",
+    "edges: 实际 6600，基线 6593",
+    "herb: 实际 609，基线 607",
+    "recommends: 实际 474，基线 470",
+    "contains: 实际 3652，基线 3649"
+  ],
   "counts": {
-    "nodes": 2098,
-    "edges": 6593,
+    "nodes": 2100,
+    "edges": 6600,
     "asymptom": 14,
     "bsymptom": 901,
     "disease": 19,
     "syndrome": 154,
     "formula": 390,
-    "herb": 607,
+    "herb": 609,
     "contraindication_rule": 13,
     "projects_to": 81,
     "has_symptom": 2151,
@@ -18,8 +24,8 @@
     "has_syndrome": 97,
     "approx_of": 30,
     "tcm_name_of": 19,
-    "recommends": 470,
-    "contains": 3649,
+    "recommends": 474,
+    "contains": 3652,
     "has_herb": 53
   },
   "baseline": {
@@ -43,14 +49,14 @@
     "has_herb": 53
   },
   "delta": {
-    "nodes": 0,
-    "edges": 0,
+    "nodes": 2,
+    "edges": 7,
     "asymptom": 0,
     "bsymptom": 0,
     "disease": 0,
     "syndrome": 0,
     "formula": 0,
-    "herb": 0,
+    "herb": 2,
     "contraindication_rule": 0,
     "projects_to": 0,
     "has_symptom": 0,
@@ -58,8 +64,8 @@
     "has_syndrome": 0,
     "approx_of": 0,
     "tcm_name_of": 0,
-    "recommends": 0,
-    "contains": 0,
+    "recommends": 4,
+    "contains": 3,
     "has_herb": 0
   }
 }

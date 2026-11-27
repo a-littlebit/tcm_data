@@ -355,7 +355,7 @@ FormulaG:四逆散合半夏厚朴汤,四逆散合半夏厚朴汤,,,guideline,GL-
 FormulaG:地榆散合槐角丸,地榆散合槐角丸,,,guideline,GL-BX-2021,complete
 FormulaG:增液汤,增液汤,,,guideline,GL-CONST-2024|GL-IBS-2025,complete
 FormulaG:大黄附子汤,大黄附子汤,,,guideline,GL-CONST-2024,complete
-FormulaG:失笑散合丹参饮,失笑散合丹参饮,,,guideline,GL-CAG-2025|GL-WT-2024,complete
+FormulaG:失笑散合丹参饮,失笑散合丹参饮,,,guideline,GL-CAG-2025|GL-PU-2025|GL-WT-2024,complete
 FormulaG:小半夏汤合苓桂术甘汤,小半夏汤合苓桂术甘汤,,,guideline,GL-OT-2008,complete
 FormulaG:小柴胡汤合大黄黄连泻心汤,小柴胡汤合大黄黄连泻心汤,,,guideline,GL-PM-2023,complete
 FormulaG:左金丸合小柴胡汤,左金丸合小柴胡汤,,,guideline,GL-GERD-2025,complete
@@ -387,5 +387,5 @@ FormulaG:驻车丸合四物汤,驻车丸合四物汤,,,guideline,GL-UC-2023,comp
 FormulaG:麦冬汤,麦冬汤,,,guideline,GL-OT-2008,complete
 FormulaG:麻子仁丸,麻子仁丸,,,guideline,GL-CONST-2024|GL-IBS-2025,complete
 FormulaG:黄土汤,黄土汤,,,guideline,GL-BX-2021,complete
-FormulaG:黄芪建中汤,黄芪建中汤,,,guideline,GL-CAG-2025|GL-WT-2024,complete
+FormulaG:黄芪建中汤,黄芪建中汤,,,guideline,GL-CAG-2025|GL-CNAG-2025|GL-WT-2024,complete
 FormulaG:黄芪汤,黄芪汤,,,guideline,GL-CONST-2024|GL-IBS-2025,complete
