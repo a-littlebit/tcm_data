@@ -10,7 +10,7 @@ from kg_build import build, build_edges, build_nodes, load_sources, validate
 def test_node_counts_and_ids():
     nodes = build_nodes(load_sources())
     assert len(nodes["asymptom"]) == 14
-    assert len(nodes["bsymptom"]) == 781
+    assert len(nodes["bsymptom"]) == 888
     assert len(nodes["disease"]) == 19
     assert "guideline_syndrome" not in nodes
     assert len(nodes["syndrome"]) == 154
@@ -66,7 +66,7 @@ def test_edge_counts():
     _, edges = _all()
     assert "same_as" not in edges
     assert len(edges["projects_to"]) == 81
-    assert len(edges["has_symptom"]) == 1826
+    assert len(edges["has_symptom"]) == 2007
     assert len(edges["has_syndrome"]) == 97
     assert len(edges["approx_of"]) == 30
     assert len(edges["has_manifestation"]) == 43
@@ -130,8 +130,8 @@ def test_validate_passes_and_reports_counts():
     report = validate(nodes, edges)
     assert report["ok"] is True
     assert report["errors"] == []
-    assert report["counts"]["nodes"] == 1978
-    assert report["counts"]["edges"] == 6268
+    assert report["counts"]["nodes"] == 2085
+    assert report["counts"]["edges"] == 6449
 
 
 def test_all_guideline_syndromes_have_symptom_edges():
@@ -226,8 +226,8 @@ def test_build_writes_files_and_is_deterministic(tmp_path):
         assert (tmp_path / "a" / name).read_bytes() == (tmp_path / "b" / name).read_bytes()
     assert (tmp_path / "a" / "manifest.json").exists()
     assert (tmp_path / "a" / "validation.json").exists()
-    assert first["counts"]["nodes"] == 1978
-    assert first["counts"]["edges"] == 6268
+    assert first["counts"]["nodes"] == 2085
+    assert first["counts"]["edges"] == 6449
 
 
 def test_no_review_status_in_headers(tmp_path):

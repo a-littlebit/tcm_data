@@ -109,6 +109,28 @@ def check(repo_root: Path) -> list[str]:
                 errors.append(
                     f"similarity 引用不存在的 SoFDA 证型: {row['sofda_syndrome_id']}"
                 )
+
+    additions_path = repo_root / "data/curated/pending_review/guideline_symptom_atom_additions.csv"
+    if not additions_path.exists():
+        errors.append("缺少文件: guideline_symptom_atom_additions.csv")
+    else:
+        header, additions = _read(additions_path)
+        expected = ["atom", "normalized_from", "category", "a_layer", "source_ids",
+                    "basis", "复核状态", "复核意见"]
+        if header != expected:
+            errors.append(f"guideline_symptom_atom_additions.csv 表头不一致: {header}")
+        atoms = [row["atom"] for row in additions]
+        if len(atoms) != len(set(atoms)):
+            errors.append("新增原子 atom 重复")
+        for row in additions:
+            if row["category"] not in {"症状", "舌象", "脉象"}:
+                errors.append(f"新增原子类别非法: {row['atom']} {row['category']}")
+            if not row["source_ids"]:
+                errors.append(f"新增原子缺少来源: {row['atom']}")
+        used = {row["b_atom"] for row in tables.get("symptoms", [])}
+        for row in additions:
+            if row["atom"] not in used:
+                errors.append(f"新增原子没有症状边: {row['atom']}")
     return errors
 
 

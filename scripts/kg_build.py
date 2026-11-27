@@ -49,6 +49,7 @@ SOURCE_PATHS = {
     "guideline_syndrome_nodes": "official/guideline/guideline_syndrome_nodes.csv",
     "guideline_syndrome_similarity": "curated/pending_review/guideline_syndrome_similarity.csv",
     "guideline_syndrome_symptoms": "curated/pending_review/guideline_syndrome_symptoms.csv",
+    "guideline_symptom_atom_additions": "curated/pending_review/guideline_symptom_atom_additions.csv",
     "guideline_syndrome_formulas": "curated/pending_review/guideline_syndrome_formulas.csv",
     "guideline_formula_herbs": "curated/pending_review/guideline_formula_herbs.csv",
     "formula_nodes": "generated/formula/nodes_formula.csv",
@@ -162,17 +163,17 @@ EDGE_ENDPOINTS: dict[str, tuple[str, str]] = {
 }
 
 BASELINE: dict[str, int] = {
-    "nodes": 1978,
-    "edges": 6268,
+    "nodes": 2085,
+    "edges": 6449,
     "asymptom": 14,
-    "bsymptom": 781,
+    "bsymptom": 888,
     "disease": 19,
     "syndrome": 154,
     "formula": 390,
     "herb": 607,
     "contraindication_rule": 13,
     "projects_to": 81,
-    "has_symptom": 1826,
+    "has_symptom": 2007,
     "has_manifestation": 43,
     "has_syndrome": 97,
     "approx_of": 30,
@@ -259,16 +260,19 @@ def build_nodes(src: dict[str, list[dict[str, str]]]) -> dict[str, list[Row]]:
 
     atom_layers = _atom_layers(src)
     pseudo_atoms = _unparsed_atoms(src["draft"])
-    all_atoms = (_draft_atoms(src["draft"]) - pseudo_atoms) | {
-        row["拟原子词"] for row in src["annotations"]
-    }
+    guideline_atoms = {row["atom"] for row in src["guideline_symptom_atom_additions"]}
+    all_atoms = (
+        _draft_atoms(src["draft"]) - pseudo_atoms
+    ) | {row["拟原子词"] for row in src["annotations"]} | guideline_atoms
     bsymptom = sorted(
         (
             {
                 "id": f"B:{atom}",
                 "name": atom,
                 "category": _category(atom),
-                "source_layer": _source_layer(atom, atom_layers),
+                "source_layer": (
+                    "guideline" if atom in guideline_atoms else _source_layer(atom, atom_layers)
+                ),
             }
             for atom in all_atoms
         ),
