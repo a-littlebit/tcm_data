@@ -14,8 +14,8 @@ def test_node_counts_and_ids():
     assert len(nodes["disease"]) == 19
     assert "guideline_syndrome" not in nodes
     assert len(nodes["syndrome"]) == 154
-    assert len(nodes["formula"]) == 390
-    assert len(nodes["herb"]) == 609
+    assert len(nodes["formula"]) == 391
+    assert len(nodes["herb"]) == 615
     assert len(nodes["contraindication_rule"]) == 13
 
     b_ids = {n["id"] for n in nodes["bsymptom"]}
@@ -71,8 +71,8 @@ def test_edge_counts():
     assert len(edges["approx_of"]) == 30
     assert len(edges["has_manifestation"]) == 43
     assert len(edges["tcm_name_of"]) == 19
-    assert len(edges["recommends"]) == 474
-    assert len(edges["contains"]) == 3652
+    assert len(edges["recommends"]) == 479
+    assert len(edges["contains"]) == 3667
     assert len(edges["has_herb"]) == 53
 
 
@@ -130,8 +130,8 @@ def test_validate_passes_and_reports_counts():
     report = validate(nodes, edges)
     assert report["ok"] is True
     assert report["errors"] == []
-    assert report["counts"]["nodes"] == 2100
-    assert report["counts"]["edges"] == 6600
+    assert report["counts"]["nodes"] == 2107
+    assert report["counts"]["edges"] == 6620
 
 
 def test_all_guideline_syndromes_have_symptom_edges():
@@ -226,8 +226,8 @@ def test_build_writes_files_and_is_deterministic(tmp_path):
         assert (tmp_path / "a" / name).read_bytes() == (tmp_path / "b" / name).read_bytes()
     assert (tmp_path / "a" / "manifest.json").exists()
     assert (tmp_path / "a" / "validation.json").exists()
-    assert first["counts"]["nodes"] == 2100
-    assert first["counts"]["edges"] == 6600
+    assert first["counts"]["nodes"] == 2107
+    assert first["counts"]["edges"] == 6620
 
 
 def test_no_review_status_in_headers(tmp_path):

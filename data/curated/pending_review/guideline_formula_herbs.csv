@@ -68,9 +68,11 @@ FormulaG:化肝煎合左金丸,化肝煎合左金丸,青皮,3,GL-CAG-2025
 FormulaG:化肝煎合左金丸,化肝煎合左金丸,丹皮,4,GL-CNAG-2025
 FormulaG:化肝煎合左金丸,化肝煎合左金丸,丹皮,4,GL-WT-2024
 FormulaG:化肝煎合左金丸,化肝煎合左金丸,陈皮,4,GL-CAG-2025
+FormulaG:化肝煎合左金丸,化肝煎合左金丸,牡丹皮,4,GL-PU-2025
 FormulaG:化肝煎合左金丸,化肝煎合左金丸,栀子,5,GL-CNAG-2025
 FormulaG:化肝煎合左金丸,化肝煎合左金丸,栀子,5,GL-WT-2024
 FormulaG:化肝煎合左金丸,化肝煎合左金丸,泽泻,5,GL-CAG-2025
+FormulaG:化肝煎合左金丸,化肝煎合左金丸,炒栀子,5,GL-PU-2025
 FormulaG:化肝煎合左金丸,化肝煎合左金丸,泽泻,6,GL-CNAG-2025
 FormulaG:化肝煎合左金丸,化肝煎合左金丸,泽泻,6,GL-WT-2024
 FormulaG:化肝煎合左金丸,化肝煎合左金丸,浙贝母,6,GL-CAG-2025
@@ -80,6 +82,7 @@ FormulaG:化肝煎合左金丸,化肝煎合左金丸,白芍,7,GL-CAG-2025
 FormulaG:化肝煎合左金丸,化肝煎合左金丸,黄连,8,GL-CNAG-2025
 FormulaG:化肝煎合左金丸,化肝煎合左金丸,黄连,8,GL-WT-2024
 FormulaG:化肝煎合左金丸,化肝煎合左金丸,黄连,8,GL-CAG-2025
+FormulaG:化肝煎合左金丸,化肝煎合左金丸,萸黄连,8,GL-PU-2025
 FormulaG:化肝煎合左金丸,化肝煎合左金丸,吴茱萸,9,GL-CNAG-2025
 FormulaG:化肝煎合左金丸,化肝煎合左金丸,吴茱萸,9,GL-WT-2024
 FormulaG:化肝煎合左金丸,化肝煎合左金丸,吴茱萸,9,GL-CAG-2025
@@ -243,6 +246,7 @@ FormulaG:柴胡疏肝散,柴胡疏肝散,柴胡,1,GL-WX-2015
 FormulaG:柴胡疏肝散,柴胡疏肝散,陈皮,1,GL-FD-2025
 FormulaG:柴胡疏肝散,柴胡疏肝散,柴胡,1,GL-GERD-2025
 FormulaG:柴胡疏肝散,柴胡疏肝散,柴胡,1,GL-CAG-2025
+FormulaG:柴胡疏肝散,柴胡疏肝散,北柴胡,1,GL-PU-2025
 FormulaG:柴胡疏肝散,柴胡疏肝散,白芍,2,GL-PM-2023
 FormulaG:柴胡疏肝散,柴胡疏肝散,枳壳,2,GL-FT-2023
 FormulaG:柴胡疏肝散,柴胡疏肝散,香附,2,GL-CNAG-2025
@@ -251,6 +255,7 @@ FormulaG:柴胡疏肝散,柴胡疏肝散,香附,2,GL-WX-2015
 FormulaG:柴胡疏肝散,柴胡疏肝散,柴胡,2,GL-FD-2025
 FormulaG:柴胡疏肝散,柴胡疏肝散,白芍,2,GL-GERD-2025
 FormulaG:柴胡疏肝散,柴胡疏肝散,白芍,2,GL-CAG-2025
+FormulaG:柴胡疏肝散,柴胡疏肝散,醋香附,2,GL-PU-2025
 FormulaG:柴胡疏肝散,柴胡疏肝散,枳壳,3,GL-PM-2023
 FormulaG:柴胡疏肝散,柴胡疏肝散,香附,3,GL-FT-2023
 FormulaG:柴胡疏肝散,柴胡疏肝散,川芎,3,GL-CNAG-2025
@@ -275,6 +280,7 @@ FormulaG:柴胡疏肝散,柴胡疏肝散,枳壳,5,GL-WX-2015
 FormulaG:柴胡疏肝散,柴胡疏肝散,枳壳,5,GL-FD-2025
 FormulaG:柴胡疏肝散,柴胡疏肝散,香附,5,GL-GERD-2025
 FormulaG:柴胡疏肝散,柴胡疏肝散,香附,5,GL-CAG-2025
+FormulaG:柴胡疏肝散,柴胡疏肝散,麸炒枳壳,5,GL-PU-2025
 FormulaG:柴胡疏肝散,柴胡疏肝散,香附,6,GL-PM-2023
 FormulaG:柴胡疏肝散,柴胡疏肝散,川芎,6,GL-FT-2023
 FormulaG:柴胡疏肝散,柴胡疏肝散,白芍,6,GL-CNAG-2025
@@ -283,6 +289,7 @@ FormulaG:柴胡疏肝散,柴胡疏肝散,白芍,6,GL-WX-2015
 FormulaG:柴胡疏肝散,柴胡疏肝散,芍药,6,GL-FD-2025
 FormulaG:柴胡疏肝散,柴胡疏肝散,川芎,6,GL-GERD-2025
 FormulaG:柴胡疏肝散,柴胡疏肝散,陈皮,6,GL-CAG-2025
+FormulaG:柴胡疏肝散,柴胡疏肝散,炒白芍,6,GL-PU-2025
 FormulaG:柴胡疏肝散,柴胡疏肝散,川芎,7,GL-PM-2023
 FormulaG:柴胡疏肝散,柴胡疏肝散,甘草,7,GL-FT-2023
 FormulaG:柴胡疏肝散,柴胡疏肝散,炙甘草,7,GL-CNAG-2025
@@ -328,6 +335,13 @@ FormulaG:温胆汤合半夏厚朴汤,温胆汤合半夏厚朴汤,竹茹,5,GL-GER
 FormulaG:温胆汤合半夏厚朴汤,温胆汤合半夏厚朴汤,炒枳实,6,GL-GERD-2025
 FormulaG:温胆汤合半夏厚朴汤,温胆汤合半夏厚朴汤,厚朴,7,GL-GERD-2025
 FormulaG:温胆汤合半夏厚朴汤,温胆汤合半夏厚朴汤,苏叶,8,GL-GERD-2025
+FormulaG:王氏连朴饮,王氏连朴饮,姜黄连,1,GL-PU-2025
+FormulaG:王氏连朴饮,王氏连朴饮,厚朴,2,GL-PU-2025
+FormulaG:王氏连朴饮,王氏连朴饮,石菖蒲,3,GL-PU-2025
+FormulaG:王氏连朴饮,王氏连朴饮,法半夏,4,GL-PU-2025
+FormulaG:王氏连朴饮,王氏连朴饮,焦栀子,5,GL-PU-2025
+FormulaG:王氏连朴饮,王氏连朴饮,淡豆豉,6,GL-PU-2025
+FormulaG:王氏连朴饮,王氏连朴饮,芦根,7,GL-PU-2025
 FormulaG:痛泻要方,痛泻要方,白术,1,GL-XE-2023
 FormulaG:痛泻要方,痛泻要方,白术,1,GL-IBS-2025
 FormulaG:痛泻要方,痛泻要方,白芍,2,GL-XE-2023
@@ -532,6 +546,7 @@ FormulaG:黄土汤,黄土汤,黄芩,6,GL-BX-2021
 FormulaG:黄土汤,黄土汤,灶心黄土,7,GL-BX-2021
 FormulaG:黄芪建中汤,黄芪建中汤,黄芪,1,GL-WT-2024
 FormulaG:黄芪建中汤,黄芪建中汤,生黄芪,1,GL-CAG-2025
+FormulaG:黄芪建中汤,黄芪建中汤,炙黄芪,1,GL-PU-2025
 FormulaG:黄芪建中汤,黄芪建中汤,桂枝,2,GL-WT-2024
 FormulaG:黄芪建中汤,黄芪建中汤,桂枝,2,GL-CAG-2025
 FormulaG:黄芪建中汤,黄芪建中汤,白芍,3,GL-WT-2024

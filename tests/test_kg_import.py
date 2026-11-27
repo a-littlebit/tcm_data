@@ -16,16 +16,16 @@ def test_cast_rows_converts_int_and_empty_to_none():
 def test_load_build_matches_manifest(tmp_path):
     build(tmp_path)
     manifest, nodes, edges = load_build(tmp_path)
-    assert manifest["counts"]["nodes"] == 2100
-    assert sum(len(v) for v in nodes.values()) == 2100
-    assert sum(len(v) for v in edges.values()) == 6600
+    assert manifest["counts"]["nodes"] == 2107
+    assert sum(len(v) for v in nodes.values()) == 2107
+    assert sum(len(v) for v in edges.values()) == 6620
 
 
 def test_main_dry_run_needs_no_password(tmp_path, monkeypatch, capsys):
     build(tmp_path)
     monkeypatch.delenv("NEO4J_PASSWORD", raising=False)
     assert main(["--build", str(tmp_path), "--dry-run"]) == 0
-    assert "2100" in capsys.readouterr().out
+    assert "2107" in capsys.readouterr().out
 
 
 def test_import_plan_excludes_removed_types():

@@ -163,14 +163,14 @@ EDGE_ENDPOINTS: dict[str, tuple[str, str]] = {
 }
 
 BASELINE: dict[str, int] = {
-    "nodes": 2100,
-    "edges": 6600,
+    "nodes": 2107,
+    "edges": 6620,
     "asymptom": 14,
     "bsymptom": 901,
     "disease": 19,
     "syndrome": 154,
-    "formula": 390,
-    "herb": 609,
+    "formula": 391,
+    "herb": 615,
     "contraindication_rule": 13,
     "projects_to": 81,
     "has_symptom": 2151,
@@ -178,8 +178,8 @@ BASELINE: dict[str, int] = {
     "has_syndrome": 97,
     "approx_of": 30,
     "tcm_name_of": 19,
-    "recommends": 474,
-    "contains": 3652,
+    "recommends": 479,
+    "contains": 3667,
     "has_herb": 53,
 }
 
