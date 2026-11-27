@@ -1,5 +1,5 @@
 import csv, re, os, collections
-BASE = r"d:\workspace\src\tcm\tcm_data"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(BASE,*a)
 
 # ---------- 规则数据 ----------
