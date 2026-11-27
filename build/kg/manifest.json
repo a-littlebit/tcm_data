@@ -1,9 +1,29 @@
 {
-  "generated_at": "2026-11-27T07:11:24.343179+00:00",
-  "source_commit": "ccb96c8e66e6c3286f669c2ce3987a990f72344f",
+  "generated_at": "2026-11-27T07:25:50.762557+00:00",
+  "source_commit": "8dc760eaef7d2ae38f35a90e3aaccdf0ee31de5a",
   "git_dirty": true,
   "python_version": "3.13.14",
   "counts": {
+    "nodes": 1978,
+    "edges": 6268,
+    "asymptom": 14,
+    "bsymptom": 781,
+    "disease": 19,
+    "syndrome": 154,
+    "formula": 390,
+    "herb": 607,
+    "contraindication_rule": 13,
+    "projects_to": 81,
+    "has_symptom": 1826,
+    "has_manifestation": 43,
+    "has_syndrome": 97,
+    "approx_of": 30,
+    "tcm_name_of": 19,
+    "recommends": 470,
+    "contains": 3649,
+    "has_herb": 53
+  },
+  "baseline": {
     "nodes": 1978,
     "edges": 5739,
     "asymptom": 14,
@@ -23,51 +43,31 @@
     "contains": 3649,
     "has_herb": 53
   },
-  "baseline": {
-    "nodes": 1966,
-    "edges": 5649,
-    "asymptom": 14,
-    "bsymptom": 781,
-    "disease": 19,
-    "syndrome": 154,
-    "formula": 386,
-    "herb": 599,
-    "contraindication_rule": 13,
-    "projects_to": 81,
-    "has_symptom": 1327,
-    "has_manifestation": 43,
-    "has_syndrome": 97,
-    "approx_of": 0,
-    "tcm_name_of": 19,
-    "recommends": 448,
-    "contains": 3581,
-    "has_herb": 53
-  },
   "delta": {
-    "nodes": 12,
-    "edges": 90,
+    "nodes": 0,
+    "edges": 529,
     "asymptom": 0,
     "bsymptom": 0,
     "disease": 0,
     "syndrome": 0,
-    "formula": 4,
-    "herb": 8,
+    "formula": 0,
+    "herb": 0,
     "contraindication_rule": 0,
     "projects_to": 0,
-    "has_symptom": 0,
+    "has_symptom": 499,
     "has_manifestation": 0,
     "has_syndrome": 0,
-    "approx_of": 0,
+    "approx_of": 30,
     "tcm_name_of": 0,
-    "recommends": 22,
-    "contains": 68,
+    "recommends": 0,
+    "contains": 0,
     "has_herb": 0
   },
   "files": [
     {
       "path": "edges_approx_of.csv",
-      "rows": 0,
-      "sha256": "0cb50e01d36c2105330243a384fb0c78a6b8387b720f1d8a51effe74e7f67ee9"
+      "rows": 30,
+      "sha256": "0b3d932e2015400448b0e1a127f9f90b49ac08895614df69150e8e858c679776"
     },
     {
       "path": "edges_contains.csv",
@@ -86,8 +86,8 @@
     },
     {
       "path": "edges_has_symptom.csv",
-      "rows": 1327,
-      "sha256": "e9f1501d9c5ac4bbd3367946ec3bf1a1b7f3e3b338255355c37d0c170680f662"
+      "rows": 1826,
+      "sha256": "fb4f9a3514dcbb5dff5234c3b434cc6486b1d00c11e0ab27d329134beca78d30"
     },
     {
       "path": "edges_has_syndrome.csv",
