@@ -91,6 +91,7 @@ NODE_FILES: dict[str, tuple[str, list[str]]] = {
             "ingredient",
             "usage",
             "source",
+            "source_url",
         ],
     ),
     "herb": (
@@ -369,6 +370,7 @@ def build_nodes(src: dict[str, list[dict[str, str]]]) -> dict[str, list[Row]]:
                 "ingredient": _formula_info(row["Formula_ID"], "ingredient"),
                 "usage": _formula_info(row["Formula_ID"], "usage"),
                 "source": _formula_info(row["Formula_ID"], "source"),
+                "source_url": _formula_info(row["Formula_ID"], "source_url"),
             }
             for row in src["formula_nodes"]
             if row["Formula_ID"] in formula_ids
@@ -394,6 +396,7 @@ def build_nodes(src: dict[str, list[dict[str, str]]]) -> dict[str, list[Row]]:
                 "ingredient": _formula_info(formula_id, "ingredient"),
                 "usage": _formula_info(formula_id, "usage"),
                 "source": _formula_info(formula_id, "source"),
+                "source_url": _formula_info(formula_id, "source_url"),
             },
         )
         if row["composition_status"] == "missing":

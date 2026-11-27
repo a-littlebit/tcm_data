@@ -129,7 +129,7 @@ uv run pytest
 | `BSymptom` | `nodes_bsymptom.csv` | `id` | `id, name, category, source_layer` | 901 | `B:舌淡苔薄白`、`B:脉沉细弱` |
 | `Disease` | `nodes_disease.csv` | `id` | `id, name, type` | 19 | `DIS-T-WT`、`DIS-W-FD` |
 | `Syndrome` | `nodes_syndrome.csv` | `id` | `id, name, aliases, location_pattern, nature_pattern, scope_classes, is_core, source_type, source_ids` | 154 | `Syndrome213`、`SyndromeG:肝胃不和证` |
-| `Formula` | `nodes_formula.csv` | `id` | `id, name, dosage_form, formula_type, composition_status, function, ingredient, usage, source` | 391 | `Formula388`、`FormulaG:...` |
+| `Formula` | `nodes_formula.csv` | `id` | `id, name, dosage_form, formula_type, composition_status, function, ingredient, usage, source, source_url` | 391 | `Formula388`、`FormulaG:...` |
 | `Herb` | `nodes_herb.csv` | `id` | `id, name, ingredient_type, aliases, pregnancy_use, toxicity, contraindication_source, contraindication_note, source_type, source_ids` | 615 | `H:桂枝` |
 | `ContraindicationRule` | `nodes_contraindication_rule.csv` | `id` | `id, type, herb_a, herb_b, severity, source, note` | 13 | `CR001` |
 
@@ -178,7 +178,8 @@ uv run pytest
 **Formula 的 `source`**
 
 - `source` 存文献来源（如《伤寒论》《温病条辨》），不再写 `SoFDA` 或指南 ID。
-- 当前 62 首被指南证型推荐的方剂已补齐 `function`、`ingredient`、`usage`、`source`；其余 SoFDA 方剂该四字段为空。
+- `source_url` 存证据链接：来自 web_2025 的统一为 `https://www.zhongyiku.cn/recipes`，单独检索的保留实际来源页面。
+- 当前 62 首被指南证型推荐的方剂已补齐 `function`、`ingredient`、`usage`、`source`、`source_url`；其余 SoFDA 方剂这些字段为空。
 - 数据来源追踪仍可由 ID 前缀（`Formula` / `FormulaG:`）和 `RECOMMENDS.guideline_id` 还原。
 
 **B 层原子的 `source_layer`**
@@ -232,7 +233,7 @@ uv run pytest
 | | `guideline_symptom_atom_additions.csv` | 指南新增 B 原子 |
 | | `guideline_syndrome_formulas.csv` | 指南证型 → 方剂 |
 | | `guideline_formula_herbs.csv` | 指南方剂 → 药味 |
-| | `guideline_formula_info_web.csv` | 62 首指南推荐方剂的功能主治、组成、用法、文献来源 |
+| | `guideline_formula_info_web.csv` | 62 首指南推荐方剂的功能主治、组成、用法、文献来源及证据链接 |
 | `generated/formula/` | `nodes_formula.csv`、`nodes_herb.csv` | 方剂、药味节点 |
 | | `edges_syndrome_formula.csv`、`edges_formula_herb.csv` | 证型-方剂、方剂-药味 |
 | `generated/contraindication/` | `herb_contraindication.csv`、`herb_alias.csv` | 禁忌规则、药味别名 |

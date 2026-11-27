@@ -55,7 +55,9 @@ def test_formula_info_fields():
     assert by_id["FormulaG:连朴饮"]["function"]
     assert by_id["FormulaG:连朴饮"]["ingredient"]
     assert by_id["FormulaG:连朴饮"]["usage"]
+    assert by_id["FormulaG:连朴饮"]["source_url"].startswith("http")
     assert sum(1 for n in nodes["formula"] if n["source"]) == 62
+    assert sum(1 for n in nodes["formula"] if n["source_url"]) == 62
 
 
 def test_syndrome_is_core_is_int():
@@ -190,6 +192,7 @@ def test_validate_rejects_missing_composition_with_contains():
             "ingredient": "",
             "usage": "",
             "source": "",
+            "source_url": "",
         }
     )
     broken_edges["contains"].append(
