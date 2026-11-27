@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-27T08:25:11.177016+00:00",
-  "source_commit": "ed9913ea2984864e164b2f927a7b15fe5f2ebea5",
-  "git_dirty": false,
+  "generated_at": "2026-11-27T08:29:35.808793+00:00",
+  "source_commit": "9aabff23393c3aa7b6001a0c83687fb6291e2a8c",
+  "git_dirty": true,
   "python_version": "3.13.14",
   "counts": {
     "nodes": 2107,
@@ -67,7 +67,7 @@
     {
       "path": "edges_approx_of.csv",
       "rows": 30,
-      "sha256": "0b3d932e2015400448b0e1a127f9f90b49ac08895614df69150e8e858c679776"
+      "sha256": "32de95362ca4d5ce5a8302bcd5579165b56ec7323c2e5f3a23dad78fa3e904ad"
     },
     {
       "path": "edges_contains.csv",
@@ -82,12 +82,12 @@
     {
       "path": "edges_has_manifestation.csv",
       "rows": 43,
-      "sha256": "89d815a58e9583c6c760dec648439877ed6793f2e5bd2fde676dc61eb89bd42d"
+      "sha256": "87766f83703297d5db5d92fe3e97b9f530f6a802320eaf0a3eb070a18224aebb"
     },
     {
       "path": "edges_has_symptom.csv",
       "rows": 2151,
-      "sha256": "9c1ce7e7723f3ebcb60ed005bf2a53ad114eb1a61793fd9a42d03d6e696960b9"
+      "sha256": "36bf6b7e9af91ec7f04a4abcee09c418ea4e97d9004c82a61abfd30aeb783598"
     },
     {
       "path": "edges_has_syndrome.csv",
@@ -102,7 +102,7 @@
     {
       "path": "edges_recommends.csv",
       "rows": 479,
-      "sha256": "d16071d4dae565cf4080ae8a88074e645de57d9ea58f1c8cba0761fe3c7ff4bb"
+      "sha256": "4e606dd791f5ab157b0e68d16107065308dc1444a591801092d19dfda47de438"
     },
     {
       "path": "edges_tcm_name_of.csv",
@@ -132,17 +132,17 @@
     {
       "path": "nodes_formula.csv",
       "rows": 391,
-      "sha256": "7ff82297bc01835e810256df91593044a314373c6b4891f3a9f1c2a9a13b68fb"
+      "sha256": "8f28dab7ab61ff003cc30405fb450d8e11665095de2d2b8bf3dbeffb3bff03b8"
     },
     {
       "path": "nodes_herb.csv",
       "rows": 615,
-      "sha256": "5125ff5c272929bda3dc36474c8955586e19b6e4074d9182372da07b0bfe469c"
+      "sha256": "13b4ad1b337dae6335aaba3262ced3ee073b7f3419b4882193ec236e7ca394a7"
     },
     {
       "path": "nodes_syndrome.csv",
       "rows": 154,
-      "sha256": "9a6fae8aa289a9474d286ea53789b3bcd81a9687381d2eb92cc6bc72f3df483d"
+      "sha256": "d80fcfe32737cc5f4a2fec7b6ffe06e892ed08d75c4b3878324efc0e1e7aed9d"
     }
   ]
 }
