@@ -45,6 +45,7 @@
 | `guideline_symptom_atom_additions.csv` | 121 | 指南原文归一后新增的 B 层原子，待复检 |
 | `guideline_syndrome_formulas.csv` | 110 | 指南证型 → 方剂推荐，含匹配方式与证据/推荐等级 |
 | `guideline_formula_herbs.csv` | 572 | 指南方剂的药味组成，供 `CONTAINS` 构建 |
+| `guideline_formula_info_web.csv` | 62 | 指南推荐方剂的功能主治、组成、用法、文献来源，待复核 |
 | `symptom_review_queue.csv` | 259 | 症状短语全量复核队列 |
 | `symptom_review_queue_core.csv` | 137 | 核心症状复核队列（旧版） |
 | `symptom_review_queue_core_v2.csv` | 137 | 核心症状复核队列修订版，当前以此为准 |
