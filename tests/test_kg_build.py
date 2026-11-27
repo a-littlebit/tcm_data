@@ -48,6 +48,16 @@ def test_atom_category_and_layer():
     assert by_name["胃脘胀痛"]["source_layer"] == "main"
 
 
+def test_formula_info_fields():
+    nodes = build_nodes(load_sources())
+    by_id = {n["id"]: n for n in nodes["formula"]}
+    assert "霍乱论" in by_id["FormulaG:连朴饮"]["source"]
+    assert by_id["FormulaG:连朴饮"]["function"]
+    assert by_id["FormulaG:连朴饮"]["ingredient"]
+    assert by_id["FormulaG:连朴饮"]["usage"]
+    assert sum(1 for n in nodes["formula"] if n["source"]) == 62
+
+
 def test_syndrome_is_core_is_int():
     nodes = build_nodes(load_sources())
     by_id = {n["id"]: n for n in nodes["syndrome"]}
@@ -175,9 +185,11 @@ def test_validate_rejects_missing_composition_with_contains():
             "name": "测试缺组成方",
             "dosage_form": "",
             "formula_type": "",
-            "source_type": "guideline",
-            "source_ids": "GL-TEST",
             "composition_status": "missing",
+            "function": "",
+            "ingredient": "",
+            "usage": "",
+            "source": "",
         }
     )
     broken_edges["contains"].append(

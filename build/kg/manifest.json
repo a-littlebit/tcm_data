@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-27T08:59:55.616493+00:00",
-  "source_commit": "14a3a49414fb27433ddfda1b9bdeb106ed1fd396",
-  "git_dirty": false,
+  "generated_at": "2026-11-27T11:23:45.046644+00:00",
+  "source_commit": "da37e5fc6dd950b6df9c7ab4dba2be6471a43f9a",
+  "git_dirty": true,
   "python_version": "3.13.14",
   "counts": {
     "nodes": 2107,
@@ -132,7 +132,7 @@
     {
       "path": "nodes_formula.csv",
       "rows": 391,
-      "sha256": "cf708f6057b932ebfe1d03a5d47450e96bfcae696b4732d8f5cbda97442b95ba"
+      "sha256": "b07d003962ee635cc15a6d4de54cd6204a7c672e5be3e63898520e139a44ade0"
     },
     {
       "path": "nodes_herb.csv",

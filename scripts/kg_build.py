@@ -53,6 +53,7 @@ SOURCE_PATHS = {
     "guideline_syndrome_formulas": "curated/pending_review/guideline_syndrome_formulas.csv",
     "guideline_formula_herbs": "curated/pending_review/guideline_formula_herbs.csv",
     "formula_nodes": "generated/formula/nodes_formula.csv",
+    "formula_info": "curated/pending_review/guideline_formula_info_web.csv",
     "herb_nodes": "generated/formula/nodes_herb.csv",
     "syndrome_formula": "generated/formula/edges_syndrome_formula.csv",
     "formula_herb": "generated/formula/edges_formula_herb.csv",
@@ -85,9 +86,11 @@ NODE_FILES: dict[str, tuple[str, list[str]]] = {
             "name",
             "dosage_form",
             "formula_type",
-            "source_type",
-            "source_ids",
             "composition_status",
+            "function",
+            "ingredient",
+            "usage",
+            "source",
         ],
     ),
     "herb": (
@@ -349,6 +352,11 @@ def build_nodes(src: dict[str, list[dict[str, str]]]) -> dict[str, list[Row]]:
         for row in src["guideline_syndrome_formulas"]
         if row["match_type"] in {"exact", "alias"} and row["formula_id"]
     }
+    formula_info = {row["formula_id"]: row for row in src["formula_info"]}
+
+    def _formula_info(formula_id: str, key: str) -> str:
+        return formula_info.get(formula_id, {}).get(key, "")
+
     formula = sorted(
         (
             {
@@ -356,9 +364,11 @@ def build_nodes(src: dict[str, list[dict[str, str]]]) -> dict[str, list[Row]]:
                 "name": row["Formula_name"],
                 "dosage_form": row["dosage_form"],
                 "formula_type": row["formula_type"],
-                "source_type": "sofda",
-                "source_ids": "SoFDA",
                 "composition_status": "complete",
+                "function": _formula_info(row["Formula_ID"], "function"),
+                "ingredient": _formula_info(row["Formula_ID"], "ingredient"),
+                "usage": _formula_info(row["Formula_ID"], "usage"),
+                "source": _formula_info(row["Formula_ID"], "source"),
             }
             for row in src["formula_nodes"]
             if row["Formula_ID"] in formula_ids
@@ -371,23 +381,23 @@ def build_nodes(src: dict[str, list[dict[str, str]]]) -> dict[str, list[Row]]:
         if row["match_type"] != "new":
             continue
         name = row["formula_name"]
+        formula_id = f"FormulaG:{name}"
         item = formula_by_guideline.setdefault(
             name,
             {
-                "id": f"FormulaG:{name}",
+                "id": formula_id,
                 "name": name,
                 "dosage_form": _dosage_form(name),
                 "formula_type": "传统剂型" if _dosage_form(name) else "",
-                "source_type": "guideline",
-                "source_ids": set(),
                 "composition_status": row["composition_status"],
+                "function": _formula_info(formula_id, "function"),
+                "ingredient": _formula_info(formula_id, "ingredient"),
+                "usage": _formula_info(formula_id, "usage"),
+                "source": _formula_info(formula_id, "source"),
             },
         )
-        item["source_ids"].add(row["guideline_id"])
         if row["composition_status"] == "missing":
             item["composition_status"] = "missing"
-    for item in formula_by_guideline.values():
-        item["source_ids"] = "|".join(sorted(item["source_ids"]))
     formula = sorted(formula + list(formula_by_guideline.values()), key=lambda row: row["id"])
 
     herb_names = {
