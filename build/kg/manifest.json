@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-27T11:37:36.651855+00:00",
-  "source_commit": "24965fa31786227d4a0a71d4d6541e870209a177",
-  "git_dirty": true,
+  "generated_at": "2026-11-27T11:39:24.193157+00:00",
+  "source_commit": "917aaf2057e4e7134f92982b63fc3428b2bb36cc",
+  "git_dirty": false,
   "python_version": "3.13.14",
   "counts": {
     "nodes": 2107,
