@@ -67,9 +67,9 @@ DIS-T-OT,呕吐,GL-OT-2008,OT-S2,痰饮内阻证,Syndrome31,湿痰证,L1_near,si
 DIS-T-OT,呕吐,GL-OT-2008,OT-S3,肝气犯胃证,Syndrome279,肝胃不和证,L1_near,single,approved
 DIS-T-OT,呕吐,GL-OT-2008,OT-S4,脾胃虚寒证,Syndrome213,脾胃阳虚证,L1_near,single,approved
 DIS-T-OT,呕吐,GL-OT-2008,OT-S5,胃阴不足证,Syndrome203,胃阴虚证,L1_near,single,approved
-DIS-T-WX,胃下垂,GL-WX-2015,WX-S1,脾虚气陷证,Syndrome208,脾气下陷证,L1_near,single,approved
-DIS-T-WX,胃下垂,GL-WX-2015,WX-S2,脾胃虚弱证,Syndrome200,脾气虚证,L1_near,single,approved
-DIS-T-WX,胃下垂,GL-WX-2015,WX-S3,肝胃不和证,Syndrome279,肝胃不和证,L1_exact,single,approved
+DIS-T-WX,胃下垂,GL-WX-2023,WX-S1,脾虚气陷证,Syndrome208,脾气下陷证,L1_near,single,approved
+DIS-T-WX,胃下垂,GL-WX-2023,WX-S2,脾胃虚弱证,Syndrome200,脾气虚证,L1_near,single,approved
+DIS-T-WX,胃下垂,GL-WX-2023,WX-S3,肝胃不和证,Syndrome279,肝胃不和证,L1_exact,single,approved
 DIS-T-BX,便血,GL-BX-2021,BX-S1,肠道湿热证,Syndrome172,大肠湿热证,L1_near,single,approved
 DIS-T-BX,便血,GL-BX-2021,BX-S2,脾胃虚寒证,Syndrome213,脾胃阳虚证,L1_near,single,approved
 DIS-T-BX,便血,GL-BX-2021,BX-S3,气不摄血证,Syndrome209,脾不统血证,L1_near,single,approved

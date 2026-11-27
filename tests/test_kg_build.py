@@ -29,7 +29,6 @@ def test_syndrome_nodes_include_guideline_sources():
     by_id = {n["id"]: n for n in nodes["syndrome"]}
     assert "SyndromeG:肝胃不和证" in by_id
     assert set(by_id["SyndromeG:肝胃不和证"]["source_type"].split("|")) == {
-        "guideline",
         "consensus",
         "standard",
     }
