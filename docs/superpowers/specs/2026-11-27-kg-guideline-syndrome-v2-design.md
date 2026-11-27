@@ -149,6 +149,7 @@ v2 的目标：
 | `curated/pending_review/guideline_syndrome_similarity.csv` | 一行一个（指南证型，SoFDA 证型） | `syndrome_id, sofda_syndrome_id, sofda_syndrome_name, relation, confidence, basis, note, 复核状态, 复核意见` |
 | `curated/pending_review/guideline_syndrome_symptoms.csv` | 一行一个（指南证型，原文片段，B 原子） | `syndrome_id, guideline_id, original_phrase, split_segment, b_atom, a_layer, role, basis, confidence, note, 复核状态, 复核意见` |
 | `curated/pending_review/guideline_syndrome_formulas.csv` | 一行一个（指南证型，方名） | `syndrome_id, guideline_id, formula_name, formula_id, match_type, composition_text, composition_status, evidence_level, recommendation_level, note, 复核状态, 复核意见` |
+| `curated/pending_review/guideline_formula_herbs.csv` | 一行一个（方剂，药味） | `formula_id, formula_name, herb_name, position, source_ids`；`composition_text` 存原文，本表存结构化药味，供 `CONTAINS` 构建使用 |
 
 `relation` 枚举：`同义`、`高度近义`、`部分近似`、`不同`。只有前两种生成 `APPROX_OF`。
 
