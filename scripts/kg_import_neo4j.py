@@ -31,6 +31,7 @@ EDGE_TYPES = {
     "tcm_name_of": "TCM_NAME_OF",
     "recommends": "RECOMMENDS",
     "contains": "CONTAINS",
+    "has_herb": "HAS_HERB",
 }
 
 INT_FIELDS = {

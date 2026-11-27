@@ -77,7 +77,19 @@ NODE_FILES: dict[str, tuple[str, list[str]]] = {
         ],
     ),
     "formula": ("nodes_formula.csv", ["id", "name", "dosage_form", "formula_type"]),
-    "herb": ("nodes_herb.csv", ["id", "name", "ingredient_type", "aliases"]),
+    "herb": (
+        "nodes_herb.csv",
+        [
+            "id",
+            "name",
+            "ingredient_type",
+            "aliases",
+            "pregnancy_use",
+            "toxicity",
+            "contraindication_source",
+            "contraindication_note",
+        ],
+    ),
     "contraindication_rule": (
         "nodes_contraindication_rule.csv",
         ["id", "type", "herb_a", "herb_b", "severity", "source", "note"],
@@ -109,6 +121,10 @@ EDGE_FILES: dict[str, tuple[str, list[str]]] = {
         "edges_contains.csv",
         ["from_id", "to_id", "position", "ingredient_type"],
     ),
+    "has_herb": (
+        "edges_has_herb.csv",
+        ["from_id", "to_id", "side", "category"],
+    ),
 }
 
 EDGE_ENDPOINTS: dict[str, tuple[str, str]] = {
@@ -121,11 +137,12 @@ EDGE_ENDPOINTS: dict[str, tuple[str, str]] = {
     "tcm_name_of": ("disease", "disease"),
     "recommends": ("syndrome", "formula"),
     "contains": ("formula", "herb"),
+    "has_herb": ("contraindication_rule", "herb"),
 }
 
 BASELINE: dict[str, int] = {
-    "nodes": 2046,
-    "edges": 5250,
+    "nodes": 1918,
+    "edges": 5303,
     "asymptom": 14,
     "bsymptom": 781,
     "disease": 19,
@@ -133,7 +150,7 @@ BASELINE: dict[str, int] = {
     "syndrome": 99,
     "formula": 338,
     "herb": 579,
-    "contraindication_rule": 141,
+    "contraindication_rule": 13,
     "projects_to": 81,
     "has_symptom": 1327,
     "has_manifestation": 43,
@@ -143,10 +160,11 @@ BASELINE: dict[str, int] = {
     "tcm_name_of": 19,
     "recommends": 369,
     "contains": 3262,
+    "has_herb": 53,
 }
 
 ROLE_VALUES = {"主症", "次症", "舌脉"}
-RULE_TYPES = {"十八反", "十九畏", "妊娠禁用", "妊娠慎用", "有毒", "小毒"}
+PAIR_RULE_TYPES = {"十八反", "十九畏"}
 
 
 def load_sources() -> dict[str, list[dict[str, str]]]:
@@ -194,6 +212,21 @@ def _source_layer(atom: str, atom_layers: dict[str, set[str]]) -> str:
         if layer in values:
             return layer
     return "unknown"
+
+
+def _category_map(alias_rows: list[dict[str, str]]) -> dict[str, set[str]]:
+    mapping: dict[str, set[str]] = defaultdict(set)
+    for row in alias_rows:
+        mapping[row["规范名"]].add(row["原始名"])
+    return mapping
+
+
+def _expand_herb(
+    name: str,
+    category_map: dict[str, set[str]],
+    herb_names: set[str],
+) -> set[str]:
+    return (set(category_map.get(name, {name})) - {""}) & herb_names
 
 
 def build_nodes(src: dict[str, list[dict[str, str]]]) -> dict[str, list[Row]]:
@@ -297,6 +330,23 @@ def build_nodes(src: dict[str, list[dict[str, str]]]) -> dict[str, list[Row]]:
     alias_map: dict[str, set[str]] = defaultdict(set)
     for row in src["herb_alias"]:
         alias_map[row["规范名"]].add(row["原始名"])
+    category_map = _category_map(src["herb_alias"])
+
+    pregnancy: dict[str, set[str]] = defaultdict(set)
+    toxicity: dict[str, set[str]] = defaultdict(set)
+    contra_source: dict[str, set[str]] = defaultdict(set)
+    contra_note: dict[str, set[str]] = defaultdict(set)
+    for row in src["rules"]:
+        if row["herb_b"]:
+            continue
+        for name in _expand_herb(row["herb_a"], category_map, herb_names):
+            if row["type"] in {"妊娠禁用", "妊娠慎用"}:
+                pregnancy[name].add(row["type"])
+            if row["type"] in {"有毒", "小毒"}:
+                toxicity[name].add(row["type"])
+            contra_source[name].add(row["source"])
+            contra_note[name].add(row["note"])
+
     herb_by_name: dict[str, Row] = {}
     for row in src["herb_nodes"]:
         name = row["herb_name"]
@@ -307,22 +357,41 @@ def build_nodes(src: dict[str, list[dict[str, str]]]) -> dict[str, list[Row]]:
             "name": name,
             "ingredient_type": row["ingredient_type"],
             "aliases": "；".join(sorted(alias_map.get(name, set()))),
+            "pregnancy_use": (
+                "禁用"
+                if "妊娠禁用" in pregnancy.get(name, set())
+                else ("慎用" if "妊娠慎用" in pregnancy.get(name, set()) else "")
+            ),
+            "toxicity": (
+                "有毒"
+                if "有毒" in toxicity.get(name, set())
+                else ("小毒" if "小毒" in toxicity.get(name, set()) else "")
+            ),
+            "contraindication_source": "；".join(sorted(contra_source.get(name, set()))),
+            "contraindication_note": "；".join(sorted(contra_note.get(name, set()))),
         }
     herb = sorted(herb_by_name.values(), key=lambda row: row["id"])
 
     rules = sorted(src["rules"], key=lambda row: (row["type"], row["herb_a"], row["herb_b"]))
-    contraindication_rule = [
-        {
-            "id": f"CR{index:03d}",
-            "type": row["type"],
-            "herb_a": row["herb_a"],
-            "herb_b": row["herb_b"],
-            "severity": row["severity"],
-            "source": row["source"],
-            "note": row["note"],
-        }
-        for index, row in enumerate(rules, 1)
-    ]
+    contraindication_rule: list[Row] = []
+    for index, row in enumerate(rules, 1):
+        if not row["herb_b"]:
+            continue
+        side_a = _expand_herb(row["herb_a"], category_map, herb_names)
+        side_b = _expand_herb(row["herb_b"], category_map, herb_names)
+        if not side_a or not side_b:
+            continue
+        contraindication_rule.append(
+            {
+                "id": f"CR{index:03d}",
+                "type": row["type"],
+                "herb_a": row["herb_a"],
+                "herb_b": row["herb_b"],
+                "severity": row["severity"],
+                "source": row["source"],
+                "note": row["note"],
+            }
+        )
 
     return {
         "asymptom": asymptom,
@@ -522,6 +591,25 @@ def build_edges(
             "CONTAINS",
         )
 
+    has_herb: dict[tuple, Row] = {}
+    category_map = _category_map(src["herb_alias"])
+    herb_names = {row["name"] for row in nodes["herb"]}
+    for rule in nodes["contraindication_rule"]:
+        for side, raw in (("A", rule["herb_a"]), ("B", rule["herb_b"])):
+            for name in _expand_herb(raw, category_map, herb_names):
+                item = {
+                    "from_id": rule["id"],
+                    "to_id": f"H:{name}",
+                    "side": side,
+                    "category": raw,
+                }
+                _put_edge(
+                    has_herb,
+                    (item["from_id"], item["to_id"]),
+                    item,
+                    "HAS_HERB",
+                )
+
     return {
         "projects_to": sorted(projects.values(), key=lambda row: row["from_id"]),
         "has_symptom": sorted(has_symptom.values(), key=lambda row: (row["from_id"], row["to_id"])),
@@ -537,6 +625,7 @@ def build_edges(
             contains.values(),
             key=lambda row: (row["from_id"], row["to_id"], int(row["position"])),
         ),
+        "has_herb": sorted(has_herb.values(), key=lambda row: (row["from_id"], row["to_id"])),
     }
 
 
@@ -619,10 +708,25 @@ def validate(
             errors.append(f"方剂没有组成: {formula['id']}")
 
     for rule in nodes["contraindication_rule"]:
-        if rule["type"] not in RULE_TYPES:
-            errors.append(f"禁忌规则类型非法: {rule['id']} {rule['type']}")
-        if rule["type"] not in {"十八反", "十九畏"} and rule["herb_b"]:
-            errors.append(f"单药规则不应有 herb_b: {rule['id']}")
+        if rule["type"] not in PAIR_RULE_TYPES:
+            errors.append(f"药对规则类型非法: {rule['id']} {rule['type']}")
+        if not rule["herb_b"]:
+            errors.append(f"药对规则缺少 herb_b: {rule['id']}")
+
+    rule_sides: dict[str, set[str]] = defaultdict(set)
+    for row in edges["has_herb"]:
+        if row["side"] not in {"A", "B"}:
+            errors.append(f"HAS_HERB side 非法: {row['from_id']} {row['side']}")
+        rule_sides[row["from_id"]].add(row["side"])
+    for rule in nodes["contraindication_rule"]:
+        if rule_sides.get(rule["id"]) != {"A", "B"}:
+            errors.append(f"药对规则没有连到两侧 Herb: {rule['id']}")
+
+    for herb in nodes["herb"]:
+        if herb["pregnancy_use"] not in {"", "禁用", "慎用"}:
+            errors.append(f"Herb pregnancy_use 非法: {herb['id']} {herb['pregnancy_use']}")
+        if herb["toxicity"] not in {"", "有毒", "小毒"}:
+            errors.append(f"Herb toxicity 非法: {herb['id']} {herb['toxicity']}")
 
     syndrome_ids = node_ids["syndrome"]
     for row in edges["same_as"] + edges["approx_of"]:

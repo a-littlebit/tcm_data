@@ -16,7 +16,7 @@ def test_node_counts_and_ids():
     assert len(nodes["syndrome"]) == 99
     assert len(nodes["formula"]) == 338
     assert len(nodes["herb"]) == 579
-    assert len(nodes["contraindication_rule"]) == 141
+    assert len(nodes["contraindication_rule"]) == 13
 
     b_ids = {n["id"] for n in nodes["bsymptom"]}
     assert "B:胃脘胀痛" in b_ids
@@ -60,6 +60,7 @@ def test_edge_counts():
     assert len(edges["tcm_name_of"]) == 19
     assert len(edges["recommends"]) == 369
     assert len(edges["contains"]) == 3262
+    assert len(edges["has_herb"]) == 53
 
 
 def test_annotation_projection_and_syndrome_edges():
@@ -87,13 +88,26 @@ def test_contains_only_herbs_and_endpoints_exist():
     assert all(e["ingredient_type"] == "herb" for e in edges["contains"])
 
 
+def test_has_herb_edges_and_herb_properties():
+    nodes, edges = _all()
+    assert len(edges["has_herb"]) == 53
+    herb_ids = {n["id"] for n in nodes["herb"]}
+    rule_ids = {n["id"] for n in nodes["contraindication_rule"]}
+    assert all(e["to_id"] in herb_ids for e in edges["has_herb"])
+    assert all(e["from_id"] in rule_ids for e in edges["has_herb"])
+    assert {e["side"] for e in edges["has_herb"]} == {"A", "B"}
+    assert all(n["herb_b"] for n in nodes["contraindication_rule"])
+    assert any(h["pregnancy_use"] == "禁用" for h in nodes["herb"])
+    assert any(h["toxicity"] == "有毒" for h in nodes["herb"])
+
+
 def test_validate_passes_and_reports_counts():
     nodes, edges = _all()
     report = validate(nodes, edges)
     assert report["ok"] is True
     assert report["errors"] == []
-    assert report["counts"]["nodes"] == 2046
-    assert report["counts"]["edges"] == 5250
+    assert report["counts"]["nodes"] == 1918
+    assert report["counts"]["edges"] == 5303
 
 
 def test_validate_rejects_missing_reference():
@@ -124,13 +138,13 @@ def test_build_writes_files_and_is_deterministic(tmp_path):
     first = build(tmp_path / "a")
     second = build(tmp_path / "b")
     names = sorted(f["path"] for f in first["files"])
-    assert len(names) == 17
+    assert len(names) == 18
     for name in names:
         assert (tmp_path / "a" / name).read_bytes() == (tmp_path / "b" / name).read_bytes()
     assert (tmp_path / "a" / "manifest.json").exists()
     assert (tmp_path / "a" / "validation.json").exists()
-    assert first["counts"]["nodes"] == 2046
-    assert first["counts"]["edges"] == 5250
+    assert first["counts"]["nodes"] == 1918
+    assert first["counts"]["edges"] == 5303
 
 
 def test_no_review_status_in_headers(tmp_path):

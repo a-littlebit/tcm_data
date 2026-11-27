@@ -26,7 +26,7 @@
 | 证型 | 99 | 脾胃 99 子图 |
 | 方剂 | 338 | 被 99 证型推荐的方剂 |
 | 药味 | 579 | 338 首方剂实际组成的中药药味（只收 `ingredient_type=herb`） |
-| 禁忌规则 | 141 | 24 条药对规则 + 117 条单药规则 |
+| 药对规则节点 | 13 | 只保留两侧都有 Herb 的药对；单药规则写入 Herb 属性 |
 
 ### 2.2 不入图
 
@@ -120,7 +120,7 @@ build/kg/
 | `generated/formula/nodes_herb.csv` | 药味节点，筛到 579 |
 | `generated/formula/edges_syndrome_formula.csv` | 369 条推荐边 |
 | `generated/formula/edges_formula_herb.csv` | 3262 条中药药味组成边（过滤 `ingredient_type=herb`） |
-| `generated/contraindication/herb_contraindication.csv` | 141 条规则 |
+| `generated/contraindication/herb_contraindication.csv` | 141 条规则源表；构建时保留 13 条药对、58 条单药属性 |
 | `generated/contraindication/herb_alias.csv` | 药味别名 |
 | `official/guideline/guideline_sources.csv` | 只做指南 ID 与来源校验 |
 | `generated/contraindication/formula_warnings.csv`、`generated/guideline/audit/*` | 只做交叉校验，不入图 |
@@ -129,7 +129,7 @@ build/kg/
 
 ## 5. Schema
 
-### 5.1 节点（8 类，2046 个）
+### 5.1 节点（8 类，1918 个）
 
 | 标签 | 文件 | 主键 | 字段 | 数量 | 示例 |
 |---|---|---|---|---|---|
@@ -139,18 +139,18 @@ build/kg/
 | `GuidelineSyndrome` | `nodes_guideline_syndrome.csv` | `id` | `id, name, guideline_id, source_url` | 75 | `GS:GL-FD-2025#FD-S1` |
 | `Syndrome` | `nodes_syndrome.csv` | `id` | `id, name, aliases, location_pattern, nature_pattern, scope_class, is_core` | 99 | `Syndrome213` |
 | `Formula` | `nodes_formula.csv` | `id` | `id, name, dosage_form, formula_type` | 338 | `Formula388` |
-| `Herb` | `nodes_herb.csv` | `id` | `id, name, ingredient_type, aliases` | 579 | `H:桂枝` |
-| `ContraindicationRule` | `nodes_contraindication_rule.csv` | `id` | `id, type, herb_a, herb_b, severity, source, note` | 141 | `CR001` |
+| `Herb` | `nodes_herb.csv` | `id` | `id, name, ingredient_type, aliases, pregnancy_use, toxicity, contraindication_source, contraindication_note` | 579 | `H:桂枝` |
+| `ContraindicationRule` | `nodes_contraindication_rule.csv` | `id` | `id, type, herb_a, herb_b, severity, source, note` | 13 | `CR001` |
 
 说明：
 
 - `BSymptom` 不存 `a_symptom_id`，A 投影只由 `PROJECTS_TO` 边表达，避免两处事实来源。
 - `BSymptom.source_layer` 由该原子所在证型的 `layer` 汇总：有 main 则 main，否则有 classical 则 classical，否则 excluded。
 - `GuidelineSyndrome.source_url`：approved 取事实来源的 `source_url`，deferred 取 deferred 表的 `source_url`。
-- `ContraindicationRule` 是查表实体，不建边；安全匹配由使用方按 `herb_a/herb_b` 加别名归并完成。
+- `ContraindicationRule` 只保留药对规则；通过 `HAS_HERB` 连到两侧已有 Herb，边属性 `side`（A/B）和 `category` 区分两侧。单药规则写入 Herb 的 `pregnancy_use/toxicity` 属性；没有对应 Herb 的规则丢弃。
 - 派生冗余字段 `in_99_subgraph`、`in_main_37`、`sofda_scope` 不入图。
 
-### 5.2 关系（9 类，5250 条）
+### 5.2 关系（10 类，5303 条）
 
 | 类型 | 方向 | 文件 | 唯一键 | 字段 | 数量 |
 |---|---|---|---|---|---|
@@ -163,6 +163,7 @@ build/kg/
 | `TCM_NAME_OF` | Disease→Disease | `edges_tcm_name_of.csv` | `from_id, to_id, subtype` | `from_id, to_id, subtype` | 19 |
 | `RECOMMENDS` | Syndrome→Formula | `edges_recommends.csv` | `from_id, to_id` | `from_id, to_id, source, ambiguous_name` | 369 |
 | `CONTAINS` | Formula→Herb | `edges_contains.csv` | `from_id, to_id, position` | `from_id, to_id, position, ingredient_type` | 3262 |
+| `HAS_HERB` | ContraindicationRule→Herb | `edges_has_herb.csv` | `from_id, to_id` | `from_id, to_id, side, category` | 53 |
 
 ### 5.3 ID 与 CSV 约定
 
@@ -189,14 +190,14 @@ build/kg/
    - 证型 99；
    - 方剂：只保留与 99 证型有推荐边的 338 首；
    - 药味：只保留这 338 首实际组成的中药药味 579 味（`ingredient_type=herb`）；5 个化学辅料和 7 条组成边不入图，原表保留；
-   - 规则 141。
+   - 规则：保留 13 条两侧都有 Herb 的药对规则；58 条单药规则写入 44 味 Herb 属性；11 条药对、59 条单药因无对应 Herb 丢弃。
 3. 构建关系：
    - `PROJECTS_TO`：78 条索引投影 + 3 条标注新增；
    - `HAS_SYMPTOM`：1208 条已解析边 + 119 条标注边；
    - `HAS_MANIFESTATION`：57 行折叠为 43 条病名-A 边；
    - `HAS_SYNDROME`：67 条 approved + 8 条 deferred；
    - `SAME_AS` 17、`APPROX_OF` 57；
-   - `TCM_NAME_OF` 19、`RECOMMENDS` 369、`CONTAINS` 3262。
+   - `TCM_NAME_OF` 19、`RECOMMENDS` 369、`CONTAINS` 3262、`HAS_HERB` 53。
 4. 应用排除集：26 个伪原子、8 条 dropped、319 全量证型、旧 TCM-SD 数据。
 5. 校验。
 6. 写入 `build/kg.tmp/`，全部通过后再替换 `build/kg/`；替换前保留旧目录，失败时回退，半成品不进入 `build/kg/`。
@@ -234,7 +235,7 @@ build/kg/
 
 ### 7.2 警告不失败
 
-- 当前基线：2046 节点、5250 边、781 B、75 指南证名、338 方剂、579 药味、141 规则。
+- 当前基线：1918 节点、5303 边、781 B、75 指南证名、338 方剂、579 药味、13 药对规则。
 - 复检后计数变化时，`validation.json` 记录 delta 并打印警告，构建继续。
 
 ## 8. Neo4j 导入
@@ -271,7 +272,7 @@ build/kg/
 
 ### 9.1 测试
 
-- `tests/test_kg_build.py`：构建到临时目录，断言核心集合与 manifest 计数一致、排除集不出现、引用完整性通过、两次构建 CSV 字节一致。当前基线 2046 节点、5250 边作为回归值，复检导致计数变化时同步更新。
+- `tests/test_kg_build.py`：构建到临时目录，断言核心集合与 manifest 计数一致、排除集不出现、引用完整性通过、两次构建 CSV 字节一致。当前基线 1918 节点、5303 边作为回归值，复检导致计数变化时同步更新。
 - `tests/test_kg_import.py`：未设置 `NEO4J_PASSWORD` 时跳过；设置后清库导入，回读计数与 manifest 一致。
 - 运行：`uv run pytest tests/test_kg_build.py`、`uv run pytest tests/test_kg_import.py`。
 
@@ -279,8 +280,8 @@ build/kg/
 
 | 查询 | 期望 |
 |---|---|
-| `MATCH (n) RETURN count(n)` | 2046 |
-| `MATCH ()-[r]->() RETURN count(r)` | 5250 |
+| `MATCH (n) RETURN count(n)` | 1918 |
+| `MATCH ()-[r]->() RETURN count(r)` | 5303 |
 | 脾胃阳虚证 `HAS_SYMPTOM` 数 | 10 |
 | 脾胃阳虚证 `RECOMMENDS` 数 | 37 |
 | 功能性消化不良 `HAS_SYNDROME→SAME_AS/APPROX_OF` 路径数 | 6 |

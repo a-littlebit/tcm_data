@@ -15,8 +15,8 @@
 - Python `>=3.13`，统一用 `uv run` 执行。
 - 构建只读 `data/`，不写 `data/`；产物只写 `build/kg/`。
 - 图谱不存 `review_status`；任何 CSV 表头不得出现该字段。
-- 当前基线：2046 节点、5250 边。
-- 节点基线：A 14、B 781、Disease 19、GuidelineSyndrome 75、Syndrome 99、Formula 338、Herb 579、ContraindicationRule 141。
+- 当前基线：1918 节点、5303 边。
+- 节点基线：A 14、B 781、Disease 19、GuidelineSyndrome 75、Syndrome 99、Formula 338、Herb 579、ContraindicationRule 13。
 - 边基线：`PROJECTS_TO` 81、`HAS_SYMPTOM` 1327、`HAS_MANIFESTATION` 43、`HAS_SYNDROME` 75、`SAME_AS` 17、`APPROX_OF` 57、`TCM_NAME_OF` 19、`RECOMMENDS` 369、`CONTAINS` 3262。
 - 方剂组成只收 `ingredient_type=herb`；5 个化学辅料和 7 条组成边不入图。
 - CSV 统一 UTF-8 BOM、逗号分隔、空字符串表示空值、列表用 `；` 分隔、行按主键排序。
@@ -240,7 +240,7 @@ def test_node_counts_and_ids():
     assert len(nodes["syndrome"]) == 99
     assert len(nodes["formula"]) == 338
     assert len(nodes["herb"]) == 579
-    assert len(nodes["contraindication_rule"]) == 141
+    assert len(nodes["contraindication_rule"]) == 13
 
     b_ids = {n["id"] for n in nodes["bsymptom"]}
     assert "B:胃脘胀痛" in b_ids
@@ -439,7 +439,7 @@ git commit -m "feat: build KG edges" -- scripts/kg_build.py tests/test_kg_build.
   "source_commit": "sha",
   "git_dirty": true,
   "python_version": "3.13.x",
-  "counts": {"nodes": 2046, "edges": 5250, "by_label": {}, "by_type": {}},
+  "counts": {"nodes": 1918, "edges": 5303, "by_label": {}, "by_type": {}},
   "baseline": {},
   "delta": {},
   "files": [{"path": "nodes_asymptom.csv", "rows": 14, "sha256": "..."}]
@@ -469,8 +469,8 @@ def test_validate_passes_and_reports_counts():
     report = validate(nodes, edges)
     assert report["ok"] is True
     assert report["errors"] == []
-    assert report["counts"]["nodes"] == 2046
-    assert report["counts"]["edges"] == 5250
+    assert report["counts"]["nodes"] == 1918
+    assert report["counts"]["edges"] == 5303
 
 
 def test_validate_rejects_missing_reference():
@@ -506,8 +506,8 @@ def test_build_writes_files_and_is_deterministic(tmp_path):
         assert (tmp_path / "a" / name).read_bytes() == (tmp_path / "b" / name).read_bytes()
     assert (tmp_path / "a" / "manifest.json").exists()
     assert (tmp_path / "a" / "validation.json").exists()
-    assert first["counts"]["nodes"] == 2046
-    assert first["counts"]["edges"] == 5250
+    assert first["counts"]["nodes"] == 1918
+    assert first["counts"]["edges"] == 5303
 
 
 def test_no_review_status_in_headers(tmp_path):
@@ -584,16 +584,16 @@ def test_cast_rows_converts_int_and_empty_to_none():
 def test_load_build_matches_manifest(tmp_path):
     build(tmp_path)
     manifest, nodes, edges = load_build(tmp_path)
-    assert manifest["counts"]["nodes"] == 2046
-    assert sum(len(v) for v in nodes.values()) == 2046
-    assert sum(len(v) for v in edges.values()) == 5250
+    assert manifest["counts"]["nodes"] == 1918
+    assert sum(len(v) for v in nodes.values()) == 1918
+    assert sum(len(v) for v in edges.values()) == 5303
 
 
 def test_main_dry_run_needs_no_password(tmp_path, monkeypatch, capsys):
     build(tmp_path)
     monkeypatch.delenv("NEO4J_PASSWORD", raising=False)
     assert main(["--build", str(tmp_path), "--dry-run"]) == 0
-    assert "2046" in capsys.readouterr().out
+    assert "1918" in capsys.readouterr().out
 
 
 def test_main_missing_password_exits_without_connecting(tmp_path, monkeypatch):
@@ -667,7 +667,7 @@ git commit -m "feat: import KG into Neo4j" -- scripts/kg_import_neo4j.py tests/t
 - [ ] **Step 1: 生成构建产物**
 
 Run: `uv run python scripts/kg_build.py`
-Expected: 输出 `nodes: 2046 edges: 5250`，`build/kg/` 下 17 个 CSV、`manifest.json`、`validation.json`
+Expected: 输出 `nodes: 1918 edges: 5303`，`build/kg/` 下 18 个 CSV、`manifest.json`、`validation.json`
 
 - [ ] **Step 2: 检查 `validation.json` 与 `manifest.json`**
 
@@ -677,7 +677,7 @@ Run:
 uv run python -c "import json; v=json.load(open('build/kg/validation.json',encoding='utf-8')); m=json.load(open('build/kg/manifest.json',encoding='utf-8')); print(v['ok'], len(v['errors']), len(v['warnings']), m['counts']['nodes'], m['counts']['edges'])"
 ```
 
-Expected: `True 0 0 2046 5250`（warning 数允许大于 0，但当前基线应为 0）
+Expected: `True 0 0 1918 5303`（warning 数允许大于 0，但当前基线应为 0）
 
 - [ ] **Step 3: 导入 Neo4j**
 
@@ -686,7 +686,7 @@ $env:NEO4J_PASSWORD="<本机密码>"
 uv run python scripts/kg_import_neo4j.py --wipe
 ```
 
-Expected: 退出码 0，回读计数 2046 节点、5250 边
+Expected: 退出码 0，回读计数 1918 节点、5303 边
 
 - [ ] **Step 4: 跑验收查询**
 
@@ -701,7 +701,7 @@ MATCH (d:Disease {id:'DIS-W-FD'})-[:HAS_SYNDROME]->(g:GuidelineSyndrome)-[:SAME_
 MATCH (f:Formula {name:'安中片'})-[:CONTAINS]->(h:Herb) RETURN count(h);
 ```
 
-Expected: `2046, 5250, 10, 37, 6, 7`
+Expected: `1918, 5303, 10, 37, 6, 7`
 
 - [ ] **Step 5: 提交构建产物**
 
