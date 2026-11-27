@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-26T16:41:07.985325+00:00",
-  "source_commit": "a69c46b7c1274045f41b6006ff37ef0372909b95",
+  "generated_at": "2026-11-27T05:25:26.030229+00:00",
+  "source_commit": "1e6637b54234a81a86696462dd9b9a9646013e46",
   "git_dirty": false,
   "python_version": "3.13.14",
   "counts": {
-    "nodes": 2046,
-    "edges": 5250,
+    "nodes": 1918,
+    "edges": 5303,
     "asymptom": 14,
     "bsymptom": 781,
     "disease": 19,
@@ -13,7 +13,7 @@
     "syndrome": 99,
     "formula": 338,
     "herb": 579,
-    "contraindication_rule": 141,
+    "contraindication_rule": 13,
     "projects_to": 81,
     "has_symptom": 1327,
     "has_manifestation": 43,
@@ -22,11 +22,12 @@
     "approx_of": 57,
     "tcm_name_of": 19,
     "recommends": 369,
-    "contains": 3262
+    "contains": 3262,
+    "has_herb": 53
   },
   "baseline": {
-    "nodes": 2046,
-    "edges": 5250,
+    "nodes": 1918,
+    "edges": 5303,
     "asymptom": 14,
     "bsymptom": 781,
     "disease": 19,
@@ -34,7 +35,7 @@
     "syndrome": 99,
     "formula": 338,
     "herb": 579,
-    "contraindication_rule": 141,
+    "contraindication_rule": 13,
     "projects_to": 81,
     "has_symptom": 1327,
     "has_manifestation": 43,
@@ -43,7 +44,8 @@
     "approx_of": 57,
     "tcm_name_of": 19,
     "recommends": 369,
-    "contains": 3262
+    "contains": 3262,
+    "has_herb": 53
   },
   "delta": {
     "nodes": 0,
@@ -64,7 +66,8 @@
     "approx_of": 0,
     "tcm_name_of": 0,
     "recommends": 0,
-    "contains": 0
+    "contains": 0,
+    "has_herb": 0
   },
   "files": [
     {
@@ -76,6 +79,11 @@
       "path": "edges_contains.csv",
       "rows": 3262,
       "sha256": "82cef44a52ed7048d11bb4b1f536d7e38eaf577fd8fea987561cf56cc4ba192b"
+    },
+    {
+      "path": "edges_has_herb.csv",
+      "rows": 53,
+      "sha256": "0a3409a08357f47fd9dd0dcd22ab753d802612cf1cea4c8938478fb95e2a7869"
     },
     {
       "path": "edges_has_manifestation.csv",
@@ -124,8 +132,8 @@
     },
     {
       "path": "nodes_contraindication_rule.csv",
-      "rows": 141,
-      "sha256": "7a5f65f61c5cb721f01ed2344b6f530e2394f08d2094e56b15d127cc1d154bd6"
+      "rows": 13,
+      "sha256": "9c54bbcb018a59af5462a661868d4ea207fd80d9effa62c8497f9355742eac32"
     },
     {
       "path": "nodes_disease.csv",
@@ -145,7 +153,7 @@
     {
       "path": "nodes_herb.csv",
       "rows": 579,
-      "sha256": "78fb12e1b0d8bd8c99d908ed479ea41d22349b263c65995adbc05aed9ae29eef"
+      "sha256": "367161bad1f9293d0eb6c5b9e92c7fdfab439bec1a2e62c903daff2652d19628"
     },
     {
       "path": "nodes_syndrome.csv",

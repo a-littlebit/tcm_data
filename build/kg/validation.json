@@ -3,8 +3,8 @@
   "errors": [],
   "warnings": [],
   "counts": {
-    "nodes": 2046,
-    "edges": 5250,
+    "nodes": 1918,
+    "edges": 5303,
     "asymptom": 14,
     "bsymptom": 781,
     "disease": 19,
@@ -12,7 +12,7 @@
     "syndrome": 99,
     "formula": 338,
     "herb": 579,
-    "contraindication_rule": 141,
+    "contraindication_rule": 13,
     "projects_to": 81,
     "has_symptom": 1327,
     "has_manifestation": 43,
@@ -21,11 +21,12 @@
     "approx_of": 57,
     "tcm_name_of": 19,
     "recommends": 369,
-    "contains": 3262
+    "contains": 3262,
+    "has_herb": 53
   },
   "baseline": {
-    "nodes": 2046,
-    "edges": 5250,
+    "nodes": 1918,
+    "edges": 5303,
     "asymptom": 14,
     "bsymptom": 781,
     "disease": 19,
@@ -33,7 +34,7 @@
     "syndrome": 99,
     "formula": 338,
     "herb": 579,
-    "contraindication_rule": 141,
+    "contraindication_rule": 13,
     "projects_to": 81,
     "has_symptom": 1327,
     "has_manifestation": 43,
@@ -42,7 +43,8 @@
     "approx_of": 57,
     "tcm_name_of": 19,
     "recommends": 369,
-    "contains": 3262
+    "contains": 3262,
+    "has_herb": 53
   },
   "delta": {
     "nodes": 0,
@@ -63,6 +65,7 @@
     "approx_of": 0,
     "tcm_name_of": 0,
     "recommends": 0,
-    "contains": 0
+    "contains": 0,
+    "has_herb": 0
   }
 }
