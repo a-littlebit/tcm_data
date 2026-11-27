@@ -67,6 +67,7 @@ B:分泌物色白,分泌物色白,症状,excluded
 B:刺痛,刺痛,症状,guideline
 B:动则气短,动则气短,症状,main
 B:劳累加重,劳累加重,症状,guideline
+B:劳累受凉加重,劳累受凉加重,症状,guideline
 B:午后热甚,午后热甚,症状,classical
 B:午后热重,午后热重,症状,classical
 B:卧起不安,卧起不安,症状,classical
@@ -102,6 +103,7 @@ B:口苦,口苦,症状,classical
 B:口苦咽干,口苦咽干,症状,excluded
 B:口苦而渴,口苦而渴,症状,classical
 B:口苦而粘,口苦而粘,症状,main
+B:口黏,口黏,症状,guideline
 B:口黏口苦,口黏口苦,症状,guideline
 B:可有全身发热,可有全身发热,症状,excluded
 B:右脉数大,右脉数大,症状,main
@@ -136,6 +138,7 @@ B:咽干,咽干,症状,classical
 B:咽干少津,咽干少津,症状,main
 B:咽干鼻燥,咽干鼻燥,症状,main
 B:咽痛,咽痛,症状,excluded
+B:咽部痰梗,咽部痰梗,症状,guideline
 B:哮喘痰多,哮喘痰多,症状,excluded
 B:唇淡,唇淡,症状,excluded
 B:唇淡无华,唇淡无华,症状,excluded
@@ -175,6 +178,7 @@ B:多食善饥,多食善饥,症状,main
 B:夜间痛甚,夜间痛甚,症状,guideline
 B:大便下血,大便下血,症状,excluded
 B:大便不实,大便不实,症状,excluded
+B:大便不干硬,大便不干硬,症状,guideline
 B:大便不爽,大便不爽,症状,classical
 B:大便不调,大便不调,症状,guideline
 B:大便坚硬难出,大便坚硬难出,症状,main
@@ -185,15 +189,19 @@ B:大便带粘液,大便带粘液,症状,main
 B:大便干湿不调,大便干湿不调,症状,classical
 B:大便干燥,大便干燥,症状,excluded
 B:大便干燥秘结,大便干燥秘结,症状,main
+B:大便干结,大便干结,症状,guideline
 B:大便干鞭,大便干鞭,症状,main
 B:大便无力,大便无力,症状,main
 B:大便清稀,大便清稀,症状,guideline
 B:大便溏,大便溏,症状,classical
 B:大便溏泻,大便溏泻,症状,guideline
 B:大便溏滞,大便溏滞,症状,classical
+B:大便溏薄,大便溏薄,症状,guideline
 B:大便硬,大便硬,症状,excluded
 B:大便硬结干涩难下,大便硬结干涩难下,症状,classical
+B:大便秘结,大便秘结,症状,guideline
 B:大便稀溏,大便稀溏,症状,main
+B:大便稀烂,大便稀烂,症状,guideline
 B:大便稀薄,大便稀薄,症状,main
 B:大便粘滞不爽,大便粘滞不爽,症状,excluded
 B:大便粘腻不爽,大便粘腻不爽,症状,excluded
@@ -551,6 +559,7 @@ B:胃内振水声,胃内振水声,症状,guideline
 B:胃痛,胃痛,症状,main
 B:胃脘不适,胃脘不适,症状,guideline
 B:胃脘冷痛,胃脘冷痛,症状,main
+B:胃脘嘈杂,胃脘嘈杂,症状,guideline
 B:胃脘嘈杂胀痛,胃脘嘈杂胀痛,症状,main
 B:胃脘灼热,胃脘灼热,症状,guideline
 B:胃脘灼痛,胃脘灼痛,症状,main
@@ -712,6 +721,7 @@ B:自汗出,自汗出,症状,classical
 B:自汗怕冷,自汗怕冷,症状,main
 B:舌体胖,舌体胖,舌象,excluded
 B:舌体胖大,舌体胖大,舌象,main
+B:舌体胖有齿痕,舌体胖有齿痕,舌象,guideline
 B:舌光剥,舌光剥,舌象,classical
 B:舌光无苔,舌光无苔,舌象,main
 B:舌干少津,舌干少津,舌象,main
@@ -752,9 +762,11 @@ B:舌苔黄燥,舌苔黄燥,舌象,main
 B:舌苔黄腻,舌苔黄腻,舌象,main
 B:舌质光红无苔,舌质光红无苔,舌象,main
 B:舌质嫩红,舌质嫩红,舌象,main
+B:舌质暗,舌质暗,舌象,guideline
 B:舌质暗红,舌质暗红,舌象,excluded
 B:舌质淡,舌质淡,舌象,main
 B:舌质淡嫩,舌质淡嫩,舌象,main
+B:舌质紫暗,舌质紫暗,舌象,guideline
 B:舌质红,舌质红,舌象,main
 B:舌质边尖红赤,舌质边尖红赤,舌象,main
 B:舌质黯,舌质黯,舌象,excluded
@@ -882,6 +894,7 @@ B:黄如鲜橘色,黄如鲜橘色,症状,classical
 B:黄疸,黄疸,症状,classical
 B:黄膩,黄膩,症状,classical
 B:黎明脐腹作痛,黎明脐腹作痛,症状,guideline
+B:黏液便,黏液便,症状,guideline
 B:黑便,黑便,症状,guideline
 B:黑睛生花翳白陷,黑睛生花翳白陷,症状,excluded
 B:黑褐起芒刺,黑褐起芒刺,症状,main
