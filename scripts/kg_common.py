@@ -66,7 +66,12 @@ def git_commit() -> str:
 
 
 def git_dirty() -> bool:
-    return bool(_git("status", "--porcelain"))
+    output = _git("status", "--porcelain")
+    if not output:
+        return False
+    return any(
+        not line[3:].strip().startswith("build/") for line in output.splitlines()
+    )
 
 
 def replace_dir(tmp_dir: Path, target_dir: Path) -> None:
