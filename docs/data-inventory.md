@@ -43,8 +43,8 @@
 | `guideline_syndrome_similarity.csv` | 30 | 指南证型 → SoFDA 证型同义/高度近义标注，仅前两档建 `APPROX_OF` |
 | `guideline_syndrome_symptoms.csv` | 855 | 指南证型 → B 层原子归一，含主症/次症/舌脉角色 |
 | `guideline_symptom_atom_additions.csv` | 121 | 指南原文归一后新增的 B 层原子，待复检 |
-| `guideline_syndrome_formulas.csv` | 101 | 指南证型 → 方剂推荐，含匹配方式与证据/推荐等级 |
-| `guideline_formula_herbs.csv` | 554 | 指南方剂的药味组成，供 `CONTAINS` 构建 |
+| `guideline_syndrome_formulas.csv` | 105 | 指南证型 → 方剂推荐，含匹配方式与证据/推荐等级 |
+| `guideline_formula_herbs.csv` | 557 | 指南方剂的药味组成，供 `CONTAINS` 构建 |
 | `symptom_review_queue.csv` | 259 | 症状短语全量复核队列 |
 | `symptom_review_queue_core.csv` | 137 | 核心症状复核队列（旧版） |
 | `symptom_review_queue_core_v2.csv` | 137 | 核心症状复核队列修订版，当前以此为准 |
