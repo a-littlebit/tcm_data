@@ -1,9 +1,0 @@
-﻿guideline_id,western_disease,tcm_disease,syndrome_id,syndrome_guideline,reason,review_status,note,source_url
-GL-CAG-2025,慢性萎缩性胃炎,胃痞病/胃脘痛病,CAG-S4,胃络瘀阻证,no_main_syndrome_counterpart,dropped,主干无对应证型；通用血瘀证不在 99 子图，按规则不建映射,https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2025.03.04
-GL-GERD-2025,胃食管反流病,吐酸病,GERD-S5,气滞血瘀证,no_main_syndrome_counterpart,dropped,主干无血瘀对应，按规则丢弃,https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2025.03.03
-GL-UC-2023,溃疡性结肠炎,痢疾病/便血病,UC-S2,热毒炽盛证,no_main_syndrome_counterpart,dropped,主干无热毒对应，按规则丢弃,http://www.zhzyyzz.com/CN/PDF/1413
-GL-CONST-2024,便秘,便秘病,CONST-S5,血虚津亏证,no_main_syndrome_counterpart,dropped,主干无血虚对应，按规则丢弃,http://io.ctdm.org.cn/upload/ueditor/file/20260228/1772260939064014096.pdf
-GL-CNAG-2025,慢性非萎缩性胃炎,胃痞病/胃脘痛病,CNAG-S5,胃络瘀阻证,no_main_syndrome_counterpart,dropped,主干无血瘀对应，按规则丢弃,https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2025.12.02
-GL-PU-2025,消化性溃疡,胃脘痛病/胃疡病,PU-S5,胃络瘀阻证,no_main_syndrome_counterpart,dropped,主干无血瘀对应，按规则丢弃,https://zxyxh.whuhzzs.com/data/article/zxyxh/preview/pdf/zgzxyjhxhzz-33-11-977.pdf
-GL-WT-2024,胃痛,胃脘痛病,WT-S5,瘀血停胃证,no_main_syndrome_counterpart,dropped,主干无血瘀对应，按规则丢弃,https://zzyz.cbpt.cnki.net/portal/journal/portal/client/paper/b4fa91aed78c2b099a669361001110e3
-GL-FT-2023,腹痛,腹痛病,FT-S2,瘀血内停证,no_main_syndrome_counterpart,dropped,主干无血瘀对应，按规则丢弃,https://zxyxh.whuhzzs.com/article/doi/10.3969/j.issn.1671-038X.2024.09.02

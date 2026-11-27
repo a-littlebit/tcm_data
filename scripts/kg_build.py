@@ -46,8 +46,11 @@ SOURCE_PATHS = {
     "disease_map": "official/guideline/guideline_disease_map.csv",
     "disease_syndrome": "official/guideline/guideline_disease_syndrome.csv",
     "disease_symptom": "curated/pending_review/guideline_disease_symptom.csv",
-    "deferred": "curated/pending_review/guideline_mapping_deferred.csv",
-    "dropped": "curated/rejected/guideline_mapping_dropped.csv",
+    "guideline_syndrome_nodes": "official/guideline/guideline_syndrome_nodes.csv",
+    "guideline_syndrome_similarity": "curated/pending_review/guideline_syndrome_similarity.csv",
+    "guideline_syndrome_symptoms": "curated/pending_review/guideline_syndrome_symptoms.csv",
+    "guideline_syndrome_formulas": "curated/pending_review/guideline_syndrome_formulas.csv",
+    "guideline_formula_herbs": "curated/pending_review/guideline_formula_herbs.csv",
     "formula_nodes": "generated/formula/nodes_formula.csv",
     "herb_nodes": "generated/formula/nodes_herb.csv",
     "syndrome_formula": "generated/formula/edges_syndrome_formula.csv",
@@ -60,10 +63,6 @@ NODE_FILES: dict[str, tuple[str, list[str]]] = {
     "asymptom": ("nodes_asymptom.csv", ["id", "name", "category"]),
     "bsymptom": ("nodes_bsymptom.csv", ["id", "name", "category", "source_layer"]),
     "disease": ("nodes_disease.csv", ["id", "name", "type"]),
-    "guideline_syndrome": (
-        "nodes_guideline_syndrome.csv",
-        ["id", "name", "guideline_id", "source_url"],
-    ),
     "syndrome": (
         "nodes_syndrome.csv",
         [
@@ -72,11 +71,24 @@ NODE_FILES: dict[str, tuple[str, list[str]]] = {
             "aliases",
             "location_pattern",
             "nature_pattern",
-            "scope_class",
+            "scope_classes",
             "is_core",
+            "source_type",
+            "source_ids",
         ],
     ),
-    "formula": ("nodes_formula.csv", ["id", "name", "dosage_form", "formula_type"]),
+    "formula": (
+        "nodes_formula.csv",
+        [
+            "id",
+            "name",
+            "dosage_form",
+            "formula_type",
+            "source_type",
+            "source_ids",
+            "composition_status",
+        ],
+    ),
     "herb": (
         "nodes_herb.csv",
         [
@@ -88,6 +100,8 @@ NODE_FILES: dict[str, tuple[str, list[str]]] = {
             "toxicity",
             "contraindication_source",
             "contraindication_note",
+            "source_type",
+            "source_ids",
         ],
     ),
     "contraindication_rule": (
@@ -100,22 +114,30 @@ EDGE_FILES: dict[str, tuple[str, list[str]]] = {
     "projects_to": ("edges_projects_to.csv", ["from_id", "to_id", "basis", "origin"]),
     "has_symptom": (
         "edges_has_symptom.csv",
-        ["from_id", "to_id", "role", "evidence_phrase"],
+        ["from_id", "to_id", "role", "evidence_phrase", "guideline_id"],
     ),
     "has_manifestation": (
         "edges_has_manifestation.csv",
         ["from_id", "to_id", "guideline_id", "evidence_phrases"],
     ),
     "has_syndrome": ("edges_has_syndrome.csv", ["from_id", "to_id"]),
-    "same_as": ("edges_same_as.csv", ["from_id", "to_id", "basis"]),
     "approx_of": (
         "edges_approx_of.csv",
-        ["from_id", "to_id", "mapping_layer", "component_role", "note"],
+        ["from_id", "to_id", "relation", "confidence", "basis", "source_ids"],
     ),
     "tcm_name_of": ("edges_tcm_name_of.csv", ["from_id", "to_id", "subtype"]),
     "recommends": (
         "edges_recommends.csv",
-        ["from_id", "to_id", "source", "ambiguous_name"],
+        [
+            "from_id",
+            "to_id",
+            "source",
+            "ambiguous_name",
+            "guideline_id",
+            "evidence_level",
+            "recommendation_level",
+            "note",
+        ],
     ),
     "contains": (
         "edges_contains.csv",
@@ -131,9 +153,8 @@ EDGE_ENDPOINTS: dict[str, tuple[str, str]] = {
     "projects_to": ("bsymptom", "asymptom"),
     "has_symptom": ("syndrome", "bsymptom"),
     "has_manifestation": ("disease", "asymptom"),
-    "has_syndrome": ("disease", "guideline_syndrome"),
-    "same_as": ("guideline_syndrome", "syndrome"),
-    "approx_of": ("guideline_syndrome", "syndrome"),
+    "has_syndrome": ("disease", "syndrome"),
+    "approx_of": ("syndrome", "syndrome"),
     "tcm_name_of": ("disease", "disease"),
     "recommends": ("syndrome", "formula"),
     "contains": ("formula", "herb"),
@@ -141,22 +162,20 @@ EDGE_ENDPOINTS: dict[str, tuple[str, str]] = {
 }
 
 BASELINE: dict[str, int] = {
-    "nodes": 1918,
-    "edges": 5303,
+    "nodes": 1891,
+    "edges": 5232,
     "asymptom": 14,
     "bsymptom": 781,
     "disease": 19,
-    "guideline_syndrome": 75,
-    "syndrome": 99,
+    "syndrome": 147,
     "formula": 338,
     "herb": 579,
     "contraindication_rule": 13,
     "projects_to": 81,
     "has_symptom": 1327,
     "has_manifestation": 43,
-    "has_syndrome": 75,
-    "same_as": 17,
-    "approx_of": 57,
+    "has_syndrome": 78,
+    "approx_of": 0,
     "tcm_name_of": 19,
     "recommends": 369,
     "contains": 3262,
@@ -264,45 +283,35 @@ def build_nodes(src: dict[str, list[dict[str, str]]]) -> dict[str, list[Row]]:
         key=lambda row: row["id"],
     )
 
-    guideline_syndrome: dict[str, Row] = {}
-    for row in src["disease_syndrome"]:
-        gs_id = f"GS:{row['guideline_id']}#{row['syndrome_id']}"
-        item = {
-            "id": gs_id,
-            "name": row["syndrome_guideline"],
-            "guideline_id": row["guideline_id"],
-            "source_url": row["source_url"],
+    syndrome = [
+        {
+            "id": row["Syndrome_ID"],
+            "name": row["证候名称"],
+            "aliases": row.get("证候异名", ""),
+            "location_pattern": row.get("病位证素", ""),
+            "nature_pattern": row.get("病性证素", ""),
+            "scope_classes": row.get("scope_class", ""),
+            "is_core": int(row.get("is_core") or 0),
+            "source_type": "sofda",
+            "source_ids": "SoFDA",
         }
-        if gs_id in guideline_syndrome and guideline_syndrome[gs_id]["name"] != item["name"]:
-            raise BuildError(f"指南证名冲突: {gs_id}")
-        guideline_syndrome[gs_id] = item
-    for row in src["deferred"]:
-        gs_id = f"GS:{row['guideline_id']}#{row['syndrome_id']}"
-        item = {
-            "id": gs_id,
-            "name": row["syndrome_guideline"],
-            "guideline_id": row["guideline_id"],
-            "source_url": row["source_url"],
+        for row in src["subgraph"]
+    ]
+    syndrome += [
+        {
+            "id": row["syndrome_id"],
+            "name": row["name"],
+            "aliases": row["aliases"],
+            "location_pattern": "",
+            "nature_pattern": "",
+            "scope_classes": row["scope_classes"],
+            "is_core": 0,
+            "source_type": row["source_types"],
+            "source_ids": row["source_ids"],
         }
-        if gs_id in guideline_syndrome and guideline_syndrome[gs_id]["name"] != item["name"]:
-            raise BuildError(f"指南证名冲突: {gs_id}")
-        guideline_syndrome[gs_id] = item
-
-    syndrome = sorted(
-        (
-            {
-                "id": row["Syndrome_ID"],
-                "name": row["证候名称"],
-                "aliases": row.get("证候异名", ""),
-                "location_pattern": row.get("病位证素", ""),
-                "nature_pattern": row.get("病性证素", ""),
-                "scope_class": row.get("scope_class", ""),
-                "is_core": int(row.get("is_core") or 0),
-            }
-            for row in src["subgraph"]
-        ),
-        key=lambda row: row["id"],
-    )
+        for row in src["guideline_syndrome_nodes"]
+    ]
+    syndrome.sort(key=lambda row: row["id"])
 
     syndrome_ids = {row["Syndrome_ID"] for row in src["subgraph"]}
     formula_ids = {
@@ -315,6 +324,9 @@ def build_nodes(src: dict[str, list[dict[str, str]]]) -> dict[str, list[Row]]:
                 "name": row["Formula_name"],
                 "dosage_form": row["dosage_form"],
                 "formula_type": row["formula_type"],
+                "source_type": "sofda",
+                "source_ids": "SoFDA",
+                "composition_status": "complete",
             }
             for row in src["formula_nodes"]
             if row["Formula_ID"] in formula_ids
@@ -322,11 +334,42 @@ def build_nodes(src: dict[str, list[dict[str, str]]]) -> dict[str, list[Row]]:
         key=lambda row: row["id"],
     )
 
+    formula_by_guideline: dict[str, Row] = {}
+    for row in src["guideline_syndrome_formulas"]:
+        if row["match_type"] != "new":
+            continue
+        name = row["formula_name"]
+        item = formula_by_guideline.setdefault(
+            name,
+            {
+                "id": f"FormulaG:{name}",
+                "name": name,
+                "dosage_form": "",
+                "formula_type": "",
+                "source_type": "guideline",
+                "source_ids": set(),
+                "composition_status": row["composition_status"],
+            },
+        )
+        item["source_ids"].add(row["guideline_id"])
+        if row["composition_status"] == "missing":
+            item["composition_status"] = "missing"
+    for item in formula_by_guideline.values():
+        item["source_ids"] = "|".join(sorted(item["source_ids"]))
+    formula = sorted(formula + list(formula_by_guideline.values()), key=lambda row: row["id"])
+
     herb_names = {
         row["herb_name"]
         for row in src["formula_herb"]
         if row["Formula_ID"] in formula_ids and row["ingredient_type"] == "herb"
     }
+    guideline_herb_sources: dict[str, set[str]] = defaultdict(set)
+    for row in src["guideline_formula_herbs"]:
+        guideline_herb_sources[row["herb_name"]].update(
+            value for value in row["source_ids"].split("|") if value
+        )
+    herb_names |= set(guideline_herb_sources)
+
     alias_map: dict[str, set[str]] = defaultdict(set)
     for row in src["herb_alias"]:
         alias_map[row["规范名"]].add(row["原始名"])
@@ -347,15 +390,11 @@ def build_nodes(src: dict[str, list[dict[str, str]]]) -> dict[str, list[Row]]:
             contra_source[name].add(row["source"])
             contra_note[name].add(row["note"])
 
-    herb_by_name: dict[str, Row] = {}
-    for row in src["herb_nodes"]:
-        name = row["herb_name"]
-        if name not in herb_names:
-            continue
-        herb_by_name[name] = {
+    def _herb_row(name: str, ingredient_type: str, source_type: str, source_ids: str) -> Row:
+        return {
             "id": f"H:{name}",
             "name": name,
-            "ingredient_type": row["ingredient_type"],
+            "ingredient_type": ingredient_type,
             "aliases": "；".join(sorted(alias_map.get(name, set()))),
             "pregnancy_use": (
                 "禁用"
@@ -369,7 +408,24 @@ def build_nodes(src: dict[str, list[dict[str, str]]]) -> dict[str, list[Row]]:
             ),
             "contraindication_source": "；".join(sorted(contra_source.get(name, set()))),
             "contraindication_note": "；".join(sorted(contra_note.get(name, set()))),
+            "source_type": source_type,
+            "source_ids": source_ids,
         }
+
+    herb_by_name: dict[str, Row] = {}
+    for row in src["herb_nodes"]:
+        name = row["herb_name"]
+        if name not in herb_names:
+            continue
+        herb_by_name[name] = _herb_row(name, row["ingredient_type"], "sofda", "SoFDA")
+    sofda_herb_names = {row["herb_name"] for row in src["herb_nodes"]}
+    for name in sorted(set(guideline_herb_sources) - sofda_herb_names):
+        herb_by_name[name] = _herb_row(
+            name,
+            "herb",
+            "guideline",
+            "|".join(sorted(guideline_herb_sources[name])),
+        )
     herb = sorted(herb_by_name.values(), key=lambda row: row["id"])
 
     rules = sorted(src["rules"], key=lambda row: (row["type"], row["herb_a"], row["herb_b"]))
@@ -397,7 +453,6 @@ def build_nodes(src: dict[str, list[dict[str, str]]]) -> dict[str, list[Row]]:
         "asymptom": asymptom,
         "bsymptom": bsymptom,
         "disease": disease,
-        "guideline_syndrome": sorted(guideline_syndrome.values(), key=lambda row: row["id"]),
         "syndrome": syndrome,
         "formula": formula,
         "herb": herb,
@@ -421,8 +476,14 @@ def _merge_symptom_edge(index: dict[tuple, Row], key: tuple, item: Row) -> None:
     existing = index[key]
     if existing["role"] != item["role"]:
         raise BuildError(f"HAS_SYMPTOM 角色冲突: {key}")
+    existing["guideline_id"] = "|".join(
+        sorted(
+            {value for value in existing["guideline_id"].split("|") if value}
+            | {value for value in item["guideline_id"].split("|") if value}
+        )
+    )
     if item["evidence_phrase"] < existing["evidence_phrase"]:
-        index[key] = item
+        existing["evidence_phrase"] = item["evidence_phrase"]
 
 
 def build_edges(
@@ -433,8 +494,6 @@ def build_edges(
     formula_ids = {
         row["Formula_ID"] for row in src["syndrome_formula"] if row["Syndrome_ID"] in syndrome_ids
     }
-    name_to_disease = {row["name"]: row["disease_id"] for row in src["disease_nodes"]}
-    name_to_disease.update(DISEASE_NAME_ALIASES)
     pseudo_atoms = _unparsed_atoms(src["draft"])
     unparsed_phrases = {
         row["原始短语"] for row in src["draft"] if row.get("建议状态") == "unparsed"
@@ -483,6 +542,7 @@ def build_edges(
                 "to_id": f"B:{atom}",
                 "role": row["字段"],
                 "evidence_phrase": phrase,
+                "guideline_id": "",
             }
             _merge_symptom_edge(
                 has_symptom,
@@ -495,6 +555,20 @@ def build_edges(
             "to_id": f"B:{row['拟原子词']}",
             "role": row["字段"],
             "evidence_phrase": row["原始短语"],
+            "guideline_id": "",
+        }
+        _merge_symptom_edge(
+            has_symptom,
+            (item["from_id"], item["to_id"]),
+            item,
+        )
+    for row in src["guideline_syndrome_symptoms"]:
+        item = {
+            "from_id": row["syndrome_id"],
+            "to_id": f"B:{row['b_atom']}",
+            "role": row["role"],
+            "evidence_phrase": row["original_phrase"],
+            "guideline_id": row["guideline_id"],
         }
         _merge_symptom_edge(
             has_symptom,
@@ -528,32 +602,24 @@ def build_edges(
     has_manifestation.sort(key=lambda row: (row["from_id"], row["to_id"]))
 
     has_syndrome: dict[tuple, Row] = {}
-    for row in src["disease_syndrome"] + src["deferred"]:
-        disease_id = name_to_disease.get(row["western_disease"])
-        if not disease_id:
-            raise BuildError(f"病名无法映射到 disease_id: {row['western_disease']}")
-        gs_id = f"GS:{row['guideline_id']}#{row['syndrome_id']}"
-        item = {"from_id": disease_id, "to_id": gs_id}
-        _put_edge(has_syndrome, (disease_id, gs_id), item, "HAS_SYNDROME")
-
-    same_as: dict[tuple, Row] = {}
-    approx_of: dict[tuple, Row] = {}
     for row in src["disease_syndrome"]:
-        gs_id = f"GS:{row['guideline_id']}#{row['syndrome_id']}"
-        target = row["sofda_syndrome_id"]
-        key = (gs_id, target)
-        if row["syndrome_guideline"] == row["sofda_syndrome"]:
-            item = {"from_id": gs_id, "to_id": target, "basis": "name_equal"}
-            _put_edge(same_as, key, item, "SAME_AS")
-        else:
-            item = {
-                "from_id": gs_id,
-                "to_id": target,
-                "mapping_layer": row["mapping_layer"],
-                "component_role": row["component_role"],
-                "note": row["note"],
-            }
-            _put_edge(approx_of, key, item, "APPROX_OF")
+        item = {"from_id": row["disease_id"], "to_id": row["syndrome_id"]}
+        _put_edge(has_syndrome, (item["from_id"], item["to_id"]), item, "HAS_SYNDROME")
+
+    source_ids_by_syndrome = {row["id"]: row["source_ids"] for row in nodes["syndrome"]}
+    approx_of: dict[tuple, Row] = {}
+    for row in src["guideline_syndrome_similarity"]:
+        if row["relation"] not in {"同义", "高度近义"}:
+            continue
+        item = {
+            "from_id": row["syndrome_id"],
+            "to_id": row["sofda_syndrome_id"],
+            "relation": row["relation"],
+            "confidence": row["confidence"],
+            "basis": row["basis"],
+            "source_ids": source_ids_by_syndrome.get(row["syndrome_id"], ""),
+        }
+        _put_edge(approx_of, (item["from_id"], item["to_id"]), item, "APPROX_OF")
 
     tcm_name_of: dict[tuple, Row] = {}
     for row in src["disease_map"]:
@@ -570,8 +636,30 @@ def build_edges(
             "to_id": row["Formula_ID"],
             "source": row["source"],
             "ambiguous_name": int(row.get("ambiguous_name") or 0),
+            "guideline_id": "",
+            "evidence_level": "",
+            "recommendation_level": "",
+            "note": "",
         }
-        _put_edge(recommends, (item["from_id"], item["to_id"]), item, "RECOMMENDS")
+        _put_edge(recommends, (item["from_id"], item["to_id"], ""), item, "RECOMMENDS")
+    for row in src["guideline_syndrome_formulas"]:
+        formula_id = row["formula_id"] or f"FormulaG:{row['formula_name']}"
+        item = {
+            "from_id": row["syndrome_id"],
+            "to_id": formula_id,
+            "source": "guideline",
+            "ambiguous_name": 0,
+            "guideline_id": row["guideline_id"],
+            "evidence_level": row["evidence_level"],
+            "recommendation_level": row["recommendation_level"],
+            "note": row["note"],
+        }
+        _put_edge(
+            recommends,
+            (item["from_id"], item["to_id"], item["guideline_id"]),
+            item,
+            "RECOMMENDS",
+        )
 
     contains: dict[tuple, Row] = {}
     for row in src["formula_herb"]:
@@ -583,6 +671,20 @@ def build_edges(
             "to_id": f"H:{row['herb_name']}",
             "position": position,
             "ingredient_type": row["ingredient_type"],
+        }
+        _put_edge(
+            contains,
+            (item["from_id"], item["to_id"], position),
+            item,
+            "CONTAINS",
+        )
+    for row in src["guideline_formula_herbs"]:
+        position = int(row["position"])
+        item = {
+            "from_id": row["formula_id"],
+            "to_id": f"H:{row['herb_name']}",
+            "position": position,
+            "ingredient_type": "herb",
         }
         _put_edge(
             contains,
@@ -615,12 +717,14 @@ def build_edges(
         "has_symptom": sorted(has_symptom.values(), key=lambda row: (row["from_id"], row["to_id"])),
         "has_manifestation": has_manifestation,
         "has_syndrome": sorted(has_syndrome.values(), key=lambda row: (row["from_id"], row["to_id"])),
-        "same_as": sorted(same_as.values(), key=lambda row: (row["from_id"], row["to_id"])),
         "approx_of": sorted(approx_of.values(), key=lambda row: (row["from_id"], row["to_id"])),
         "tcm_name_of": sorted(
             tcm_name_of.values(), key=lambda row: (row["from_id"], row["to_id"], row["subtype"])
         ),
-        "recommends": sorted(recommends.values(), key=lambda row: (row["from_id"], row["to_id"])),
+        "recommends": sorted(
+            recommends.values(),
+            key=lambda row: (row["from_id"], row["to_id"], row["guideline_id"]),
+        ),
         "contains": sorted(
             contains.values(),
             key=lambda row: (row["from_id"], row["to_id"], int(row["position"])),
@@ -636,6 +740,8 @@ def _edge_key(edge_type: str, row: Row) -> tuple:
         return (row["from_id"], row["to_id"], row["subtype"])
     if edge_type == "contains":
         return (row["from_id"], row["to_id"], int(row["position"]))
+    if edge_type == "recommends":
+        return (row["from_id"], row["to_id"], row["guideline_id"])
     return (row["from_id"], row["to_id"])
 
 
@@ -683,6 +789,8 @@ def validate(
     has_symptom_from = {row["from_id"] for row in edges["has_symptom"]}
     recommends_from = {row["from_id"] for row in edges["recommends"]}
     for syndrome in nodes["syndrome"]:
+        if syndrome["source_type"] != "sofda":
+            continue
         if syndrome["id"] not in has_symptom_from:
             errors.append(f"证型没有症状边: {syndrome['id']}")
         if syndrome["id"] not in recommends_from:
@@ -704,8 +812,17 @@ def validate(
 
     contains_from = {row["from_id"] for row in edges["contains"]}
     for formula in nodes["formula"]:
-        if formula["id"] not in contains_from:
-            errors.append(f"方剂没有组成: {formula['id']}")
+        if formula["id"] in contains_from:
+            continue
+        if formula["composition_status"] == "missing":
+            continue
+        errors.append(f"方剂没有组成: {formula['id']}")
+    missing_composition = {
+        row["id"] for row in nodes["formula"] if row["composition_status"] == "missing"
+    }
+    for row in edges["contains"]:
+        if row["from_id"] in missing_composition:
+            errors.append(f"缺组成方剂不应有组成边: {row['from_id']}")
 
     for rule in nodes["contraindication_rule"]:
         if rule["type"] not in PAIR_RULE_TYPES:
@@ -728,15 +845,38 @@ def validate(
         if herb["toxicity"] not in {"", "有毒", "小毒"}:
             errors.append(f"Herb toxicity 非法: {herb['id']} {herb['toxicity']}")
 
-    syndrome_ids = node_ids["syndrome"]
-    for row in edges["same_as"] + edges["approx_of"]:
-        if row["to_id"] not in syndrome_ids:
-            errors.append(f"指南证名映射目标不存在: {row['to_id']}")
+    sofda_syndrome_ids = {
+        row["id"] for row in nodes["syndrome"] if row["source_type"] == "sofda"
+    }
+    for syndrome in nodes["syndrome"]:
+        if syndrome["source_type"] == "sofda":
+            if syndrome["source_ids"] != "SoFDA":
+                errors.append(f"SoFDA 证型来源字段非法: {syndrome['id']}")
+        elif not syndrome["source_type"] or not syndrome["source_ids"]:
+            errors.append(f"指南证型缺少来源字段: {syndrome['id']}")
+
+    for row in edges["approx_of"]:
+        if not row["from_id"].startswith("SyndromeG:"):
+            errors.append(f"APPROX_OF 起点不是指南证型: {row['from_id']}")
+        if row["to_id"] not in sofda_syndrome_ids:
+            errors.append(f"APPROX_OF 终点不是 SoFDA 证型: {row['to_id']}")
+        if row["relation"] not in {"同义", "高度近义"}:
+            errors.append(f"APPROX_OF 关系等级非法: {row['from_id']} {row['relation']}")
+    for row in edges["has_syndrome"]:
+        if not row["to_id"].startswith("SyndromeG:"):
+            errors.append(f"HAS_SYNDROME 终点不是指南证型: {row['to_id']}")
+
+    for row in edges["has_symptom"]:
+        if row["from_id"].startswith("SyndromeG:") and not row["guideline_id"]:
+            errors.append(f"指南症状边缺少 guideline_id: {row['from_id']}")
+    for row in edges["recommends"]:
+        if row["from_id"].startswith("SyndromeG:") and not row["guideline_id"]:
+            errors.append(f"指南方剂边缺少 guideline_id: {row['from_id']}")
 
     if len(nodes["asymptom"]) != 14:
         errors.append("A 层主症数量不是 14")
-    if len(nodes["syndrome"]) != 99:
-        errors.append("证型数量不是 99")
+    if len(sofda_syndrome_ids) != 99:
+        errors.append("SoFDA 证型数量不是 99")
     if len(nodes["disease"]) != 19:
         errors.append("病名数量不是 19")
 
@@ -805,13 +945,6 @@ def build(out_dir: Path = BUILD_DIR) -> dict[str, object]:
     src = load_sources()
     nodes = build_nodes(src)
     edges = build_edges(src, nodes)
-
-    dropped_ids = {
-        f"GS:{row['guideline_id']}#{row['syndrome_id']}" for row in src["dropped"]
-    }
-    graph_gs_ids = {row["id"] for row in nodes["guideline_syndrome"]}
-    if dropped_ids & graph_gs_ids:
-        raise BuildError(f"dropped 映射进入图谱: {sorted(dropped_ids & graph_gs_ids)}")
 
     pseudo_ids = {f"B:{atom}" for atom in _unparsed_atoms(src["draft"])}
     graph_b_ids = {row["id"] for row in nodes["bsymptom"]}

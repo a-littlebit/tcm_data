@@ -12,8 +12,8 @@ def test_node_counts_and_ids():
     assert len(nodes["asymptom"]) == 14
     assert len(nodes["bsymptom"]) == 781
     assert len(nodes["disease"]) == 19
-    assert len(nodes["guideline_syndrome"]) == 75
-    assert len(nodes["syndrome"]) == 99
+    assert "guideline_syndrome" not in nodes
+    assert len(nodes["syndrome"]) == 147
     assert len(nodes["formula"]) == 338
     assert len(nodes["herb"]) == 579
     assert len(nodes["contraindication_rule"]) == 13
@@ -22,8 +22,21 @@ def test_node_counts_and_ids():
     assert "B:胃脘胀痛" in b_ids
     assert "B:脘腹胀" in b_ids
     assert "B:大便或溏" not in b_ids
-    gs_ids = {n["id"] for n in nodes["guideline_syndrome"]}
-    assert "GS:GL-PM-2023#PM-D1" in gs_ids
+
+
+def test_syndrome_nodes_include_guideline_sources():
+    nodes = build_nodes(load_sources())
+    by_id = {n["id"]: n for n in nodes["syndrome"]}
+    assert "SyndromeG:肝胃不和证" in by_id
+    assert set(by_id["SyndromeG:肝胃不和证"]["source_type"].split("|")) == {
+        "guideline",
+        "consensus",
+        "standard",
+    }
+    assert by_id["SyndromeG:肝胃不和证"]["source_ids"].startswith("GL-")
+    assert by_id["Syndrome213"]["source_type"] == "sofda"
+    assert by_id["Syndrome213"]["source_ids"] == "SoFDA"
+    assert len([n for n in nodes["syndrome"] if n["source_type"] == "sofda"]) == 99
 
 
 def test_atom_category_and_layer():
@@ -51,12 +64,12 @@ def _all():
 
 def test_edge_counts():
     _, edges = _all()
+    assert "same_as" not in edges
     assert len(edges["projects_to"]) == 81
     assert len(edges["has_symptom"]) == 1327
     assert len(edges["has_manifestation"]) == 43
-    assert len(edges["has_syndrome"]) == 75
-    assert len(edges["same_as"]) == 17
-    assert len(edges["approx_of"]) == 57
+    assert len(edges["has_syndrome"]) == 78
+    assert len(edges["approx_of"]) == 0
     assert len(edges["tcm_name_of"]) == 19
     assert len(edges["recommends"]) == 369
     assert len(edges["contains"]) == 3262
@@ -74,11 +87,22 @@ def test_annotation_projection_and_syndrome_edges():
     assert {e["role"] for e in s213} <= {"主症", "次症", "舌脉"}
 
 
-def test_deferred_concepts_have_no_syndrome_mapping():
+def test_guideline_edges_have_no_same_as():
     _, edges = _all()
-    deferred = "GS:GL-PM-2023#PM-D1"
-    assert any(e["to_id"] == deferred for e in edges["has_syndrome"])
-    assert not any(e["from_id"] == deferred for e in edges["same_as"] + edges["approx_of"])
+    assert any(e["to_id"].startswith("SyndromeG:") for e in edges["has_syndrome"])
+    assert all(e["relation"] in {"同义", "高度近义"} for e in edges["approx_of"])
+
+
+def test_guideline_symptom_edges_carry_guideline_id():
+    _, edges = _all()
+    rows = [e for e in edges["has_symptom"] if e["from_id"].startswith("SyndromeG:")]
+    assert all(e["guideline_id"] for e in rows)
+
+
+def test_guideline_recommends_carry_guideline_id():
+    _, edges = _all()
+    rows = [e for e in edges["recommends"] if e["from_id"].startswith("SyndromeG:")]
+    assert all(e["guideline_id"] for e in rows)
 
 
 def test_contains_only_herbs_and_endpoints_exist():
@@ -106,8 +130,61 @@ def test_validate_passes_and_reports_counts():
     report = validate(nodes, edges)
     assert report["ok"] is True
     assert report["errors"] == []
-    assert report["counts"]["nodes"] == 1918
-    assert report["counts"]["edges"] == 5303
+    assert report["counts"]["nodes"] == 1891
+    assert report["counts"]["edges"] == 5232
+
+
+def test_validate_allows_guideline_without_formula():
+    nodes, edges = _all()
+    guideline_ids = {n["id"] for n in nodes["syndrome"] if n["source_type"] != "sofda"}
+    assert guideline_ids
+    no_formula = guideline_ids - {e["from_id"] for e in edges["recommends"]}
+    assert no_formula
+    assert validate(nodes, edges)["ok"] is True
+
+
+def test_validate_rejects_bad_approx_of():
+    nodes, edges = _all()
+    broken = copy.deepcopy(edges)
+    broken["approx_of"].append(
+        {
+            "from_id": "SyndromeG:肝胃不和证",
+            "to_id": "Syndrome213",
+            "relation": "部分近似",
+            "confidence": "中",
+            "basis": "test",
+            "source_ids": "GL-TEST",
+        }
+    )
+    with pytest.raises(kg_build.BuildError):
+        validate(nodes, broken)
+
+
+def test_validate_rejects_missing_composition_with_contains():
+    nodes, edges = _all()
+    broken_nodes = copy.deepcopy(nodes)
+    broken_edges = copy.deepcopy(edges)
+    broken_nodes["formula"].append(
+        {
+            "id": "FormulaG:测试缺组成方",
+            "name": "测试缺组成方",
+            "dosage_form": "",
+            "formula_type": "",
+            "source_type": "guideline",
+            "source_ids": "GL-TEST",
+            "composition_status": "missing",
+        }
+    )
+    broken_edges["contains"].append(
+        {
+            "from_id": "FormulaG:测试缺组成方",
+            "to_id": "H:甘草",
+            "position": 1,
+            "ingredient_type": "herb",
+        }
+    )
+    with pytest.raises(kg_build.BuildError):
+        validate(broken_nodes, broken_edges)
 
 
 def test_validate_rejects_missing_reference():
@@ -138,13 +215,13 @@ def test_build_writes_files_and_is_deterministic(tmp_path):
     first = build(tmp_path / "a")
     second = build(tmp_path / "b")
     names = sorted(f["path"] for f in first["files"])
-    assert len(names) == 18
+    assert len(names) == 16
     for name in names:
         assert (tmp_path / "a" / name).read_bytes() == (tmp_path / "b" / name).read_bytes()
     assert (tmp_path / "a" / "manifest.json").exists()
     assert (tmp_path / "a" / "validation.json").exists()
-    assert first["counts"]["nodes"] == 1918
-    assert first["counts"]["edges"] == 5303
+    assert first["counts"]["nodes"] == 1891
+    assert first["counts"]["edges"] == 5232
 
 
 def test_no_review_status_in_headers(tmp_path):
@@ -153,9 +230,8 @@ def test_no_review_status_in_headers(tmp_path):
         assert "review_status" not in path.open(encoding="utf-8-sig").readline()
 
 
-def test_dropped_mappings_absent(tmp_path):
+def test_no_guideline_syndrome_or_same_as_files(tmp_path):
     build(tmp_path)
-    with (tmp_path / "nodes_guideline_syndrome.csv").open(encoding="utf-8-sig", newline="") as f:
-        ids = {row["id"] for row in csv.DictReader(f)}
-    for suffix in ["CAG-S4", "GERD-S5", "UC-S2", "CONST-S5", "CNAG-S5", "PU-S5", "WT-S5", "FT-S2"]:
-        assert not any(gs_id.endswith("#" + suffix) for gs_id in ids)
+    names = {path.name for path in tmp_path.glob("*.csv")}
+    assert "nodes_guideline_syndrome.csv" not in names
+    assert "edges_same_as.csv" not in names
